@@ -1,3 +1,52 @@
+### Troubleshooting Guide for Key Configuration Issues
+
+If you're experiencing issues with key mappings in your SnapKey setup, follow this guide to identify and resolve the problem.
+
+#### 1. **Verify Configuration File Parameters**
+
+1. **Check Key Assignments:**
+   Ensure the keys are set up correctly in your `cfg` file. By default:
+   - `keyA=65` (corresponds to the ASCII value for 'A')
+   - `keyD=68` (corresponds to the ASCII value for 'D')
+
+   Make sure these values align with the ASCII table in your configuration file.
+
+   ![ASCII Table](https://github.com/user-attachments/assets/07998a31-a9f9-4c77-a7bf-0200f7c0bb61)
+
+2. **Adjust Based on Keyboard Layout:**
+   - **QWERTZ and QWERTY Layouts:** These should work with the default values provided.
+   - **AZERTY Layout:** Adjust `keyA` and `keyD` values according to the AZERTY layout.
+
+#### 2. **Replace the Configuration File**
+
+1. **Download a Fresh Config File:**
+   If adjusting the values doesn’t resolve the issue, download the default configuration file again:
+   - [Download vanilla config.cfg](https://github.com/cafali/SnapKey/blob/main/config.cfg)
+
+2. **Replace Existing File:**
+   Replace your current `config.cfg` file in the SnapKey directory with the downloaded file.
+
+- #### 3. **Test Your Setup**
+
+1. **Online Testing:**
+   Test your configuration online to ensure the keys work as expected:
+   - [MultiKeyDisplay Online Tool](https://drakeirving.github.io/MultiKeyDisplay/)
+
+2. **Refer to Similar Issues:**
+   Check out similar issues discussed in the repository for additional insights:
+   - [Issue #9](https://github.com/cafali/SnapKey/issues/9)
+
+#### 4. **Keyboard Layout Check**
+
+1. **Identify Your Layout:**
+   Confirm the keyboard layout you’re using:
+   - **QWERTZ and QWERTY:** These layouts should not require additional configuration.
+   - **AZERTY:** Requires specific adjustments in the configuration file.
+
+If you follow these steps and the issue persists, consider reaching out to the support team or community forums for further assistance.
+
+
+
 - **Rebind Keys**
 --------------------------------------------------------------------------------------------------
 To rebind your keys, follow these steps:
