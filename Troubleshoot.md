@@ -27,7 +27,7 @@ QWERTY - KeyA=65 KeyD=68
 
 ---
 
-#### 2. **Replace the Configuration File**
+#### **Replace the Configuration File**
 
 **Download a Fresh Config File:**
 If adjusting the values doesn’t resolve the issue, download the default configuration file again:
@@ -38,7 +38,7 @@ Replace your current `config.cfg` file in the SnapKey directory with the downloa
 
 ---
 
-#### 3. **Reset to Default Configuration (Version 1.1.6 and Later)**
+#### 1. **Reset to Default Configuration (Version 1.1.6 and Later)**
 
 Since version **1.1.6**, you can easily restore the default configuration by following these steps:
 1. **Delete the Config File:**
