@@ -65,8 +65,4 @@ Setting up SnapKey is straightforward. Follow these steps to get started:
 
    ![Exit SnapKey](https://github.com/user-attachments/assets/d9266b0c-75f0-4c07-9d55-4924a2515b82)
 
-#### **Linux Support**
-
-SnapKey does not have native Linux support. For instructions on running SnapKey on Linux, refer to @Dillacorn's [guide on running SnapKey on Linux](https://github.com/cafali/SnapKey/issues/4#issuecomment-2251568839).
-
 By following these steps, you can effectively set up and customize SnapKey to enhance your keyboard input experience.
