@@ -4,4 +4,4 @@ SnapKey is your essential tool for seamless and intuitive keyboard input managem
 
 SnapKey monitors these keys to detect presses and promptly cancel any previously held commands, enhancing your input accuracy. Plus, you can easily rebind the keys through the config file using provided ASCII codes.
 
-Designed to be accessible to as many people as possible, SnapKey is available for free and maintained with the support of our vibrant community. Experience improved control and precision with SnapKey—your solution for optimal keyboard performance.
+Designed to be accessible to as many people as possible, SnapKey is available for free and maintained with the support of the SnapKey community. Experience improved control and precision with SnapKey—your solution for optimal keyboard performance.
