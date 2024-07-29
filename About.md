@@ -11,5 +11,4 @@ SnapKey is a lightweight, open-source utility designed to enhance keyboard input
 - **Customizable Key Binding:** Allows key rebinding through ASCII codes specified in the configuration file.
 - **Sticky Keys Feature:** Tracks the state of a pressed key, temporarily overriding it when a new key is pressed.
 - **Simple Configuration:** Easy to modify key settings using a text editor and ASCII codes.
-- **Restart Required for Changes:** Requires a restart of SnapKey for new key bindings to take effect.
 - **Linux Support Guide:** Available guide for running SnapKey on Linux systems.
