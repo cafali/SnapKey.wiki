@@ -70,6 +70,9 @@ For versions **1.1.6** and later, you can reset to the default configuration as 
 2. **Restart SnapKey:**
    - Launch `SnapKey.exe`. A new default `config.cfg` file will be automatically created.
 
+![image](https://github.com/user-attachments/assets/cb41828b-7a30-4548-9b30-8e799867cea7)
+
+
 ---
 
 By following this structured approach, you can troubleshoot key mapping issues and manage your configuration file effectively.
