@@ -1,4 +1,4 @@
-Welcome to the SnapKey wiki!
+**Welcome to the SnapKey wiki!**
 
 SnapKey is your essential tool for seamless and intuitive keyboard input management. This lightweight, open-source utility runs quietly in your system tray, focusing on the A and D keys to ensure precise and responsive handling.
 
