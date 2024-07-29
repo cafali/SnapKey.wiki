@@ -47,10 +47,6 @@ If you need to rebind your keys in SnapKey, follow the steps below to adjust you
 
 For further assistance or if you encounter any issues, please consult the SnapKey documentation or reach out to the support team.
 
-### ASCII Codes
-
-Here's the ASCII code list formatted for better readability on GitHub:
-
 ### ASCII Code List
 
 **Alphabetic Characters:**
