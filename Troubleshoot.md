@@ -28,7 +28,7 @@ QWERTY - KeyA=65 KeyD=68
 ---
 
 #### **Replace the Configuration File**
-
+---
 **Download a Fresh Config File:**
 If adjusting the values doesn’t resolve the issue, download the default configuration file again:
 - [Download vanilla config.cfg](https://github.com/cafali/SnapKey/blob/main/config.cfg)
