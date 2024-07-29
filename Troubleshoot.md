@@ -67,10 +67,13 @@ For versions **1.1.6** and later, you can reset to the default configuration as 
 1. **Delete Config File:**
    - Remove the `config.cfg` file from the SnapKey directory.
    
+    ![image](https://github.com/user-attachments/assets/1ad2c24d-7bb9-4b81-b0cd-9f347ac3d3f6)
+
+
 2. **Restart SnapKey:**
    - Launch `SnapKey.exe`. A new default `config.cfg` file will be automatically created.
 
-![image](https://github.com/user-attachments/assets/cb41828b-7a30-4548-9b30-8e799867cea7)
+     ![image](https://github.com/user-attachments/assets/cb41828b-7a30-4548-9b30-8e799867cea7)
 
 
 ---
