@@ -1,4 +1,4 @@
-## Troubleshooting Guide for Key Configuration Issues
+## Key Configuration Issues
 
 If you're experiencing issues with key mappings in your SnapKey setup, follow this guide to identify and resolve the problem.
 
