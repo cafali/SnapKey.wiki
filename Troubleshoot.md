@@ -18,6 +18,12 @@ Make sure these values align with the ASCII table in your configuration file.
 **Adjust Based on Keyboard Layout:**
 - **QWERTZ and QWERTY Layouts:** These should work with the default values provided.
 - **AZERTY Layout:** Adjust `keyA` and `keyD` values according to the AZERTY layout.
+---
+AZERTY - KeyA=81 KeyD=68
+
+QWERTZ - KeyA=65 KeyD=68
+
+QWERTY - KeyA=65 KeyD=68
 
 ---
 
