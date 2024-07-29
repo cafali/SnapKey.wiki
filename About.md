@@ -2,6 +2,8 @@ SnapKey is a lightweight, open-source utility designed to enhance keyboard input
 
 ### SnapKey Features
 
+
+- **Free and Open Source:** SnapKey is available for free and its development is driven by the community, ensuring transparency and ongoing improvements.
 - **Universal Keyboard Compatibility:** Works with all types of keyboards.
 - **System Tray Integration:** Accessible directly from the system tray for convenience.
 - **Lightweight and Open-Source:** Minimal resource usage and free to use, with community-driven development.
