@@ -34,7 +34,7 @@ Replace your current `config.cfg` file in the SnapKey directory with the downloa
 
 #### 3. **Reset to Default Configuration (Version 1.1.6 and Later)**
 
-Since version 1.1.6, you can easily restore the default configuration by following these steps:
+Since version **1.1.6**, you can easily restore the default configuration by following these steps:
 1. **Delete the Config File:**
    - Locate and delete the `config.cfg` file from the SnapKey directory.
    
