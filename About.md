@@ -16,7 +16,7 @@ SnapKey is a lightweight, open-source utility designed to enhance keyboard input
 
 ### Preventing simultaneous pressing of both the A and D keys
 
--In many FPS games, pressing both the A and D keys simultaneously typically results in the game recognizing conflicting inputs. SnapKey automatically releases the previously held key when a new key input is detected.
+- In many FPS games, pressing both the A and D keys simultaneously typically results in the game recognizing conflicting inputs. SnapKey automatically releases the previously held key when a new key input is detected.
 
 ![test](https://github.com/user-attachments/assets/20c0bad9-a33b-4c5a-8f85-bb8a21f0d951)
 
@@ -33,5 +33,7 @@ press "A" instead.
 ![Snapkey](https://github.com/user-attachments/assets/504ffa5e-50d3-4a77-9016-70f22d143cb1)
 
 ### Enhanced precision of counter-strafing
+
+- Automatically releases a previously held key when a new key (A/D) is pressed.
 
 <img src="https://github.com/user-attachments/assets/4453aba4-b9bc-45e8-8a80-80caad39347b" width="600" height="338" alt="STRAFE">
