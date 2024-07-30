@@ -8,11 +8,11 @@
 - **[Rebinding Keys ⌨️](https://github.com/cafali/SnapKey/wiki/Rebinding-Keys)**  
   Instructions on how to rebind keys.
 
-- **[Setup Linux 🐧](https://github.com/cafali/SnapKey/wiki/Setup-Linux)**  
-  Setting up Snapkey on Linux distributions.
-
 - **[Setup 🛠️](https://github.com/cafali/SnapKey/wiki/Setup)**  
   General setup instructions for getting Snapkey up and running on your system.
+
+- **[Setup Linux 🐧](https://github.com/cafali/SnapKey/wiki/Setup-Linux)**  
+  Setting up Snapkey on Linux distributions.
 
 - **[Troubleshoot 🔧](https://github.com/cafali/SnapKey/wiki/Troubleshoot)**  
   Solutions and tips for troubleshooting common issues with Snapkey.
