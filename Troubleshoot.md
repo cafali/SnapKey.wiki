@@ -3,7 +3,7 @@
 Managing your configuration file might help. Follow these steps:
 
 ---
-### 1. **Download and Replace Configuration File**
+### SOLUTION 1: **Download and Replace Configuration File**
 
 **Download a Fresh Config File:**
 If changes to key values don’t resolve the issue, download the default configuration file:
@@ -14,7 +14,7 @@ Replace the current `config.cfg` file in the SnapKey directory with the download
 
 ---
 
-### 2. **Reset to Default Configuration (Version 1.1.6 and Later)**
+### SOLUTION 2: **Reset to Default Configuration (Version 1.1.6 and Later)**
 
 For versions **1.1.6** and later, you can reset to the default configuration as follows:
 
