@@ -14,13 +14,13 @@ SnapKey is a lightweight, open-source utility designed to enhance keyboard input
 - **Simple Configuration:** Easy to modify key settings using a text editor and ASCII codes.
 - **Linux Support Guide:** Available guide for running SnapKey on Linux systems.
 
-**Preventing simultaneous pressing of both the A and D keys**
+### Preventing simultaneous pressing of both the A and D keys
 
 ![test](https://github.com/user-attachments/assets/20c0bad9-a33b-4c5a-8f85-bb8a21f0d951)
 
 
 
-**Sticky Keys**
+### Sticky Keys
 
 Sticky Keys is a feature that keeps track of the state of a key you've pressed down. For example, if you 
 hold down the "A" key and tap the "D" key repeatedly, each press of "D" will temporarily override 
@@ -30,6 +30,6 @@ press "A" instead.
 
 ![Snapkey](https://github.com/user-attachments/assets/504ffa5e-50d3-4a77-9016-70f22d143cb1)
 
-**Enhanced precision of counter-strafing**
+### Enhanced precision of counter-strafing
 
 <img src="https://github.com/user-attachments/assets/4453aba4-b9bc-45e8-8a80-80caad39347b" width="600" height="338" alt="STRAFE">
