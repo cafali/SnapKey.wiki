@@ -24,7 +24,7 @@ SnapKey is a lightweight, open-source utility designed to enhance keyboard input
 
 ### Sticky Keys
 
-Sticky Keys is a feature that keeps track of the state of a key you've pressed down. For example, if you 
+- Sticky Keys is a feature that keeps track of the state of a key you've pressed down. For example, if you 
 hold down the "A" key and tap the "D" key repeatedly, each press of "D" will temporarily override 
 the "A" key. When you release the "D" key, the action associated with the "A" key will resume, as 
 long as you're still holding it down. The same principle applies if you start with "D" held down and 
