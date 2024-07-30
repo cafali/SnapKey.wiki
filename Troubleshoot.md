@@ -80,3 +80,6 @@ Ensure your keyboard layout matches:
 ---
 
 By following this structured approach, you can troubleshoot key mapping issues and manage your configuration file effectively.
+
+
+## Error Codes
