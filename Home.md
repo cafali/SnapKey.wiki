@@ -1,7 +1,20 @@
 **Welcome to the SnapKey wiki!**
 
-SnapKey is your essential tool for seamless and intuitive keyboard input management. This lightweight, open-source utility runs quietly in your system tray, focusing on the A and D keys to ensure precise and responsive handling.
+## 📄 Pages
 
-SnapKey monitors these keys to detect presses and promptly cancel any previously held commands, enhancing your input accuracy. Plus, you can easily rebind the keys through the config file using provided ASCII codes.
+- **[About ℹ️](https://github.com/cafali/SnapKey/wiki/About)**  
+  Learn about Snapkey, its features, and what it can do for you.
 
-Designed to be accessible to as many people as possible, SnapKey is available for free and maintained with the support of the SnapKey community. Experience improved control and precision with SnapKey—your solution for optimal keyboard performance.
+- **[Rebinding Keys ⌨️](https://github.com/cafali/SnapKey/wiki/Rebinding-Keys)**  
+  Instructions on how to rebind keys.
+
+- **[Setup Linux 🐧](https://github.com/cafali/SnapKey/wiki/Setup-Linux)**  
+  Setting up Snapkey on Linux distributions.
+
+- **[Setup 🛠️](https://github.com/cafali/SnapKey/wiki/Setup)**  
+  General setup instructions for getting Snapkey up and running on your system.
+
+- **[Troubleshoot 🔧](https://github.com/cafali/SnapKey/wiki/Troubleshoot)**  
+  Solutions and tips for troubleshooting common issues with Snapkey.
+
+---
