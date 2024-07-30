@@ -16,6 +16,9 @@
 - **[Setup Linux 🐧](https://github.com/cafali/SnapKey/wiki/Setup-Linux)**  
   Setting up Snapkey on Linux distributions.
 
+- **[System Requirements 🖥️](https://github.com/cafali/SnapKey/wiki/System-Requirements)**  
+  SnapKey System Requirments.
+
 - **[Troubleshoot 🔧](https://github.com/cafali/SnapKey/wiki/Troubleshoot)**  
   Solutions and tips for troubleshooting common issues with Snapkey.
 
