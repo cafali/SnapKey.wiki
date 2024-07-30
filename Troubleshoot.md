@@ -27,7 +27,8 @@ For versions **1.1.6** and later, you can reset to the default configuration as 
 2. **Restart SnapKey:**
    - Launch `SnapKey.exe`. A new default `config.cfg` file will be automatically created.
 
-     ![image](https://github.com/user-attachments/assets/cb41828b-7a30-4548-9b30-8e799867cea7)
+     
+![image](https://github.com/user-attachments/assets/e97bcfc1-2851-420b-b0c5-bd08ffe7b9ee)
 
 
 ---
