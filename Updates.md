@@ -1,4 +1,4 @@
-### SnapKey Updates 🔄
+### SnapKey Updates
 
 SnapKey Update Log
 
