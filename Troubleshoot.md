@@ -85,4 +85,9 @@ By following this structured approach, you can troubleshoot key mapping issues a
 ## Error Codes
 ---
 
-TBA
+**Error: Failed to Restore Config from Backup**
+
+- **Issue**: Either the `meta` folder is missing or the `snapkey.backup` file is missing from the `meta` folder.
+- **Solution**: 
+  - Download the original `backup.snapkey` file from [this link](https://github.com/cafali/SnapKey/blob/main/meta/backup.snapkey).
+  - Place the file in the `meta` folder. If the `meta` folder does not exist, create it in the main SnapKey directory.
