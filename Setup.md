@@ -28,7 +28,7 @@ Setting up SnapKey is straightforward. Follow these steps to get started:
 
    ![System Tray Icon](https://github.com/user-attachments/assets/26c08735-76f2-4bc0-aa75-44c9a866b453)
 
-#### 3. **Configure SnapKey (Optional)**
+#### 3. **Configure SnapKey (OPTIONAL)**
 
 1. **Locate the Config File:**
    - Open the SnapKey directory and find the `config.cfg` file. This file contains the key binding settings.
