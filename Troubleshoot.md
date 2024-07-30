@@ -83,3 +83,6 @@ By following this structured approach, you can troubleshoot key mapping issues a
 
 
 ## Error Codes
+---
+
+TBA
