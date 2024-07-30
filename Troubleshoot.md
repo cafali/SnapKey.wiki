@@ -1,3 +1,37 @@
+## Config File
+
+Managing your configuration file might help. Follow these steps:
+
+---
+### 1. **Download and Replace Configuration File**
+
+**Download a Fresh Config File:**
+If changes to key values don’t resolve the issue, download the default configuration file:
+- [Download vanilla config.cfg](https://github.com/cafali/SnapKey/blob/main/config.cfg)
+
+**Replace Existing File:**
+Replace the current `config.cfg` file in the SnapKey directory with the downloaded one.
+
+---
+
+### 2. **Reset to Default Configuration (Version 1.1.6 and Later)**
+
+For versions **1.1.6** and later, you can reset to the default configuration as follows:
+
+1. **Delete Config File:**
+   - Remove the `config.cfg` file from the SnapKey directory.
+   
+    ![image](https://github.com/user-attachments/assets/1ad2c24d-7bb9-4b81-b0cd-9f347ac3d3f6)
+
+
+2. **Restart SnapKey:**
+   - Launch `SnapKey.exe`. A new default `config.cfg` file will be automatically created.
+
+     ![image](https://github.com/user-attachments/assets/cb41828b-7a30-4548-9b30-8e799867cea7)
+
+
+---
+
 ## Key Configuration Issues
 
 If you're experiencing issues with key mappings in your SnapKey setup, follow this guide to identify and resolve the problem.
@@ -42,39 +76,6 @@ For more insights, check:
 Ensure your keyboard layout matches:
 - **QWERTZ/QWERTY:** Generally, no additional configuration needed.
 - **AZERTY:** Requires specific adjustments in the configuration file.
-
----
-
-## Config File
-
-If issues persist with your key mappings, managing your configuration file might help. Follow these steps:
-
-### 1. **Download and Replace Configuration File**
-
-**Download a Fresh Config File:**
-If changes to key values don’t resolve the issue, download the default configuration file:
-- [Download vanilla config.cfg](https://github.com/cafali/SnapKey/blob/main/config.cfg)
-
-**Replace Existing File:**
-Replace the current `config.cfg` file in the SnapKey directory with the downloaded one.
-
----
-
-### 2. **Reset to Default Configuration (Version 1.1.6 and Later)**
-
-For versions **1.1.6** and later, you can reset to the default configuration as follows:
-
-1. **Delete Config File:**
-   - Remove the `config.cfg` file from the SnapKey directory.
-   
-    ![image](https://github.com/user-attachments/assets/1ad2c24d-7bb9-4b81-b0cd-9f347ac3d3f6)
-
-
-2. **Restart SnapKey:**
-   - Launch `SnapKey.exe`. A new default `config.cfg` file will be automatically created.
-
-     ![image](https://github.com/user-attachments/assets/cb41828b-7a30-4548-9b30-8e799867cea7)
-
 
 ---
 
