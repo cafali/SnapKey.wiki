@@ -1,1 +1,93 @@
-### SnapKey Updates
+### SnapKey Updates 🔄
+
+SnapKey Update Log
+
+------------------------
+
+SnapKey 1.1.6 - 28/07/2024
+
+Config:
+
+- Implemented a function to automatically restore the vanilla config.cfg file from the meta folder using the backup.snapkey file in case it is missing.
+
+Suggested by @GalaxyDev90
+
+meta folder:
+
+- Added backup.snapkey
+- Added version file
+- Added versioninfo file
+- Added ASCII Code List
+
+Others:
+
+- Updated README.pdf
+
+------------------------
+
+SnapKey 1.1.5 - 26/07/2024
+
+Message Boxes:
+- Adjusted the error message box when config.cfg is missing.
+- Adjusted the error message box when SnapKey is already running.
+
+Config:
+- fixed some typos in the config.cfg file
+
+Others:
+- Updated README.pdf
+
+------------------------
+
+1.1.4 - 25/07/2024
+
+Sticky Keys:
+- Introducing Sticky Keys, a feature that remembers the pressed state of the initially held button even after pressing another button.
+- For example, if you hold down a directional key like "A" and repeatedly tap the "D" key, each press of "D" will cancel "A" until "D" is released, and vice versa.
+
+Special thanks to @minteeaa for making this possible.
+
+Config:
+- Added more characters to the ASCII Code List.
+- Slightly adjusted the CFG file to enhance readability.
+
+------------------------
+
+1.1.3 - 24/07/2024 
+
+Key Bindings:
+- Introducing customizable key bindings to accommodate various keyboard layouts such as AZERTY (where A=Q, D=D). You can now modify the keys managed by SnapKey by editing the config.cfg file using the ASCII Code List.
+
+Others:
+- Updated README.pdf
+
+------------------------
+
+1.1.2 - 20/07/2024 (GitHub release)
+
+SnapKey:
+- Implemented single instance restriction: Now only one instance of SnapKey can run at a time.
+- Attempting to open a second instance will display an error message indicating that the utility is already running.
+
+Icons:
+- Updated application icon.
+- Refreshed tray icon for improved visibility and aesthetics.
+
+Others:
+- Added README.pdf
+
+------------------------
+
+1.1.1 - 07/2024
+- Added Icons 
+
+------------------------
+
+1.1.0 - 07/2024
+- Added exe version info
+
+------------------------
+
+1.0.0 - 07/2024
+- SnapKey Release
+------------------------
