@@ -84,9 +84,7 @@ By following this structured approach, you can troubleshoot key mapping issues a
 
 ---
 
-## Error Codes & Notifications
-
-**Error: Failed to Restore Config from Backup**
+## Error: Failed to Restore Config from Backup
 
 - **Issue**: Either the `meta` folder is missing or the `snapkey.backup` file is missing from the `meta` folder.
 - **Solution**: 
