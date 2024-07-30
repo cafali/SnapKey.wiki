@@ -1,7 +1,6 @@
 **Welcome to the SnapKey Wiki!**
 
-![2Wikitest](https://github.com/user-attachments/assets/d65a5a17-61c8-42e0-b7d2-4530e1c4efac)
-
+![353358298-d65a5a17-61c8-42e0-b7d2-4530e1c4efac](https://github.com/user-attachments/assets/9588af79-cd2d-4003-ac38-ff4702d2abf0)
 
 ## 📄 Pages
 
