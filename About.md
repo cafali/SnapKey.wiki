@@ -1,4 +1,4 @@
-SnapKey is a lightweight, open-source utility designed to enhance keyboard input management by focusing on the A and D keys. It operates from the system tray and provides a simple solution for improving the responsiveness and accuracy of these key inputs.
+SnapKey is a lightweight, open-source utility designed to enhance keyboard input management by focusing on the A and D keys. It operates from the system tray and provides a simple solution for improving the responsiveness and accuracy of these key inputs, **without engaging** with any game files.
 
 ### SnapKey Features
 
