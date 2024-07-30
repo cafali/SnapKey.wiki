@@ -9,7 +9,7 @@ To ensure a seamless experience with SnapKey, particularly when using complex ke
 **1. Hardware Requirements:**
 
 - **Keyboard Type:** Mechanical or membrane keyboard.
-- **Anti-Ghosting:** Keyboard must feature anti-ghosting technology to prevent missed key presses during simultaneous key combinations.
+- **[Anti-Ghosting Technology](https://github.com/cafali/SnapKey/wiki/Troubleshoot#keyboard-ghosting-hardware-limitation):** Keyboard must feature anti-ghosting technology to prevent missed key presses during simultaneous key combinations.
 - **N-Key Rollover (NKRO):** Keyboard should support N-Key Rollover (NKRO) or at least 6-key rollover to ensure all simultaneous key presses are accurately registered.
 
 **2. Recommended Specifications:**
