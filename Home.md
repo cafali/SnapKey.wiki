@@ -1,4 +1,4 @@
-**Welcome to the SnapKey wiki!**
+**Welcome to the SnapKey Wiki!**
 
 ![2Wikitest](https://github.com/user-attachments/assets/d65a5a17-61c8-42e0-b7d2-4530e1c4efac)
 
