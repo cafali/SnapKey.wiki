@@ -105,6 +105,8 @@ Ghosting happens because of limitations in the keyboard's hardware or matrix des
 
 ![image](https://github.com/user-attachments/assets/568ed068-5d1e-426b-b72d-5458304b5601)
 
+`Image from: https://keyboardtester.io/key-rollover-test/`
+
 Here are a few examples of key combinations and how ghosting might affect them:
 
 1. **W + A + S + D + CTRL**
