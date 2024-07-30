@@ -82,7 +82,7 @@ Ensure your keyboard layout matches:
 By following this structured approach, you can troubleshoot key mapping issues and manage your configuration file effectively.
 
 
-### Error Codes
+### Error Codes & Notifications
 ---
 
 **Error: Failed to Restore Config from Backup**
