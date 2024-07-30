@@ -1,5 +1,8 @@
 **Welcome to the SnapKey wiki!**
 
+![2Wikitest](https://github.com/user-attachments/assets/d65a5a17-61c8-42e0-b7d2-4530e1c4efac)
+
+
 ## 📄 Pages
 
 - **[About ℹ️](https://github.com/cafali/SnapKey/wiki/About)**  
