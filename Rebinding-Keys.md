@@ -29,7 +29,7 @@ If you need to rebind your keys in SnapKey, follow the steps below to adjust you
 
 ### 5. Your Config File Should Look Like This
 
-- **Example Configuration**:
+- **Example Configuration (for F and G)**:
    ```plaintext
    KeyA=70
    KeyD=71
