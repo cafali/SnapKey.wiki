@@ -1,4 +1,4 @@
-## Config File Problems
+## Config File Issues
 
 Managing your configuration file might help. Follow these steps:
 
