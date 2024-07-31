@@ -3,6 +3,11 @@
 If you need to rebind your keys in SnapKey, follow the steps below to adjust your `config.cfg` file accordingly.
 
 ## Steps to Rebind Keys
+### Different Keyboard Layouts
+
+- for AZERTY - KeyA=81 KeyD=68 `(Q & D)` 
+- for QWERTZ - KeyA=65 KeyD=68 `(A & D)`
+- for QWERTY - KeyA=65 KeyD=68 `(A & D)` 
 
 ### 1. Open the Config File
 
