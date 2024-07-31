@@ -13,13 +13,19 @@ If you need to rebind your keys in SnapKey, follow the steps below to adjust you
 
 - **Search for the Following Lines**:
    ```plaintext
-   KeyA=65    (A is 65 in ASCII)
-   KeyD=68    (D is 68 in ASCII)
+   KeyA=65    
+   KeyD=68    
    ```
+
+![image](https://github.com/user-attachments/assets/0997d730-b955-4472-ad46-c5b1c98a3807)
+
 
 ### 3. Find ASCII Codes
 
 - **Note**: The ASCII codes you need can be found in the list provided below in the `cfg` file.
+
+![image](https://github.com/user-attachments/assets/642a47e1-9dc6-4242-b448-b316a4e954c0)
+
 
 ### 4. Change the Numbers
 
@@ -78,7 +84,7 @@ For further assistance or if you encounter any issues, please consult the SnapKe
 - `Z` - 90
 
 **Special Keys:**
-- SPACE - 32
+- `SPACE` - 32
 - `!` - 33
 - `"` - 34
 - `#` - 35
@@ -115,4 +121,4 @@ For further assistance or if you encounter any issues, please consult the SnapKe
 - `|` - 124
 - `}` - 125
 - `~` - 126
-- DEL - 127
+- `DEL` - 127
