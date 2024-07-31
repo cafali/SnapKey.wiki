@@ -6,8 +6,14 @@ If you need to rebind your keys in SnapKey, follow the steps below to adjust you
 ### Different Keyboard Layouts
 
 - for **AZERTY** - KeyA=**81** KeyD=**68** `(Q & D)` 
+
+![image](https://github.com/user-attachments/assets/ac282912-df5a-4453-b7d5-948e55201bcd)
+
 - for **QWERTZ** - KeyA=**65** KeyD=**68** `(A & D)`
 - for **QWERTY** - KeyA=**65** KeyD=**68** `(A & D)` 
+
+![image](https://github.com/user-attachments/assets/12708187-f7b9-424b-a828-a424ec0a6979)
+
 
 ### 1. Open the Config File
 
