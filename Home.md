@@ -7,6 +7,9 @@
 - **[About ℹ️](https://github.com/cafali/SnapKey/wiki/About)**  
   Learn about Snapkey, its features, and what it can do for you.
 
+- **[License 📜](https://github.com/cafali/SnapKey/wiki/License)**  
+  Overview of Snapkey’s licensing.
+
 - **[Rebinding Keys ⌨️](https://github.com/cafali/SnapKey/wiki/Rebinding-Keys)**  
   Instructions on how to rebind keys.
 
