@@ -41,6 +41,9 @@ If you need to rebind your keys in SnapKey, follow the steps below to adjust you
    KeyD=71
    ```
 
+![image](https://github.com/user-attachments/assets/a77100b8-8600-4418-9483-912d3531fe6b)
+
+
 ### 6. Restart Required
 
 - **Action**: After making these changes, restart SnapKey for the new key bindings to take effect.
