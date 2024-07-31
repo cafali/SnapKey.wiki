@@ -28,33 +28,8 @@ Setting up SnapKey is straightforward. Follow these steps to get started:
 
    ![System Tray Icon](https://github.com/user-attachments/assets/26c08735-76f2-4bc0-aa75-44c9a866b453)
 
-#### 3. **Rebind Keys (OPTIONAL)**
 
-1. **Locate the Config File:**
-   - Open the SnapKey directory and find the `config.cfg` file. This file contains the key binding settings.
-
-2. **Edit Key Bindings:**
-   - Open `config.cfg` with a text editor (e.g., Notepad).
-   - Modify the key bindings by changing the ASCII codes for `KeyA` and `KeyD` if needed. For example:
-     ```
-     KeyA=65    (A is 65 in ASCII)
-     KeyD=68    (D is 68 in ASCII)
-     ```
-   - To rebind keys, replace `65` and `68` with the ASCII codes of your preferred keys. For example, to set 'F' (ASCII 70) for KeyA and 'G' (ASCII 71) for KeyD:
-     ```
-     KeyA=70
-     KeyD=71
-     ```
-
-3. **Save Changes:**
-   - Save the changes in the `config.cfg` file.
-
-4. **Restart SnapKey:**
-   - For the new key bindings to take effect, restart SnapKey. Right-click the SnapKey icon in the system tray and select "Exit SnapKey," then relaunch the application.
-
-   ![Exit SnapKey](https://github.com/user-attachments/assets/d9266b0c-75f0-4c07-9d55-4924a2515b82)
-
-#### 4. **Using SnapKey**
+#### 3. **Using SnapKey**
 
 1. **Verify Key Management:**
    - Test the functionality by holding down one key (e.g., "A") and pressing the other (e.g., "D"). SnapKey should automatically release the first key and only keep the second key active.
@@ -62,7 +37,7 @@ Setting up SnapKey is straightforward. Follow these steps to get started:
 2. **Check Sticky Keys Feature:**
    - Test Sticky Keys by holding one key (e.g., "A") and tapping the other key (e.g., "D"). Each press of "D" should temporarily override "A" while it's held down.
 
-#### 5. **Close SnapKey**
+#### 4. **Close SnapKey**
 
 1. **Exit SnapKey:**
    - To close SnapKey, right-click the SnapKey icon in the system tray and select "Exit SnapKey."
