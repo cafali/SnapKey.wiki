@@ -58,7 +58,7 @@ If you need to rebind your keys in SnapKey, follow the steps below to adjust you
 
 ### **Warning**
 
-- **Important**: Do not change `Key1=` or `Key2=` to any other letters (e.g., `KeyF=`). You are **only allowed to modify the number** according to the **ASCII table**. Changing these labels will break the functionality of the config file, causing it to stop working.
+- **Important**: Do not change `Key1=` or `Key2=` to any other numbers (e.g., `Key3=`). You are **only allowed to modify the ASCII number** according to the **ASCII table**. Changing these labels will break the functionality of the config file, causing it to stop working.
 
 ![cfg](https://github.com/user-attachments/assets/0a39b349-3326-44f0-ac08-81052990ec96)
 
