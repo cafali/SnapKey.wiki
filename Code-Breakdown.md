@@ -1,5 +1,5 @@
 ### 1. **Global Variables and Definitions**
-   - `keyA_code` and `keyD_code` are initialized to 'A' and 'D' respectively, but can be changed based on the configuration file.
+   - `key1_code` and `key2_code` are initialized to 'A' and 'D' respectively, but can be changed based on the configuration file.
    - `keyStates` keeps track of whether specific keys are pressed.
    - `hHook` is used for the keyboard hook.
    - `nid` is used for the system tray icon data.
@@ -24,7 +24,7 @@
    - The `CreateDefaultConfig` and `RestoreConfigFromBackup` functions handle missing or corrupt configuration files.
 
 ```
-SnapKey 1.1.6
+SnapKey 1.1.7
 
 #include <windows.h>
 #include <shellapi.h>
@@ -45,8 +45,8 @@ struct KeyState
 };
 
 // Global variables
-int keyA_code = 'A'; // Default to 'A'
-int keyD_code = 'D'; // Default to 'D'
+int key1_code = 'A'; // Default to 'A'
+int key2_code = 'D'; // Default to 'D'
 unordered_map<int, KeyState> keyStates;
 int activeKey = 0;
 int previousKey = 0;
@@ -65,6 +65,7 @@ int main()
 {
     // Load key bindings from config file
     if (!LoadConfig("config.cfg")) {
+        // Handle failure to load config
     }
 
     // Create a named mutex
@@ -141,7 +142,7 @@ int main()
 
 void handleKeyDown(int keyCode)
 {
-    if (keyCode == keyA_code || keyCode == keyD_code)
+    if (keyCode == key1_code || keyCode == key2_code)
     {
         // get key state
         auto& keyState = keyStates[keyCode];
@@ -169,7 +170,7 @@ void handleKeyDown(int keyCode)
 
 void handleKeyUp(int keyCode)
 {
-    if (keyCode == keyA_code || keyCode == keyD_code)
+    if (keyCode == key1_code || keyCode == key2_code)
     {
         auto& keyState = keyStates[keyCode];
         // to prevent previous key getting stuck, check if it is the called key as well as if it's (not) pressed
@@ -319,10 +320,10 @@ bool LoadConfig(const std::string& filename)
         std::string key;
         int value;
         if (std::getline(iss, key, '=') && (iss >> value)) {
-            if (key == "keyA") {
-                keyA_code = value;
-            } else if (key == "keyD") {
-                keyD_code = value;
+            if (key == "key1") {
+                key1_code = value;
+            } else if (key == "key2") {
+                key2_code = value;
             }
         }
     }
