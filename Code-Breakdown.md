@@ -24,6 +24,8 @@
    - The `CreateDefaultConfig` and `RestoreConfigFromBackup` functions handle missing or corrupt configuration files.
 
 ```
+SnapKey 1.1.6
+
 #include <windows.h>
 #include <shellapi.h>
 #include <fstream>
