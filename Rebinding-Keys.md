@@ -7,12 +7,12 @@ If you need to rebind your keys in SnapKey, follow the steps below to adjust you
 
 - for **AZERTY** - Key1=**81** Key2=**68** `(Q & D)` 
 
-![image](https://github.com/user-attachments/assets/ac282912-df5a-4453-b7d5-948e55201bcd)
+![image](https://github.com/user-attachments/assets/4dd94724-3626-4e62-84b6-ebaa074b33d7)
 
 - for **QWERTZ** - Key1=**65** Key2=**68** `(A & D)`
 - for **QWERTY** - Key1=**65** Key2=**68** `(A & D)` 
 
-![image](https://github.com/user-attachments/assets/12708187-f7b9-424b-a828-a424ec0a6979)
+![image](https://github.com/user-attachments/assets/0b9d289a-7f51-49dd-93da-c9d82985e4af)
 
 
 ### 1. Open the Config File
@@ -28,7 +28,7 @@ If you need to rebind your keys in SnapKey, follow the steps below to adjust you
    Key2=68    
    ```
 
-![image](https://github.com/user-attachments/assets/0997d730-b955-4472-ad46-c5b1c98a3807)
+![image](https://github.com/user-attachments/assets/1c4d2cfb-7bd5-4584-92a9-12161fe2eba3)
 
 
 ### 3. Find ASCII Codes
