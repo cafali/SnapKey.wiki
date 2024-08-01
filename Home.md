@@ -7,6 +7,9 @@
 - **[About ℹ️](https://github.com/cafali/SnapKey/wiki/About)**  
   Learn about Snapkey, its features, and what it can do for you.
 
+- **[Code Breakdown 🧠](https://github.com/cafali/SnapKey/wiki/Code-Breakdown)**  
+  Dive into the details of SnapKey’s code structure.
+
 - **[FAQ❓](https://github.com/cafali/SnapKey/wiki/FAQ)**  
   Find answers to common questions about Snapkey.
 
