@@ -12,10 +12,10 @@
    - Sets a low-level keyboard hook to intercept key presses.
    - Runs a message loop to handle Windows messages.
 
-### 3. **Keyboard Hook Procedure (`KeyboardProc`)**
+### 3. **Keyboard Hook Procedure (KeyboardProc)**
    - Handles key down and key up events, managing the active and previous key states.
 
-### 4. **System Tray Icon Handling (`InitNotifyIconData` and `WndProc`)**
+### 4. **System Tray Icon Handling (InitNotifyIconData and WndProc)**
    - Initializes the system tray icon.
    - Provides a context menu for exiting the application.
 
