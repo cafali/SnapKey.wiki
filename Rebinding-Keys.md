@@ -62,8 +62,6 @@ If you need to rebind your keys in SnapKey, follow the steps below to adjust you
 
 ![cfg](https://github.com/user-attachments/assets/0a39b349-3326-44f0-ac08-81052990ec96)
 
-For further assistance or if you encounter any issues, please consult the SnapKey documentation or reach out to the support team.
-
 ### ASCII Code List
 
 **Alphabetic Characters:**
