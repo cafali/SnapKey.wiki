@@ -28,9 +28,6 @@ If you need to rebind your keys in SnapKey, follow the steps below to adjust you
    Key2=68    
    ```
 
-![image](https://github.com/user-attachments/assets/1c4d2cfb-7bd5-4584-92a9-12161fe2eba3)
-
-
 ### 3. Find ASCII Codes
 
 - **Note**: The ASCII codes you need can be found in the list provided below in the `cfg` file.
