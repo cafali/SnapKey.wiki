@@ -3,7 +3,25 @@
 ### SnapKey Verion Updates
 **[Download Latest Release of SnapKey](https://github.com/cafali/SnapKey/releases)**
 
-SnapKey Update Log
+SnapKey Update Log - github.com/cafali/SnapKey
+
+------------------------
+
+SnapKey 1.1.7 - 01/08/2024
+
+SnapKey:
+- Renamed the **KeyA** and KeyD functions to Key1 and Key2 to reduce confusion when rebinding keys. 
+  The key bindings are now configured as follows:
+
+   Key1=65
+   Key2=68
+
+Config:
+- Updated config.cfg for the new "Key1=" and "Key2=" functions.
+
+Others:
+- Updated README.pdf
+- Updated backup.snapkey
 
 ------------------------
 
@@ -66,7 +84,7 @@ Others:
 
 ------------------------
 
-1.1.2 - 20/07/2024 (GitHub release)
+1.1.2 - 20/07/2024 (GitHub Release)
 
 SnapKey:
 - Implemented single instance restriction: Now only one instance of SnapKey can run at a time.
