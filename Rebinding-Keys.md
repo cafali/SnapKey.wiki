@@ -5,12 +5,12 @@ If you need to rebind your keys in SnapKey, follow the steps below to adjust you
 ## Steps to Rebind Keys
 ### Different Keyboard Layouts
 
-- for **AZERTY** - KeyA=**81** KeyD=**68** `(Q & D)` 
+- for **AZERTY** - Key1=**81** Key2=**68** `(Q & D)` 
 
 ![image](https://github.com/user-attachments/assets/ac282912-df5a-4453-b7d5-948e55201bcd)
 
-- for **QWERTZ** - KeyA=**65** KeyD=**68** `(A & D)`
-- for **QWERTY** - KeyA=**65** KeyD=**68** `(A & D)` 
+- for **QWERTZ** - Key1=**65** Key2=**68** `(A & D)`
+- for **QWERTY** - Key1=**65** Key2=**68** `(A & D)` 
 
 ![image](https://github.com/user-attachments/assets/12708187-f7b9-424b-a828-a424ec0a6979)
 
@@ -24,8 +24,8 @@ If you need to rebind your keys in SnapKey, follow the steps below to adjust you
 
 - **Search for the Following Lines**:
    ```plaintext
-   KeyA=65    
-   KeyD=68    
+   Key1=65    
+   Key2=68    
    ```
 
 ![image](https://github.com/user-attachments/assets/0997d730-b955-4472-ad46-c5b1c98a3807)
@@ -41,15 +41,15 @@ If you need to rebind your keys in SnapKey, follow the steps below to adjust you
 ### 4. Change the Numbers
 
 - **Instructions**: Replace the numbers with the ASCII codes of the keys you want.
-   - For example, to set 'F' (ASCII 70) for `KeyA`, change `KeyA=65` to `KeyA=70`.
-   - To set 'G' (ASCII 71) for `KeyD`, change `KeyD=68` to `KeyD=71`.
+   - For example, to set 'F' (ASCII 70) for `Key1`, change `Key1=65` to `Key1=70`.
+   - To set 'G' (ASCII 71) for `Key2`, change `Key2=68` to `Key2=71`.
 
 ### 5. Your Config File Should Look Like This
 
 - **Example Configuration (for F and G)**:
    ```plaintext
-   KeyA=70
-   KeyD=71
+   Key1=70
+   Key2=71
    ```
 
 ![image](https://github.com/user-attachments/assets/a77100b8-8600-4418-9483-912d3531fe6b)
@@ -61,7 +61,7 @@ If you need to rebind your keys in SnapKey, follow the steps below to adjust you
 
 ### **Warning**
 
-- **Important**: Do not change `KeyA=` or `KeyD=` to any other letters (e.g., `KeyF=`). You are **only allowed to modify the number** according to the **ASCII table**. Changing these labels will break the functionality of the config file, causing it to stop working.
+- **Important**: Do not change `Key1=` or `Key2=` to any other letters (e.g., `KeyF=`). You are **only allowed to modify the number** according to the **ASCII table**. Changing these labels will break the functionality of the config file, causing it to stop working.
 
 ![cfg](https://github.com/user-attachments/assets/0a39b349-3326-44f0-ac08-81052990ec96)
 
