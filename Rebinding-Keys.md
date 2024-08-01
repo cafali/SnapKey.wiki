@@ -32,7 +32,7 @@ If you need to rebind your keys in SnapKey, follow the steps below to adjust you
 
 - **Note**: The ASCII codes you need can be found in the list provided below in the `cfg` file.
 
-![image](https://github.com/user-attachments/assets/642a47e1-9dc6-4242-b448-b316a4e954c0)
+![image](https://github.com/user-attachments/assets/b5da402b-c344-4f16-8a7a-8bae2a7cc01a)
 
 
 ### 4. Change the Numbers
@@ -49,7 +49,7 @@ If you need to rebind your keys in SnapKey, follow the steps below to adjust you
    Key2=71
    ```
 
-![image](https://github.com/user-attachments/assets/a77100b8-8600-4418-9483-912d3531fe6b)
+![image](https://github.com/user-attachments/assets/de5774c3-6abb-486e-8a82-311cb67ae3e8)
 
 
 ### 6. Restart Required
@@ -59,8 +59,6 @@ If you need to rebind your keys in SnapKey, follow the steps below to adjust you
 ### **Warning**
 
 - **Important**: Do not change `Key1=` or `Key2=` to any other numbers (e.g., `Key3=`). You are **only allowed to modify the ASCII number** according to the **ASCII table**. Changing these labels will break the functionality of the config file, causing it to stop working.
-
-![cfg](https://github.com/user-attachments/assets/0a39b349-3326-44f0-ac08-81052990ec96)
 
 ### ASCII Code List
 
