@@ -1,7 +1,5 @@
-
-
 ### SnapKey Verion Updates
-## **[Download Latest Release of SnapKey](https://github.com/cafali/SnapKey/releases)**
+**[Download Latest Release of SnapKey](https://github.com/cafali/SnapKey/releases)**
 
 SnapKey Update Log - github.com/cafali/SnapKey
 
