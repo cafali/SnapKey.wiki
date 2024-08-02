@@ -51,6 +51,7 @@ press "A" instead.
 - Valorant (Unreal Engine)
 
 **Not Compatibel (reported by SnapKey users):** 
+- Black Desert (Custom Pearl Abyss Engine)
 - Call of Duty MW3 (IW Engine)
 - Counter-Strike 1.6 (GoldScr)
 - Counter-Strike Source (Source Engine)
