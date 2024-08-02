@@ -44,11 +44,11 @@ press "A" instead.
 **Compatibel:**
 - Apex Legends (Source Engine)
 - Counter-Strike 2 (Source 2 Engine)
-- Fortnite (Unreal Enginge)
+- Fortnite (Unreal Engine)
 - Overwatch 2 (Proprietary Engine)
-- PUBG: BATTLEGROUNDS (Unreal Enginge)
-- Rocket League (Unreal Enginge)
-- Valorant (Unreal Enginge)
+- PUBG: BATTLEGROUNDS (Unreal Engine)
+- Rocket League (Unreal Engine)
+- Valorant (Unreal Engine)
 
 **Not Compatibel (reported by SnapKey users):** 
 - Call of Duty MW3 (IW Engine)
