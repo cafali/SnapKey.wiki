@@ -54,7 +54,7 @@ press "A" instead.
 - Black Desert (Custom Pearl Abyss Engine)
 - Call of Duty MW3 (IW Engine)
 - Counter-Strike 1.6 (GoldScr)
-- Counter-Strike Source (Source Engine)
+- Counter-Strike Source (Source Engine (older version))
 - Rainbows Six Siege (AnvilNext 2.0)
 
 **Why are some games [not compatible](https://github.com/cafali/SnapKey/wiki/Troubleshoot#p1-snapkey-not-working-in-specific-games)?**
