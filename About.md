@@ -37,3 +37,20 @@ press "A" instead.
 - Automatically releases a previously held key when a new key (A/D) is pressed.
 
 <img src="https://github.com/user-attachments/assets/4453aba4-b9bc-45e8-8a80-80caad39347b" width="600" height="338" alt="STRAFE">
+
+
+### SnapKey in different games
+
+**Compatibel:**
+- Apex Legends
+- Counter-Strike 2
+- Fortnite
+- Overwatch 2
+- PUBG: BATTLEGROUNDS
+- Valorant
+
+**Not Compatibel:**
+- Call of Duty MW3
+- Counter-Strike 1.6
+- Counter-Strike Source
+- Rainbows Six Siege
