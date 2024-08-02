@@ -46,6 +46,7 @@ press "A" instead.
 - Counter-Strike 2 (Source 2 Engine)
 - Fortnite (Unreal Engine)
 - Overwatch 2 (Proprietary Engine)
+- Palworld (Unreal Engine)
 - PUBG: BATTLEGROUNDS (Unreal Engine)
 - Rocket League (Unreal Engine)
 - Valorant (Unreal Engine)
