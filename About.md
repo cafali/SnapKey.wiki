@@ -42,15 +42,15 @@ press "A" instead.
 ### SnapKey in different games
 
 **Compatibel:**
-- Apex Legends
-- Counter-Strike 2
-- Fortnite
-- Overwatch 2
-- PUBG: BATTLEGROUNDS
-- Valorant
+- Apex Legends (Source Engine)
+- Counter-Strike 2 (Source 2 Engine)
+- Fortnite (Unreal Enginge)
+- Overwatch 2 (Proprietary Engine)
+- PUBG: BATTLEGROUNDS (Unreal Enginge)
+- Valorant (Unreal Enginge)
 
 **Not Compatibel:**
-- Call of Duty MW3
-- Counter-Strike 1.6
-- Counter-Strike Source
-- Rainbows Six Siege
+- Call of Duty MW3 (IW Engine)
+- Counter-Strike 1.6 (GoldScr)
+- Counter-Strike Source (Source Engine)
+- Rainbows Six Siege (AnvilNext 2.0)
