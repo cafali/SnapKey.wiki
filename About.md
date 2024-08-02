@@ -57,4 +57,10 @@ press "A" instead.
 - Counter-Strike Source (Source Engine (older version))
 - Rainbows Six Siege (AnvilNext 2.0)
 
+**Unknown/Not Tested:**
+- Rust (Unity Engine)
+- DayZ (Enfusion Engine)
+- Team Fortress 2 (Source)
+
+
 **Why are some games [not compatible](https://github.com/cafali/SnapKey/wiki/Troubleshoot#p1-snapkey-not-working-in-specific-games)?**
