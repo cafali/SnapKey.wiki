@@ -56,4 +56,4 @@ press "A" instead.
 - Counter-Strike Source (Source Engine)
 - Rainbows Six Siege (AnvilNext 2.0)
 
-**Why are some games [not compatible](https://github.com/cafali/SnapKey/wiki/Troubleshoot#snapkey-not-working-in-specific-games)?**
+**Why are some games [not compatible](https://github.com/cafali/SnapKey/wiki/Troubleshoot#p1-snapkey-not-working-in-specific-games)?**
