@@ -1,5 +1,5 @@
 
-## Config File
+## Restore Config File
 
 ### SOLUTION 1: **Reset to Default Configuration (Version 1.1.6 and Later)**
 
@@ -25,6 +25,7 @@ If changes to key values don’t resolve the issue, download the default configu
 
 **Replace Existing File:**
 Replace the current `config.cfg` file in the SnapKey directory with the downloaded one.
+
 ---
 
 ## Key Configuration Issues
