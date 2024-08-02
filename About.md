@@ -45,6 +45,7 @@ press "A" instead.
 - Apex Legends (Source Engine)
 - Counter-Strike 2 (Source 2 Engine)
 - Fortnite (Unreal Engine)
+- Helldivers 2 (Custom Autodesk Stingray Engine)
 - Overwatch 2 (Proprietary Engine)
 - Palworld (Unreal Engine)
 - PUBG: BATTLEGROUNDS (Unreal Engine)
