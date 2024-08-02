@@ -1,4 +1,4 @@
-## SnapKey not working in specific games?
+## P1: SnapKey not working in specific games?
 
 ### Game Compatibility & SnapKey
 
@@ -8,7 +8,7 @@ This could lead to conflicts or unexpected behavior, where SnapKeys’s input ha
 
 For a list of known compatible and incompatible games, please refer to the **[Compatibility List](https://github.com/cafali/SnapKey/wiki/About#snapkey-in-different-games)**.
 
-## Restore Config File
+## P2: Restore Config File
 
 ### SOLUTION 1: **Reset to Default Configuration (Version 1.1.6 and Later)**
 
@@ -37,7 +37,7 @@ Replace the current `config.cfg` file in the SnapKey directory with the download
 
 ---
 
-## Key Configuration Issues
+## P3: Key Configuration Issues
 
 If you're experiencing issues with key mappings in your SnapKey setup, follow this guide to identify and resolve the problem.
 
@@ -88,7 +88,7 @@ By following this structured approach, you can troubleshoot key mapping issues a
 
 ---
 
-## Error: Failed to Restore Config from Backup
+## P4: Error - Failed to Restore Config from Backup
 
 - **Issue**: Either the `meta` folder is missing or the `snapkey.backup` file is missing from the `meta` folder.
 - **Solution**: 
@@ -98,7 +98,7 @@ By following this structured approach, you can troubleshoot key mapping issues a
 ![image](https://github.com/user-attachments/assets/e31ae66b-d473-474b-9bbe-c1c34abf9d6b)
 
 
-## Keyboard Ghosting (Hardware Limitation)
+## P5: Keyboard Ghosting (Hardware Limitation)
 
 **Since SnapKey is designed to work with all keyboards, it's important to note that not every keyboard will support its full functionality. Some inexpensive keyboards have a limitation that only allows 2 or 3 keys to be pressed simultaneously.**
 
