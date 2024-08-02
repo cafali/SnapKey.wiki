@@ -6,7 +6,7 @@ Some game engines might not interact well with SnapKey/global hooks, especially 
 
 This could lead to conflicts or unexpected behavior, where SnapKeys’s input handling interferes with the game input detection.
 
-For a list of known compatible and incompatible applications, please refer to the compatibility list available [here](https://github.com/cafali/SnapKey/wiki/About#snapkey-in-different-games).
+For a list of known compatible and incompatible games, please refer to the compatibility list available [here](https://github.com/cafali/SnapKey/wiki/About#snapkey-in-different-games).
 
 ## Restore Config File
 
