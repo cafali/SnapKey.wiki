@@ -1,20 +1,7 @@
-## Config File Issues
 
-Managing your configuration file might help. Follow these steps:
+## Config File
 
----
-### SOLUTION 1: **Download and Replace Configuration File**
-
-**Download a Fresh Config File:**
-If changes to key values don’t resolve the issue, download the default configuration file:
-- [Download vanilla config.cfg](https://github.com/cafali/SnapKey/blob/main/config.cfg)
-
-**Replace Existing File:**
-Replace the current `config.cfg` file in the SnapKey directory with the downloaded one.
-
----
-
-### SOLUTION 2: **Reset to Default Configuration (Version 1.1.6 and Later)**
+### SOLUTION 1: **Reset to Default Configuration (Version 1.1.6 and Later)**
 
 For versions **1.1.6** and later, you can reset to the default configuration as follows:
 
@@ -29,8 +16,15 @@ For versions **1.1.6** and later, you can reset to the default configuration as 
 
      
 ![image](https://github.com/user-attachments/assets/e97bcfc1-2851-420b-b0c5-bd08ffe7b9ee)
+---
+### SOLUTION 2: **Download and Replace Configuration File**
 
+**Download a Fresh Config File:**
+If changes to key values don’t resolve the issue, download the default configuration file:
+- [Download vanilla config.cfg](https://github.com/cafali/SnapKey/blob/main/config.cfg)
 
+**Replace Existing File:**
+Replace the current `config.cfg` file in the SnapKey directory with the downloaded one.
 ---
 
 ## Key Configuration Issues
