@@ -10,14 +10,15 @@ SnapKey Update Log - github.com/cafali/SnapKey
 SnapKey 1.1.7 - 01/08/2024
 
 SnapKey:
-- Renamed the **KeyA** and KeyD functions to Key1 and Key2 to reduce confusion when rebinding keys. 
+- Renamed the **KeyA** and **KeyD** functions to **Key1** and **Key2** to reduce confusion when rebinding keys. 
   The key bindings are now configured as follows:
 
-   Key1=65
-   Key2=68
+  Key1=65
+
+  Key2=68
 
 Config:
-- Updated config.cfg for the new "Key1=" and "Key2=" functions.
+- Updated config.cfg for the new **Key1=** and **Key2=** functions.
 
 Others:
 - Updated README.pdf
