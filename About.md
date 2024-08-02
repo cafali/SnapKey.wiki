@@ -49,7 +49,7 @@ press "A" instead.
 - PUBG: BATTLEGROUNDS (Unreal Enginge)
 - Valorant (Unreal Enginge)
 
-**Not Compatibel:**
+**Not Compatibel (reported by SnapKey users):** 
 - Call of Duty MW3 (IW Engine)
 - Counter-Strike 1.6 (GoldScr)
 - Counter-Strike Source (Source Engine)
