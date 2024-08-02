@@ -47,6 +47,7 @@ press "A" instead.
 - Fortnite (Unreal Enginge)
 - Overwatch 2 (Proprietary Engine)
 - PUBG: BATTLEGROUNDS (Unreal Enginge)
+- Rocket League (Unreal Enginge)
 - Valorant (Unreal Enginge)
 
 **Not Compatibel (reported by SnapKey users):** 
