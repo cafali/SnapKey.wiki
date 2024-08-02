@@ -1,6 +1,6 @@
 ## SnapKey not working in specific games?
 
-### Application/Game Compatibility:
+### Application/Game Compatibility
 
 Some game engines might not interact well with SnapKey/global hooks, especially if they use custom or non-standard input handling.
 This could lead to conflicts or unexpected behavior, where your application’s input handling interferes with the game or other software.
