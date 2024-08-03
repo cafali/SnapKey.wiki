@@ -6,19 +6,17 @@ SnapKey is a lightweight, open-source utility designed to enhance keyboard input
 - **Free and Open Source:** SnapKey is available for free and its development is driven by the community, ensuring transparency and ongoing improvements.
 - **Universal Keyboard Compatibility:** Works with all types of keyboards.
 - **System Tray Integration:** Accessible directly from the system tray for convenience.
-- **Automatic Key Release:** Automatically releases a previously held key when a new key (A/D) is pressed.
-- **Improved Input Management:** Prevents input conflicts by managing A and D key transitions.
+- **Automatic Key Release:** Automatically releases a previously held key when a new key (AD/WS) is pressed.
+- **Improved Input Management:** Prevents input conflicts by managing the WASD key transitions.
 - **Enhanced Game Precision:** Optimizes counter-strafing movements in games for better accuracy.
 - **Customizable Key Binding:** Allows key rebinding through ASCII codes specified in the configuration file.
 - **Sticky Keys Feature:** Tracks the state of a pressed key, temporarily overriding it when a new key is pressed.
 - **Simple Configuration:** Easy to modify key settings using a text editor and ASCII codes.
 - **Linux Support Guide:** Available guide for running SnapKey on Linux systems.
 
-### Preventing simultaneous pressing of both the A and D keys
+### SnapKey prevents simultaneous movement key conflicts (AD / WS)
 
-- In many FPS games, pressing both the A and D keys simultaneously typically results in the game recognizing conflicting inputs. SnapKey automatically releases the previously held key when a new key input is detected.
-
-![test](https://github.com/user-attachments/assets/20c0bad9-a33b-4c5a-8f85-bb8a21f0d951)
+- In many FPS games, pressing both the A and D keys simultaneously typically results in the game recognizing conflicting inputs. SnapKey automatically releases the previously held key when a new key input is detected. (AD / WS)
 
 
 
