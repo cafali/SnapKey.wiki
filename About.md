@@ -42,7 +42,6 @@ press "A" instead.
 ### SnapKey in different games
 
 **Compatibel:**
-- Apex Legends (Source Engine)
 - Counter-Strike 2 (Source 2 Engine)
 - Fortnite (Unreal Engine)
 - Helldivers 2 (Custom Autodesk Stingray Engine)
@@ -60,6 +59,7 @@ press "A" instead.
 - Rainbows Six Siege (AnvilNext 2.0)
 
 **Unknown/Not Tested:**
+- Apex Legends (Source Engine)
 - Rust (Unity Engine)
 - DayZ (Enfusion Engine)
 - Team Fortress 2 (Source Engine)
