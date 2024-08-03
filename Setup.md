@@ -26,7 +26,7 @@ Setting up SnapKey is straightforward. Follow these steps to get started:
 2. **Verify Operation:**
    - Ensure that the SnapKey icon is visible in the system tray, indicating that the application is running.
 
-   ![System Tray Icon](https://github.com/user-attachments/assets/26c08735-76f2-4bc0-aa75-44c9a866b453)
+   ![image](https://github.com/user-attachments/assets/0e503c3e-0669-4876-a0c6-75f669b23e75)
 
 
 #### 3. **Using SnapKey**
