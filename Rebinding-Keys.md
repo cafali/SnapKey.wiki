@@ -7,12 +7,12 @@ If you need to rebind your keys in SnapKey, follow the steps below to adjust you
 
 - for AZERTY - Key1=81 Key2=68 / Key3=90 Key4=82 (QD / ZS)
 
-![image](https://github.com/user-attachments/assets/e602e5c5-d08e-4c2e-90cb-6c5156b31124)
 
-- for QWERTZ - Key1=65 Key2=68 / Key3=87 Key4=83 (AD / WS)
-- for QWERTY - Key1=65 Key2=68 / Key3=87 Key4=83 (AD / WS)
 
-![image](https://github.com/user-attachments/assets/736544fb-6c12-4776-988f-e1c4221f2f9a)
+- for QWERTZ - Key1=65 Key2=68 / Key3=83 Key4=87 (AD / SW)
+- for QWERTY - Key1=65 Key2=68 / Key3=83 Key4=87 (AD / SW)
+
+
 
 
 ### 1. Open the Config File
