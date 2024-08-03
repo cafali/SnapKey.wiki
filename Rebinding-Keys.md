@@ -5,10 +5,7 @@ If you need to rebind your keys in SnapKey, follow the steps below to adjust you
 ## Steps to Rebind Keys
 ### Different Keyboard Layouts
 
-- for AZERTY - Key1=81 Key2=68 / Key3=90 Key4=82 (QD / ZS)
-
-
-
+- for AZERTY - Key1=81 Key2=68 / Key3=83 Key4=90 (QD / SZ)
 - for QWERTZ - Key1=65 Key2=68 / Key3=83 Key4=87 (AD / SW)
 - for QWERTY - Key1=65 Key2=68 / Key3=83 Key4=87 (AD / SW)
 
