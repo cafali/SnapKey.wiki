@@ -46,9 +46,9 @@ If you need to rebind your keys in SnapKey, follow the steps below to adjust you
    ```plaintext
    Key1=70
    Key2=71
+   Key3=83
+   Key4=85
    ```
-
-![image](https://github.com/user-attachments/assets/8d1326e7-1423-4100-a549-9156cfbc1e38)
 
 
 ### 6. Restart Required
