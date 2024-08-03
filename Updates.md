@@ -5,6 +5,31 @@ SnapKey Update Log - github.com/cafali/SnapKey
 
 ------------------------
 
+SnapKey 1.1.8 - 03/08/2024
+
+SnapKey:
+- Multi-Key Support: SnapKey now supports simultaneous use of up to 4 keys. 
+- The keys are divided into two independent groups:
+  - Group 1: Key1 and Key2
+  - Group 2: Key3 and Key4
+
+- Independent Key Handling: Keys from Group 1 (Key1 & Key2) operate independently of keys from Group 2 (Key3 & Key4). 
+
+Pressing a key from Group 1 will not automatically cancel a key from Group 2.
+
+Default Key Configuration:
+- Key1=65
+- Key2=68
+- Key3=87
+- Key4=85
+
+Others:
+- Updated config.cfg
+- Updated README.pdf
+- Updated backup.snapkey
+
+------------------------
+
 SnapKey 1.1.7 - 01/08/2024
 
 SnapKey:
