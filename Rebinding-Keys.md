@@ -92,6 +92,13 @@ If you need to rebind your keys in SnapKey, follow the steps below to adjust you
 - `Y` - 89
 - `Z` - 90
 
+**Arrow Keys:**
+- `Up` - 38
+- `Down` - 40
+- `Left` - 37
+- `Righ` - 39
+
+
 **Special Keys:**
 - `SPACE` - 32
 - `!` - 33
