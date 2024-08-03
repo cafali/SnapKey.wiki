@@ -23,8 +23,8 @@ If you need to rebind your keys in SnapKey, follow the steps below to adjust you
    ```plaintext
      key1=81
      key2=68
-     key3=90
-     key4=82 
+     key3=83
+     key4=85 
    ```
 
 ### 3. Find ASCII Codes
