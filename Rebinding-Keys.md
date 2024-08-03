@@ -24,7 +24,7 @@ If you need to rebind your keys in SnapKey, follow the steps below to adjust you
      key1=81
      key2=68
      key3=83
-     key4=85 
+     key4=87 
    ```
 
 ### 3. Find ASCII Codes
@@ -47,7 +47,7 @@ If you need to rebind your keys in SnapKey, follow the steps below to adjust you
    Key1=70
    Key2=71
    Key3=83
-   Key4=85
+   Key4=87
    ```
 
 
