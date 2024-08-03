@@ -5,14 +5,14 @@ If you need to rebind your keys in SnapKey, follow the steps below to adjust you
 ## Steps to Rebind Keys
 ### Different Keyboard Layouts
 
-- for **AZERTY** - Key1=**81** Key2=**68** `(Q & D)` 
+- for AZERTY - Key1=81 Key2=68 / Key3=90 Key4=82 (QD / ZS)
 
-![image](https://github.com/user-attachments/assets/4dd94724-3626-4e62-84b6-ebaa074b33d7)
+![image](https://github.com/user-attachments/assets/e602e5c5-d08e-4c2e-90cb-6c5156b31124)
 
-- for **QWERTZ** - Key1=**65** Key2=**68** `(A & D)`
-- for **QWERTY** - Key1=**65** Key2=**68** `(A & D)` 
+- for QWERTZ - Key1=65 Key2=68 / Key3=87 Key4=83 (AD / WS)
+- for QWERTY - Key1=65 Key2=68 / Key3=87 Key4=83 (AD / WS)
 
-![image](https://github.com/user-attachments/assets/0b9d289a-7f51-49dd-93da-c9d82985e4af)
+![image](https://github.com/user-attachments/assets/736544fb-6c12-4776-988f-e1c4221f2f9a)
 
 
 ### 1. Open the Config File
@@ -24,15 +24,17 @@ If you need to rebind your keys in SnapKey, follow the steps below to adjust you
 
 - **Search for the Following Lines**:
    ```plaintext
-   Key1=65    
-   Key2=68    
+     key1=81
+     key2=68
+     key3=90
+     key4=82 
    ```
 
 ### 3. Find ASCII Codes
 
 - **Note**: The ASCII codes you need can be found in the list provided below in the `cfg` file.
 
-![image](https://github.com/user-attachments/assets/b5da402b-c344-4f16-8a7a-8bae2a7cc01a)
+![image](https://github.com/user-attachments/assets/af2c530b-fc9d-4edf-add6-3a192e7a2300)
 
 
 ### 4. Change the Numbers
