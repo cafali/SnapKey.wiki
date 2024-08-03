@@ -8,6 +8,7 @@ SnapKey is a lightweight, open-source utility designed to enhance keyboard input
 - **System Tray Integration:** Accessible directly from the system tray for convenience.
 - **Automatic Key Release:** Automatically releases a previously held key when a new key (AD/WS) is pressed.
 - **Improved Input Management:** Prevents input conflicts by managing the WASD key transitions.
+- **Supports 4 keys shared across 2 groups (AD / WS)**
 - **Enhanced Game Precision:** Optimizes counter-strafing movements in games for better accuracy.
 - **Customizable Key Binding:** Allows key rebinding through ASCII codes specified in the configuration file.
 - **Sticky Keys Feature:** Tracks the state of a pressed key, temporarily overriding it when a new key is pressed.
