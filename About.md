@@ -14,6 +14,7 @@ SnapKey is a lightweight, open-source utility designed to enhance keyboard input
 - **Sticky Keys Feature:** Tracks the state of a pressed key, temporarily overriding it when a new key is pressed.
 - **Simple Configuration:** Easy to modify key settings using a text editor and ASCII codes.
 - **Linux Support Guide:** Available guide for running SnapKey on Linux systems.
+- **AutoHotKey**: SnapKey does not use AutoHotkey or similar tools; its features rely solely on Windows API functions.
 
 ### SnapKey prevents simultaneous movement key conflicts (AD / WS)
 
