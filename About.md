@@ -49,6 +49,7 @@ press "A" instead.
 - Palworld (Unreal Engine)
 - PUBG: BATTLEGROUNDS (Unreal Engine)
 - Rocket League (Unreal Engine)
+- Suicide Squad: Kill the Justice League (Unreal Engine)
 - Valorant (Unreal Engine)
 
 **Not Compatibel (reported by SnapKey users):** 
