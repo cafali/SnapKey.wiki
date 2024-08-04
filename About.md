@@ -66,6 +66,6 @@ press "A" instead.
 - Rust (Unity Engine)
 - DayZ (Enfusion Engine)
 - Team Fortress 2 (Source Engine)
-
+- Minecraft
 
 **Why are some games [not compatible](https://github.com/cafali/SnapKey/wiki/Troubleshoot#p1-snapkey-not-working-in-specific-games)?**
