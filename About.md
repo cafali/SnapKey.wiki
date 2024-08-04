@@ -48,6 +48,7 @@ press "A" instead.
 - Overwatch 2 (Proprietary Engine)
 - Palworld (Unreal Engine)
 - PUBG: BATTLEGROUNDS (Unreal Engine)
+- RoboCop: Rogue City (Unreal Engine)
 - Rocket League (Unreal Engine)
 - Suicide Squad: Kill the Justice League (Unreal Engine)
 - Valorant (Unreal Engine)
