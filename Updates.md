@@ -20,8 +20,8 @@ Pressing a key from Group 1 will not automatically cancel a key from Group 2.
 Default Key Configuration:
 - Key1=65
 - Key2=68
-- Key3=87
-- Key4=85
+- Key3=83
+- Key4=87
 
 Others:
 - Updated config.cfg
