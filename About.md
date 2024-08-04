@@ -52,6 +52,7 @@ press "A" instead.
 - Valorant (Unreal Engine)
 
 **Not Compatibel (reported by SnapKey users):** 
+- Apex Legends (Source Engine)
 - Black Desert (Custom Pearl Abyss Engine)
 - Call of Duty MW3 (IW Engine)
 - Counter-Strike 1.6 (GoldScr)
@@ -59,7 +60,6 @@ press "A" instead.
 - Rainbows Six Siege (AnvilNext 2.0)
 
 **Unknown/Not Tested:**
-- Apex Legends (Source Engine)
 - Rust (Unity Engine)
 - DayZ (Enfusion Engine)
 - Team Fortress 2 (Source Engine)
