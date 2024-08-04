@@ -60,6 +60,7 @@ press "A" instead.
 - Counter-Strike 1.6 (GoldScr)
 - Counter-Strike Source (Source Engine (older version))
 - Rainbows Six Siege (AnvilNext 2.0)
+- Roblox (Orge Engine)
 
 **Unknown/Not Tested:**
 - Rust (Unity Engine)
