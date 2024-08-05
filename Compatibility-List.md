@@ -49,6 +49,8 @@ Help us improve our compatibility list by sharing your feedback on our [discussi
 - Minecraft (Bedrock Engine)
 - Payday 2 (Diesel Engine)
 - Payday 3 (Unreal Engine)
+- Rust (Unity Engine)
+- Team Fortress 2 (Source Engine)
 - THE FINALS (Unreal Engine)
 
 ## Single Player/Co-op
@@ -60,7 +62,5 @@ Help us improve our compatibility list by sharing your feedback on our [discussi
 - Portal 2 (Source Engine)
 - Postal 4: No Regerts (Unreal Engine)
 - Ready or Not (Unreal Engine)
-- Rust (Unity Engine)
 - Sons Of The Forest (Unity Engine)
 - The Forest (Unity Engine)
-- Team Fortress 2 (Source Engine)
