@@ -42,4 +42,5 @@ Help us improve our compatibility list by sharing your feedback on our [discussi
 - Payday 3 (Unreal Engine)
 - Sons Of The Forest (Unity Engine)
 - The Forest (Unity Engine)
+- Elden Ring (FromEngine)
 
