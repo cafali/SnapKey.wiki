@@ -31,9 +31,11 @@ While we’ve made every effort to include the most relevant titles, not all gam
 - Counter-Strike 1.6 (GoldScr)
 - Counter-Strike Source (Source Engine)
 - Grand Theft Auto Online (Rage Engine)
+- Minecraft Java Edition (Bedrock Engine)
 - Rainbows Six Siege (AnvilNext 2.0)
 - Roblox (Orge Engine) 
 - XDefiant (Snowdrop Engine)
+
 
 ## Single Player/Co-op
 - Grand Theft Auto V (Rage Engine)
