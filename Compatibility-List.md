@@ -34,7 +34,7 @@ While we’ve made every effort to include the most relevant titles, not all gam
 **Why are some games [not compatible](https://github.com/cafali/SnapKey/wiki/Troubleshoot#p1-snapkey-not-working-in-specific-games)?**
 
 
-## **Unknown/Not Tested ⚠️**
+# **Unknown/Not Tested ⚠️**
 Help us improve our compatibility list by sharing your feedback on our [discussion page](https://github.com/cafali/SnapKey/discussions/40)
 - Rust (Unity Engine)
 - DayZ (Enfusion Engine)
