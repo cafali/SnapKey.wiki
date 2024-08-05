@@ -51,4 +51,4 @@ Help us improve our compatibility list by sharing your feedback on our [discussi
 - FarCry6 (Dunia 2 Engine)
 - CyberPunk 2077 (REDengine)
 - Hogwarts Legacy (Unreal Engine)
-
+- Portal 2 (Source Engine)
