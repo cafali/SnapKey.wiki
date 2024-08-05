@@ -25,7 +25,6 @@ While we’ve made every effort to include the most relevant titles, not all gam
 - Rainbows Six Siege (AnvilNext 2.0)
 - Roblox (Orge Engine)
 
-
 **Why are some games [not compatible](https://github.com/cafali/SnapKey/wiki/Troubleshoot#p1-snapkey-not-working-in-specific-games)?**
 
 
@@ -38,5 +37,7 @@ While we’ve made every effort to include the most relevant titles, not all gam
 - Grand Theft Auto V (Rage Engine)
 - Euro Truck Simulator 2 (Prism3D)
 - Forza Horizon Games (Forza Tech)
+- Payday 2 (Diesel Engine)
+- Payday 3 (Unreal Engine)
 
 
