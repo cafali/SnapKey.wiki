@@ -63,8 +63,6 @@ Help us improve our compatibility list by sharing your feedback on our [discussi
 - Rust (Unity Engine)
 - Team Fortress 2 (Source Engine)
 - THE FINALS (Unreal Engine)
+- Quake Champions (id Tech Saber3D Engine)
 
-## Single Player/Co-op
-- Elden Ring (FromEngine)
-- FarCry6 (Dunia 2 Engine)
-- Portal 2 (Source Engine)
+
