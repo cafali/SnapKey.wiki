@@ -1,6 +1,9 @@
 Please note that the following list has been compiled **based on the feedback we received and our own testing of the games**. 
 While we’ve made every effort to include the most relevant titles, not all games may be featured here. We appreciate your input and have taken it into account to ensure the information provided is as accurate and helpful as possible.
 
+
+**Help us improve our compatibility list by sharing your feedback on our [discussion page](https://github.com/cafali/SnapKey/discussions/40).**
+
 ## **Compatible Games ✅**
 - Counter-Strike 2 (Source 2 Engine)
 - Fortnite (Unreal Engine)
