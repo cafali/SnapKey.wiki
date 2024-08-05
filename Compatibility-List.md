@@ -53,7 +53,6 @@ Help us improve our compatibility list by sharing your feedback on our [discussi
 - Call of Duty: Warzone (IW Engine)
 - DayZ (Enfusion Engine)
 - Destiny 2 (Tiger Engine)
-- Euro Truck Simulator 2 (Prism3D)
 - Forza Horizon Games (Forza Tech)
 - Payday 2 (Diesel Engine)
 - Rust (Unity Engine)
