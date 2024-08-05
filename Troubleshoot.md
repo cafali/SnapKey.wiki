@@ -2,9 +2,9 @@
 
 ### Game Compatibility & SnapKey
 
-Some game engines might not interact well with SnapKey/global hooks, especially if they use custom or non-standard input handling.
+Some game engines use custom or non-standard input handling, which can sometimes cause conflicts or unexpected behavior. For example, SnapKeys’ input handling via the Windows API might interfere with the game’s input methods, leading to issues where the game does not correctly recognize inputs.
 
-This could lead to conflicts or unexpected behavior, where SnapKeys’s input handling interferes with the game input detection.
+Based on observation, these issues predominantly occur with older or custom in-house engines.
 
 For a list of known compatible and incompatible games, please refer to the **[Compatibility List](https://github.com/cafali/SnapKey/wiki/Compatibility-List)**.
 
