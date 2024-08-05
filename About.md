@@ -67,5 +67,7 @@ press "A" instead.
 - DayZ (Enfusion Engine)
 - Team Fortress 2 (Source Engine)
 - Minecraft (Bedrock Engine)
+- Grand Theft Auto V (Rage Engine)
+
 
 **Why are some games [not compatible](https://github.com/cafali/SnapKey/wiki/Troubleshoot#p1-snapkey-not-working-in-specific-games)?**
