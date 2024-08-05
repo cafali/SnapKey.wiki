@@ -8,7 +8,7 @@ While we’ve made every effort to include the most relevant titles, not all gam
 - Counter-Strike 2 (Source 2 Engine)
 - Fortnite (Unreal Engine)
 - Helldivers 2 (Custom Autodesk Stingray Engine)
-- Overwatch 2 (Proprietary Engine)
+- Overwatch 2 (Domino Engine)
 - Palworld (Unreal Engine)
 - PUBG: BATTLEGROUNDS (Unreal Engine)
 - RoboCop: Rogue City (Unreal Engine)
