@@ -36,6 +36,7 @@ While we’ve made every effort to include the most relevant titles, not all gam
 
 # **Unknown/Not Tested ⚠️**
 Help us improve our compatibility list by sharing your feedback on our [discussion page](https://github.com/cafali/SnapKey/discussions/40)
+- Call of Duty: Warzone (IW Engine)
 - Rust (Unity Engine)
 - DayZ (Enfusion Engine)
 - Team Fortress 2 (Source Engine)
