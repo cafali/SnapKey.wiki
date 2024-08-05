@@ -30,9 +30,13 @@ While we’ve made every effort to include the most relevant titles, not all gam
 - Call of Duty MW3 (IW Engine)
 - Counter-Strike 1.6 (GoldScr)
 - Counter-Strike Source (Source Engine)
+- Grand Theft Auto Online (Rage Engine)
 - Rainbows Six Siege (AnvilNext 2.0)
 - Roblox (Orge Engine) 
 - XDefiant (Snowdrop Engine)
+
+## Single Player/Co-op
+- Grand Theft Auto V (Rage Engine)
 
 **Why are some games [not compatible](https://github.com/cafali/SnapKey/wiki/Troubleshoot#p1-snapkey-not-working-in-specific-games)?**
 
@@ -58,7 +62,6 @@ Help us improve our compatibility list by sharing your feedback on our [discussi
 ## Single Player/Co-op
 - Elden Ring (FromEngine)
 - FarCry6 (Dunia 2 Engine)
-- Grand Theft Auto V (Rage Engine)
 - Portal 2 (Source Engine)
 - Postal 4: No Regerts (Unreal Engine)
 - Ready or Not (Unreal Engine)
