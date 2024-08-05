@@ -1,0 +1,32 @@
+### SnapKey in different games
+
+**Compatibel:**
+- Counter-Strike 2 (Source 2 Engine)
+- Fortnite (Unreal Engine)
+- Helldivers 2 (Custom Autodesk Stingray Engine)
+- Overwatch 2 (Proprietary Engine)
+- Palworld (Unreal Engine)
+- PUBG: BATTLEGROUNDS (Unreal Engine)
+- RoboCop: Rogue City (Unreal Engine)
+- Rocket League (Unreal Engine)
+- Suicide Squad: Kill the Justice League (Unreal Engine)
+- Valorant (Unreal Engine)
+
+**Not Compatibel (reported by SnapKey users):** 
+- Apex Legends (Source Engine)
+- Black Desert (Custom Pearl Abyss Engine)
+- Call of Duty MW3 (IW Engine)
+- Counter-Strike 1.6 (GoldScr)
+- Counter-Strike Source (Source Engine)
+- Rainbows Six Siege (AnvilNext 2.0)
+- Roblox (Orge Engine)
+
+**Unknown/Not Tested:**
+- Rust (Unity Engine)
+- DayZ (Enfusion Engine)
+- Team Fortress 2 (Source Engine)
+- Minecraft (Bedrock Engine)
+- Grand Theft Auto V (Rage Engine)
+
+
+**Why are some games [not compatible](https://github.com/cafali/SnapKey/wiki/Troubleshoot#p1-snapkey-not-working-in-specific-games)?**
