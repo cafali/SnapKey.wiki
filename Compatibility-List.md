@@ -43,4 +43,5 @@ Help us improve our compatibility list by sharing your feedback on our [discussi
 - Sons Of The Forest (Unity Engine)
 - The Forest (Unity Engine)
 - Elden Ring (FromEngine)
+- FarCry6 (Dunia 2 Engine)
 
