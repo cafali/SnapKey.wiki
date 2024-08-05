@@ -4,19 +4,25 @@ While we’ve made every effort to include the most relevant titles, not all gam
 
 **Help us improve our compatibility list by sharing your feedback on our [discussion page](https://github.com/cafali/SnapKey/discussions/40).**
 
-## **Compatible Games ✅**
+# **Compatible Games ✅**
+## Online
 - Counter-Strike 2 (Source 2 Engine)
 - Fortnite (Unreal Engine)
 - Helldivers 2 (Custom Autodesk Stingray Engine)
 - Overwatch 2 (Domino Engine)
 - Palworld (Unreal Engine)
 - PUBG: BATTLEGROUNDS (Unreal Engine)
-- RoboCop: Rogue City (Unreal Engine)
 - Rocket League (Unreal Engine)
-- Suicide Squad: Kill the Justice League (Unreal Engine)
 - Valorant (Unreal Engine)
 
-## **Not Compatibel Games ⛔** 
+## Single Player
+- RoboCop: Rogue City (Unreal Engine)
+- Suicide Squad: Kill the Justice League (Unreal Engine)
+
+
+# **Not Compatibel Games ⛔** 
+
+## Online
 - Apex Legends (Source Engine)
 - Black Desert (Custom Pearl Abyss Engine)
 - Call of Duty MW3 (IW Engine)
