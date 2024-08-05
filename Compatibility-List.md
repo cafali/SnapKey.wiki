@@ -39,5 +39,6 @@ While we’ve made every effort to include the most relevant titles, not all gam
 - Forza Horizon Games (Forza Tech)
 - Payday 2 (Diesel Engine)
 - Payday 3 (Unreal Engine)
-
+- Sons Of The Forest (Unity Engine)
+- The Forest (Unity Engine)
 
