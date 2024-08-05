@@ -10,7 +10,7 @@
 - Suicide Squad: Kill the Justice League (Unreal Engine)
 - Valorant (Unreal Engine)
 
-## **Not Compatibel Games ⛔ (reported by SnapKey users)** 
+## **Not Compatibel Games ⛔** 
 - Apex Legends (Source Engine)
 - Black Desert (Custom Pearl Abyss Engine)
 - Call of Duty MW3 (IW Engine)
