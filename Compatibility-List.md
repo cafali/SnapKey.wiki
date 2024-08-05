@@ -15,6 +15,7 @@ While we’ve made every effort to include the most relevant titles, not all gam
 - Valorant (Unreal Engine)
 
 ## Single Player/Co-op
+- CyberPunk 2077 (REDengine)
 - Hogwarts Legacy (Unreal Engine)
 - Postal 2 (Unreal Engine)
 - RoboCop: Rogue City (Unreal Engine)
@@ -55,7 +56,6 @@ Help us improve our compatibility list by sharing your feedback on our [discussi
 - THE FINALS (Unreal Engine)
 
 ## Single Player/Co-op
-- CyberPunk 2077 (REDengine)
 - Elden Ring (FromEngine)
 - FarCry6 (Dunia 2 Engine)
 - Grand Theft Auto V (Rage Engine)
