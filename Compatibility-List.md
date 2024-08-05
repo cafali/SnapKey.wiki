@@ -15,6 +15,7 @@ While we’ve made every effort to include the most relevant titles, not all gam
 - Valorant (Unreal Engine)
 
 ## Single Player/Co-op
+- Hogwarts Legacy (Unreal Engine)
 - Postal 2 (Unreal Engine)
 - RoboCop: Rogue City (Unreal Engine)
 - Suicide Squad: Kill the Justice League (Unreal Engine)
@@ -58,7 +59,6 @@ Help us improve our compatibility list by sharing your feedback on our [discussi
 - Elden Ring (FromEngine)
 - FarCry6 (Dunia 2 Engine)
 - Grand Theft Auto V (Rage Engine)
-- Hogwarts Legacy (Unreal Engine)
 - Portal 2 (Source Engine)
 - Postal 4: No Regerts (Unreal Engine)
 - Ready or Not (Unreal Engine)
