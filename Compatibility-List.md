@@ -42,6 +42,7 @@ Help us improve our compatibility list by sharing your feedback on our [discussi
 - DayZ (Enfusion Engine)
 - Team Fortress 2 (Source Engine)
 - Minecraft (Bedrock Engine)
+- THE FINALS (Unreal Engine)
 - Destiny 2 (Tiger Engine)
 - Grand Theft Auto V (Rage Engine)
 - Euro Truck Simulator 2 (Prism3D)
