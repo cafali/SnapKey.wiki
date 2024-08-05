@@ -34,5 +34,6 @@ While we’ve made every effort to include the most relevant titles, not all gam
 - Team Fortress 2 (Source Engine)
 - Minecraft (Bedrock Engine)
 - Grand Theft Auto V (Rage Engine)
+- Euro Truck Simulator 2 (Prism3D)
 
 
