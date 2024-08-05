@@ -19,6 +19,10 @@
 - Rainbows Six Siege (AnvilNext 2.0)
 - Roblox (Orge Engine)
 
+
+**Why are some games [not compatible](https://github.com/cafali/SnapKey/wiki/Troubleshoot#p1-snapkey-not-working-in-specific-games)?**
+
+
 ## **Unknown/Not Tested ⚠️**
 - Rust (Unity Engine)
 - DayZ (Enfusion Engine)
@@ -27,4 +31,3 @@
 - Grand Theft Auto V (Rage Engine)
 
 
-**Why are some games [not compatible](https://github.com/cafali/SnapKey/wiki/Troubleshoot#p1-snapkey-not-working-in-specific-games)?**
