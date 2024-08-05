@@ -10,6 +10,10 @@
 - **[Code Breakdown 🧠](https://github.com/cafali/SnapKey/wiki/Code-Breakdown)**  
   Dive into the details of SnapKey’s code structure.
 
+- **[Compatibility List 🎮](https://github.com/cafali/SnapKey/wiki/Compatibility-List)**  
+  List of games compatible/not compatible with SnapKey.
+
+
 - **[FAQ❓](https://github.com/cafali/SnapKey/wiki/FAQ)**  
   Find answers to common questions about Snapkey.
 
