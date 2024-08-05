@@ -44,4 +44,5 @@ Help us improve our compatibility list by sharing your feedback on our [discussi
 - The Forest (Unity Engine)
 - Elden Ring (FromEngine)
 - FarCry6 (Dunia 2 Engine)
+- CyberPunk 2077 (REDengine)
 
