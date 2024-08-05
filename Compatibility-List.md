@@ -42,10 +42,6 @@ While we’ve made every effort to include the most relevant titles, not all gam
 - Roblox (Orge Engine) 
 - XDefiant (Snowdrop Engine)
 
-
-## Single Player/Co-op
-- Grand Theft Auto V (Rage Engine)
-
 **Why are some games [not compatible](https://github.com/cafali/SnapKey/wiki/Troubleshoot#p1-snapkey-not-working-in-specific-games)?**
 
 
