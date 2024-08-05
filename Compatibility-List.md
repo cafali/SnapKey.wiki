@@ -20,6 +20,7 @@ While we’ve made every effort to include the most relevant titles, not all gam
 - Postal 2 (Unreal Engine)
 - RoboCop: Rogue City (Unreal Engine)
 - Suicide Squad: Kill the Justice League (Unreal Engine)
+- The Forest (Unity Engine)
 
 
 # **Incompatible Games ⛔** 
