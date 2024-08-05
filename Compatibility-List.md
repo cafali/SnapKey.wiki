@@ -1,4 +1,4 @@
-## **Compatible Games ✅:**
+## **Compatible Games ✅**
 - Counter-Strike 2 (Source 2 Engine)
 - Fortnite (Unreal Engine)
 - Helldivers 2 (Custom Autodesk Stingray Engine)
@@ -10,7 +10,7 @@
 - Suicide Squad: Kill the Justice League (Unreal Engine)
 - Valorant (Unreal Engine)
 
-## **Not Compatibel Games ⛔ (reported by SnapKey users):** 
+## **Not Compatibel Games ⛔ (reported by SnapKey users)** 
 - Apex Legends (Source Engine)
 - Black Desert (Custom Pearl Abyss Engine)
 - Call of Duty MW3 (IW Engine)
@@ -19,7 +19,7 @@
 - Rainbows Six Siege (AnvilNext 2.0)
 - Roblox (Orge Engine)
 
-## **Unknown/Not Tested ⚠️:**
+## **Unknown/Not Tested ⚠️**
 - Rust (Unity Engine)
 - DayZ (Enfusion Engine)
 - Team Fortress 2 (Source Engine)
