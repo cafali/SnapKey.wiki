@@ -20,7 +20,7 @@ While we’ve made every effort to include the most relevant titles, not all gam
 - Suicide Squad: Kill the Justice League (Unreal Engine)
 
 
-# **Not Compatibel Games ⛔** 
+# **Not Compatible Games ⛔** 
 
 ## Online
 - Apex Legends (Source Engine)
