@@ -57,8 +57,6 @@ Help us improve our compatibility list by sharing your feedback on our [discussi
 - Destiny 2 (Tiger Engine)
 - Euro Truck Simulator 2 (Prism3D)
 - Forza Horizon Games (Forza Tech)
-- Grand Theft Auto Online (Rage Engine)
-- Minecraft (Bedrock Engine)
 - Payday 2 (Diesel Engine)
 - Payday 3 (Unreal Engine)
 - Rust (Unity Engine)
