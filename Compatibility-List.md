@@ -15,6 +15,7 @@ While we’ve made every effort to include the most relevant titles, not all gam
 - Valorant (Unreal Engine)
 
 ## Single Player
+- Postal 2 (Unreal Engine)
 - RoboCop: Rogue City (Unreal Engine)
 - Suicide Squad: Kill the Justice League (Unreal Engine)
 
@@ -52,3 +53,4 @@ Help us improve our compatibility list by sharing your feedback on our [discussi
 - CyberPunk 2077 (REDengine)
 - Hogwarts Legacy (Unreal Engine)
 - Portal 2 (Source Engine)
+- Postal 4: No Regerts (Unreal Engine)
