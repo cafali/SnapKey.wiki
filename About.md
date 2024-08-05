@@ -58,7 +58,7 @@ press "A" instead.
 - Black Desert (Custom Pearl Abyss Engine)
 - Call of Duty MW3 (IW Engine)
 - Counter-Strike 1.6 (GoldScr)
-- Counter-Strike Source (Source Engine (older version))
+- Counter-Strike Source (Source Engine)
 - Rainbows Six Siege (AnvilNext 2.0)
 - Roblox (Orge Engine)
 
