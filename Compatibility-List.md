@@ -34,9 +34,9 @@ While we’ve made every effort to include the most relevant titles, not all gam
 - DayZ (Enfusion Engine)
 - Team Fortress 2 (Source Engine)
 - Minecraft (Bedrock Engine)
-- Destiny 2
+- Destiny 2 (Tiger Engine)
 - Grand Theft Auto V (Rage Engine)
 - Euro Truck Simulator 2 (Prism3D)
-- Forza Horizon Games
+- Forza Horizon Games (Forza Tech)
 
 
