@@ -28,7 +28,7 @@
 
 ---
 
-### **How can I uninstall SnapKey?**
+### **How can I uninstall/remove SnapKey?**
 
 **A:** To uninstall SnapKey:
 1. **Locate SnapKey Folder**: Find the folder where SnapKey is installed.
