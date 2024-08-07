@@ -1,4 +1,4 @@
-### SnapKey
+## SnapKey
 
 **Designed to be accessible to as many people as possible, SnapKey is available for free and maintained with the support of the community.**
 
