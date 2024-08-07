@@ -5,8 +5,11 @@
 ### **How do I check SnapKey version?**
 
 **A:** To check the version of SnapKey you are using:
-1. Locate the version file in the meta folder.
-2. Open the file using a text editor to view the version information.
+
+- Right-click on the SnapKey tray icon and select "Version Info."
+
+you can also:
+- locate the version file in the meta folder & open the file using a text editor to view the version information.
 
 ---
 
