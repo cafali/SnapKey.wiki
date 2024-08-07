@@ -1,27 +1,30 @@
-### 1. **Global Variables and Definitions**
-   - `key1_code` and `key2_code` are initialized to 'A' and 'D' respectively, but can be changed based on the configuration file.
-   - `keyStates` keeps track of whether specific keys are pressed.
-   - `hHook` is used for the keyboard hook.
-   - `nid` is used for the system tray icon data.
+1. **Global Variables and Definitions**  
+   - `key1_code`, `key2_code`, `key3_code`, and `key4_code` are initialized to 'A', 'D', 'S', and 'W' respectively, but can be customized via the configuration file.
+   - `keyStates1` and `keyStates2` are `unordered_map` objects that manage the state (pressed or not) of keys for two distinct groups.
+   - `activeKey1`, `previousKey1`, `activeKey2`, and `previousKey2` track the currently active and previously pressed keys for each group.
+   - `hHook` is used for the keyboard hook to intercept key events.
+   - `nid` holds data for the system tray icon.
 
-### 2. **Main Function**
-   - Loads the key bindings from a configuration file.
-   - Creates a named mutex to ensure only one instance runs.
-   - Registers a window class and creates a window.
-   - Initializes and adds a system tray icon.
-   - Sets a low-level keyboard hook to intercept key presses.
-   - Runs a message loop to handle Windows messages.
+2. **Main Function**  
+   - Loads key bindings from a configuration file using `LoadConfig()`. If loading fails, it handles the error.
+   - Creates a named mutex to ensure only one instance of the application runs.
+   - Registers a window class and creates a window for the application.
+   - Initializes and adds a system tray icon using `InitNotifyIconData()`.
+   - Sets a low-level keyboard hook with `SetWindowsHookEx()` and starts a message loop to handle Windows messages.
+   - Cleans up resources on exit, including unhooking the keyboard hook and removing the system tray icon.
 
-### 3. **Keyboard Hook Procedure (KeyboardProc)**
-   - Handles key down and key up events, managing the active and previous key states.
+3. **Keyboard Hook Procedure (KeyboardProc)**  
+   - Handles key down (`WM_KEYDOWN`) and key up (`WM_KEYUP`) events.
+   - Calls `handleKeyDown()` and `handleKeyUp()` to manage the state of keys and perform actions based on the current and previous key states.
 
-### 4. **System Tray Icon Handling (InitNotifyIconData and WndProc)**
-   - Initializes the system tray icon.
-   - Provides a context menu for exiting the application.
+4. **System Tray Icon Handling (InitNotifyIconData and WndProc)**  
+   - `InitNotifyIconData()` initializes the system tray icon, including setting up the icon and tooltip text.
+   - `WndProc()` processes messages for the window, including displaying a context menu when the tray icon is right-clicked. Options include exiting the application, viewing version info, and rebinding keys.
 
-### 5. **Configuration Management**
-   - Loads configuration settings from a file or restores from a backup if the file is missing.
-   - The `CreateDefaultConfig` and `RestoreConfigFromBackup` functions handle missing or corrupt configuration files.
+5. **Configuration Management**  
+   - `LoadConfig()` reads configuration settings from a file and updates `key1_code`, `key2_code`, `key3_code`, and `key4_code`. If the file is missing, it calls `CreateDefaultConfig()` to restore the configuration from a backup.
+   - `CreateDefaultConfig()` restores the configuration from a backup file, handled by `RestoreConfigFromBackup()`.
+   - `RestoreConfigFromBackup()` copies a backup configuration file to the main configuration file's location and handles errors if the copy fails.
 
 ```
 // SnapKey 1.1.9 src
