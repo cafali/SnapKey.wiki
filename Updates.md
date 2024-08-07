@@ -5,6 +5,33 @@ SnapKey Update Log - github.com/cafali/SnapKey
 
 ------------------------
 
+SnapKey 1.1.9 - 07/08/2024
+
+Context Menu:
+
+Version Info
+- Added "Version Info" to the context menu.
+- You can now quickly check the version of SnapKey you are running by clicking on "Version Info" in the context menu.
+
+Rebind Keys Quick Access
+- Added "Rebind Keys" to the context menu.
+- This option allows you to quickly access and rebind keys using the config.cfg file from the context menu.
+
+Config:
+- Fixed some ASCII errors in the config.cfg file.
+- Adjusted default presets info for different keyboard layouts.
+
+Q D / Z S     AZERTY   Key1=81 Key2=68 / Key3=90 Key4=83
+A D / S W     QWERTY   Key1=65 Key2=68 / Key3=83 Key4=87
+A D / S W     QWERTZ   Key1=65 Key2=68 / Key3=83 Key4=87
+
+Others:
+- Updated backup.snapkey file
+- Updated versioninfo file
+- Updated version file
+
+------------------------
+
 SnapKey 1.1.8 - 03/08/2024
 
 SnapKey:
