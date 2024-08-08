@@ -56,7 +56,6 @@ While we’ve made every effort to include the most relevant titles, not all gam
 - Payday 2 (Diesel Engine)
 - Rust (Unity Engine)
 - Team Fortress 2 (Source Engine)
-- THE FINALS (Unreal Engine)
 - Quake Champions (id Tech Saber3D Engine)
 
 
