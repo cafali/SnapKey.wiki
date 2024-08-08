@@ -2,6 +2,8 @@
 
 If you need to rebind your keys in SnapKey, follow the steps below to adjust your `config.cfg` file accordingly.
 
+![Groups](https://github.com/user-attachments/assets/4cbd96e4-37b5-46ce-bcdf-1fc9f2400fe6)
+
 ## Steps to Rebind Keys
 ### Different Keyboard Layouts
 
