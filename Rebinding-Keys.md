@@ -42,7 +42,10 @@ Key4=87
 
 ### 1. Open the Config File
 
-- **Action**: Use any text editor to open the `config.cfg` file.
+- **Action**: Select "Rebind Keys" or use any text editor and open the `config.cfg` file.
+
+![image](https://github.com/user-attachments/assets/405a00f6-1da3-4e0d-b605-a98ee3746417)
+
 - **Location**: This file is located in the main SnapKey directory.
 
 ### 2. Find the Key Settings
