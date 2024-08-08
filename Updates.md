@@ -21,10 +21,11 @@ Config:
 - Fixed some ASCII errors in the config.cfg file.
 - Adjusted default presets info for different keyboard layouts.
 
-Q D / Z S     AZERTY   Key1=81 Key2=68 / Key3=90 Key4=83
-A D / S W     QWERTY   Key1=65 Key2=68 / Key3=83 Key4=87
-A D / S W     QWERTZ   Key1=65 Key2=68 / Key3=83 Key4=87
-
+```
+Q D / Z S - AZERTY - Key1=81 Key2=68 / Key3=90 Key4=83
+A D / S W - QWERTY - Key1=65 Key2=68 / Key3=83 Key4=87
+A D / S W - QWERTZ - Key1=65 Key2=68 / Key3=83 Key4=87
+```
 Others:
 - Updated backup.snapkey file
 - Updated versioninfo file
