@@ -11,7 +11,9 @@ While we’ve made every effort to include the most relevant titles, not all gam
 - Payday 3 (Unreal Engine)
 - PUBG: BATTLEGROUNDS (Unreal Engine)
 - Rocket League (Unreal Engine)
+- THE FINALS (Unreal Engine)
 - Valorant (Unreal Engine)
+
 
 
 ## Single Player/Co-op
