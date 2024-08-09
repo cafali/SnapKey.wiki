@@ -2,6 +2,12 @@
 
 ![353358298-d65a5a17-61c8-42e0-b7d2-4530e1c4efac](https://github.com/user-attachments/assets/9588af79-cd2d-4003-ac38-ff4702d2abf0)
 
+## Quick Access
+
+- **[Rebinding Keys ⌨️](https://github.com/cafali/SnapKey/wiki/Rebinding-Keys)**
+- **[Setup 🛠️](https://github.com/cafali/SnapKey/wiki/Setup)** 
+
+
 ## 📄 Pages
 
 - **[About ℹ️](https://github.com/cafali/SnapKey/wiki/About)**  
