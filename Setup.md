@@ -21,7 +21,7 @@ Setting up SnapKey is straightforward. Follow these steps to get started:
    - Double-click the SnapKey executable (`SnapKey.exe`) to start the application.
    - SnapKey will appear in your system tray.
 
-![image](https://github.com/user-attachments/assets/bf349b23-923b-4512-b39f-ca5320f83e3a)
+   ![image](https://github.com/user-attachments/assets/bf349b23-923b-4512-b39f-ca5320f83e3a)
 
 
 2. **Verify Operation:**
