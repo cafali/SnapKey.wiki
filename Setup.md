@@ -55,7 +55,8 @@ By following these steps, you can effectively set up and customize SnapKey to en
 <img width="301" alt="image" src="https://github.com/user-attachments/assets/a1dceffe-f6a9-4e04-91e0-79c4c9126c30">
 
    - (Optional) Rename the shortcut to "SnapKey" by right-clicking it and selecting **Rename**.
-     <img width="465" alt="image" src="https://github.com/user-attachments/assets/033f177b-2262-4444-8af2-e7f7ba77a502">
+     
+   <img width="465" alt="image" src="https://github.com/user-attachments/assets/033f177b-2262-4444-8af2-e7f7ba77a502">
 
 2. **Open Startup Folder:**
    - Press `Win + R` on your keyboard.
