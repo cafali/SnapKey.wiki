@@ -27,7 +27,7 @@ Setting up SnapKey is straightforward. Follow these steps to get started:
 2. **Verify Operation:**
    - Ensure that the SnapKey icon is visible in the system tray, indicating that the application is running.
 
-   ![image](https://github.com/user-attachments/assets/0e503c3e-0669-4876-a0c6-75f669b23e75)
+   ![image](https://github.com/user-attachments/assets/f10a83fd-0f1c-41f4-a290-dc2984e888c9)
 
 
 #### 3. **Using SnapKey**
@@ -43,7 +43,7 @@ Setting up SnapKey is straightforward. Follow these steps to get started:
 1. **Exit SnapKey:**
    - To close SnapKey, right-click the SnapKey icon in the system tray and select "Exit SnapKey."
 
-   ![Exit SnapKey](https://github.com/user-attachments/assets/d9266b0c-75f0-4c07-9d55-4924a2515b82)
+   ![image](https://github.com/user-attachments/assets/b205d069-4d47-4e12-9ff9-651fd9e562a9)
 
 By following these steps, you can effectively set up and customize SnapKey to enhance your keyboard input experience.
 
@@ -55,20 +55,20 @@ By following these steps, you can effectively set up and customize SnapKey to en
 <img width="301" alt="image" src="https://github.com/user-attachments/assets/a1dceffe-f6a9-4e04-91e0-79c4c9126c30">
 
    - (Optional) Rename the shortcut to "SnapKey" by right-clicking it and selecting **Rename**.
-<img width="465" alt="image" src="https://github.com/user-attachments/assets/033f177b-2262-4444-8af2-e7f7ba77a502">
+     <img width="465" alt="image" src="https://github.com/user-attachments/assets/033f177b-2262-4444-8af2-e7f7ba77a502">
 
 2. **Open Startup Folder:**
    - Press `Win + R` on your keyboard.
    - Type `shell:startup` and press **Enter**.
 
-![image](https://github.com/user-attachments/assets/235f7c84-f321-4a23-a80b-c5b6e4c61de2)
+     ![image](https://github.com/user-attachments/assets/235f7c84-f321-4a23-a80b-c5b6e4c61de2)
 
 
 
 3. **Add Shortcut to Startup:**
    - Drag your `SnapKey` shortcut into the Startup folder.
 
-![image](https://github.com/user-attachments/assets/b33c826e-ab46-46d6-bb1e-06715414329a)
+    ![image](https://github.com/user-attachments/assets/b33c826e-ab46-46d6-bb1e-06715414329a)
 
 
 That’s it! SnapKey will now start automatically when you log in.
