@@ -10,7 +10,7 @@ Setting up SnapKey is straightforward. Follow these steps to get started:
 2. **Extract SnapKey:**
    - Extract the downloaded ZIP files to a location of your choice.
    
-    ![image](https://github.com/user-attachments/assets/00a38cf9-1a3a-436d-a2ec-7be5c6658935)
+    ![image](https://github.com/user-attachments/assets/90ec1809-3313-4c5a-b675-74dd22c32bca)
 
 
    - Inside the extracted folder, locate and run the executable file (`SnapKey.exe`).
@@ -21,7 +21,8 @@ Setting up SnapKey is straightforward. Follow these steps to get started:
    - Double-click the SnapKey executable (`SnapKey.exe`) to start the application.
    - SnapKey will appear in your system tray.
 
-   ![Launch SnapKey](https://github.com/user-attachments/assets/b420fe49-bd7d-432d-a68f-1e66f468a648)
+![image](https://github.com/user-attachments/assets/bf349b23-923b-4512-b39f-ca5320f83e3a)
+
 
 2. **Verify Operation:**
    - Ensure that the SnapKey icon is visible in the system tray, indicating that the application is running.
