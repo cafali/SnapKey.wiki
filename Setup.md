@@ -45,3 +45,19 @@ Setting up SnapKey is straightforward. Follow these steps to get started:
    ![Exit SnapKey](https://github.com/user-attachments/assets/d9266b0c-75f0-4c07-9d55-4924a2515b82)
 
 By following these steps, you can effectively set up and customize SnapKey to enhance your keyboard input experience.
+
+### AutoStart - Set SnapKey to Start Automatically
+
+1. **Create a Shortcut:**
+   - Right-click `SnapKey.exe` in its folder.
+   - Select **Create shortcut**.
+   - (Optional) Rename the shortcut to "SnapKey" by right-clicking it and selecting **Rename**.
+
+2. **Open Startup Folder:**
+   - Press `Win + R` on your keyboard.
+   - Type `shell:startup` and press **Enter**.
+
+3. **Add Shortcut to Startup:**
+   - Drag your `SnapKey` shortcut into the Startup folder.
+
+That’s it! SnapKey will now start automatically when you log in.
