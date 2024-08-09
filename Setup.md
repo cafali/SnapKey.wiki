@@ -64,14 +64,16 @@ By following these steps, you can effectively set up and customize SnapKey to en
    - Press `Win + R` on your keyboard.
    - Type `shell:startup` and press **Enter**.
 
-     ![image](https://github.com/user-attachments/assets/235f7c84-f321-4a23-a80b-c5b6e4c61de2)
+     <img src="https://github.com/user-attachments/assets/235f7c84-f321-4a23-a80b-c5b6e4c61de2" width="35%" />
+
 
 
 
 3. **Add Shortcut to Startup:**
    - Drag your `SnapKey` shortcut into the Startup folder.
 
-    ![image](https://github.com/user-attachments/assets/b33c826e-ab46-46d6-bb1e-06715414329a)
+    
+     <img src="https://github.com/user-attachments/assets/b33c826e-ab46-46d6-bb1e-06715414329a" width="50%" />
 
 
 That’s it! SnapKey will now start automatically when you log in.
