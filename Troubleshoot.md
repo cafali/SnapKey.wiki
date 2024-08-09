@@ -131,3 +131,19 @@ The actual key that gets canceled or fails to register depends on the keyboard's
 1. Keyboard Matrix Design:
 
 - Most ghosting issues are related to the keyboard’s hardware, specifically its matrix design. In a traditional keyboard matrix, certain key combinations may cause electrical conflicts, resulting in some keys not being registered.
+
+## P6: AutoStart - Set SnapKey to Start Automatically
+
+1. **Create a Shortcut:**
+   - Right-click `SnapKey.exe` in its folder.
+   - Select **Create shortcut**.
+   - (Optional) Rename the shortcut to "SnapKey" by right-clicking it and selecting **Rename**.
+
+2. **Open Startup Folder:**
+   - Press `Win + R` on your keyboard.
+   - Type `shell:startup` and press **Enter**.
+
+3. **Add Shortcut to Startup:**
+   - Drag your `SnapKey` shortcut into the Startup folder.
+
+That’s it! SnapKey will now start automatically when you log in.
