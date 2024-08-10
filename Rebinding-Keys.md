@@ -166,3 +166,5 @@ Key4=87
 - `}` - 125
 - `~` - 126
 - `DEL` - 127
+
+[More Keys](https://www.toptal.com/developers/keycode)
