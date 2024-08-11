@@ -51,12 +51,12 @@ Key4=87
 ### 2. Find the Key Settings
 
 - **Search for the Following Lines**:
-   ```plaintext
-     key1=81
-     key2=68
-     key3=83
-     key4=87 
-   ```
+```plaintext
+key1=81
+key2=68
+key3=83
+key4=87 
+```
 
 ### 3. Find ASCII Codes
 
