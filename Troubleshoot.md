@@ -2,6 +2,8 @@
 
 ### Game Compatibility & SnapKey
 
+SnapKey was not created to work with a "specific" game. 
+
 Some game engines use custom or non-standard input handling, which can sometimes cause conflicts or unexpected behavior. For example, SnapKeys’ input handling via the Windows API might interfere with the game’s input methods, leading to issues where the game does not correctly recognize inputs.
 
 **Based on observation, these issues predominantly occur with older or custom in-house engines.**
