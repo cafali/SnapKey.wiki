@@ -7,6 +7,7 @@ While we’ve made every effort to include the most relevant titles, not all gam
 - Fortnite (Unreal Engine)
 - Helldivers 2 (Custom Autodesk Stingray Engine)
 - Overwatch 2 (Domino Engine)
+- Paladins (Unreal Engine)
 - Palworld (Unreal Engine)
 - Payday 3 (Unreal Engine)
 - PUBG: BATTLEGROUNDS (Unreal Engine)
