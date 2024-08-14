@@ -10,8 +10,11 @@ If you need to rebind your keys in SnapKey, follow the steps below to adjust you
 
 - for AZERTY (QD / SZ)
 ```
+[Group]
 Key1=81 
 Key2=68
+
+[Group]
 Key3=83 
 Key4=90
 ```
@@ -19,22 +22,31 @@ Key4=90
 
 - for QWERTZ (AD / SW)  
 ```
+[Group]
 Key1=65 
 Key2=68
+
+[Group]
 Key3=83 
 Key4=87
 ```
 - for QWERTY (AD / SW)
 ```
+[Group]
 Key1=65 
 Key2=68
+
+[Group]
 Key3=83 
 Key4=87
 ```
 - for COLEMAK (AS / RW) 
 ```
+[Group]
 Key1=65 
 Key2=83
+
+[Group]
 Key3=82 
 Key4=87
 ```
@@ -52,10 +64,12 @@ Key4=87
 
 - **Search for the Following Lines**:
 ```plaintext
+[Group]
 key1=81
 key2=68
+[Group]
 key3=83
-key4=87 
+key4=87
 ```
 
 ### 3. Find ASCII Codes
@@ -75,8 +89,11 @@ key4=87
 
 - **Example Configuration (for F and G)**:
    ```plaintext
+   [Group]
    Key1=70
    Key2=71
+  
+   [Group]
    Key3=83
    Key4=87
    ```
@@ -85,10 +102,6 @@ key4=87
 ### 6. Restart Required
 
 - **Action**: After making these changes, restart SnapKey for the new key bindings to take effect.
-
-### **Warning**
-
-- **Important**: Do not change `Key1=` or `Key2=` to any other numbers (e.g., `Key5=`). You are **only allowed to modify the ASCII number** according to the **ASCII table**. Changing these labels will break the functionality of the config file, causing it to stop working.
 
 ### ASCII Code List
 
