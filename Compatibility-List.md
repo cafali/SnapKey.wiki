@@ -41,7 +41,6 @@ While we’ve made every effort to include the most relevant titles, not all gam
 
 ## Online ⛔
 - Black Desert (Custom Pearl Abyss Engine)
-- Grand Theft Auto Online (Rage Engine)
 - Rainbows Six Siege (AnvilNext 2.0)
 - Roblox (Orge Engine) 
 - XDefiant (Snowdrop Engine)
@@ -56,6 +55,7 @@ While we’ve made every effort to include the most relevant titles, not all gam
 - DayZ (Enfusion Engine)
 - Destiny 2 (Tiger Engine)
 - Forza Horizon Games (Forza Tech)
+- Grand Theft Auto Online (Rage Engine)
 - Payday 2 (Diesel Engine)
 - Rust (Unity Engine)
 - Team Fortress 2 (Source Engine)
