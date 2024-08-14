@@ -35,7 +35,7 @@ While we’ve made every effort to include the most relevant titles, not all gam
 - The Forest (Unity Engine)
 
 
-# **Incompatible Games ⛔** 
+# **Incompatible Games ⛔ (not tested with SnapKey 1.2.0 yet)** 
 
 ## Online
 - Black Desert (Custom Pearl Abyss Engine)
