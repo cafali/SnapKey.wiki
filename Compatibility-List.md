@@ -10,6 +10,7 @@ While we’ve made every effort to include the most relevant titles, not all gam
 - Counter-Strike Source (Source Engine)
 - Fortnite (Unreal Engine)
 - Helldivers 2 (Custom Autodesk Stingray Engine)
+- Minecraft (Bedrock Engine)
 - Overwatch 2 (Domino Engine)
 - Paladins (Unreal Engine)
 - Payday 3 (Unreal Engine)
@@ -40,7 +41,6 @@ While we’ve made every effort to include the most relevant titles, not all gam
 ## Online
 - Black Desert (Custom Pearl Abyss Engine)
 - Grand Theft Auto Online (Rage Engine)
-- Minecraft (Bedrock Engine)
 - Rainbows Six Siege (AnvilNext 2.0)
 - Roblox (Orge Engine) 
 - XDefiant (Snowdrop Engine)
