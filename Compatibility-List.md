@@ -41,10 +41,11 @@ While we’ve made every effort to include the most relevant titles, not all gam
 
 ## Online ⛔
 - Black Desert (Custom Pearl Abyss Engine)
+- Grand Theft Auto Online (Rage Engine)
 - Rainbows Six Siege (AnvilNext 2.0)
 - Roblox (Orge Engine) 
 - XDefiant (Snowdrop Engine)
-- Grand Theft Auto Online (Rage Engine)
+
 
 **Why are some games [not compatible](https://github.com/cafali/SnapKey/wiki/Troubleshoot#p1-snapkey-not-working-in-specific-games)?**
 
