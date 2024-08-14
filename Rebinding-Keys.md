@@ -104,6 +104,22 @@ key4=87
 
 - **Action**: After making these changes, restart SnapKey for the new key bindings to take effect.
 
+### Multi-Key Group Setup 
+
+```plaintext
+   [Group]
+   Key1=12
+   Key2=56
+   Key3=...
+   Key4=...
+   Key5=...
+  
+   [Group]
+   Key1=...
+   Key2=...
+   Key3=...
+```
+
 ### Multi-Group Setup 
 
    ```plaintext
