@@ -2,7 +2,7 @@ Please note that the following list has been compiled **based on the feedback we
 While we’ve made every effort to include the most relevant titles, not all games may be featured here. We appreciate your input and have taken it into account to ensure the information provided is as accurate and helpful as possible.
 
 # **Compatible Games ✅**
-## Online
+## Online ✅
 - Apex Legends (Source Engine)
 - Call of Duty MW3 (IW Engine)
 - Counter-Strike 1.6 (GoldScr)
@@ -21,7 +21,7 @@ While we’ve made every effort to include the most relevant titles, not all gam
 
 
 
-## Single Player/Co-op
+## Single Player/Co-op ✅
 - CyberPunk 2077 (REDengine)
 - Door Kickers Action Squad (Custom Game Engine)
 - High on Life (Unreal Engine)
@@ -38,7 +38,7 @@ While we’ve made every effort to include the most relevant titles, not all gam
 
 # **Incompatible Games ⛔ (not tested with SnapKey 1.2.0)** 
 
-## Online
+## Online ⛔
 - Black Desert (Custom Pearl Abyss Engine)
 - Grand Theft Auto Online (Rage Engine)
 - Rainbows Six Siege (AnvilNext 2.0)
@@ -50,7 +50,7 @@ While we’ve made every effort to include the most relevant titles, not all gam
 
 # **Unknown/Not Tested ⚠️**
 
-## Online
+## Online ⚠️
 - Battlefield 2042 (Frostbite Engine)
 - DayZ (Enfusion Engine)
 - Destiny 2 (Tiger Engine)
