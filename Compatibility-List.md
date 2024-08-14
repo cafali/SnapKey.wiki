@@ -3,7 +3,11 @@ While we’ve made every effort to include the most relevant titles, not all gam
 
 # **Compatible Games ✅**
 ## Online
+- Apex Legends (Source Engine)
+- Call of Duty (IW Engine)
+- Counter-Strike 1.6 (GoldScr)
 - Counter-Strike 2 (Source 2 Engine)
+- Counter-Strike Source (Source Engine)
 - Fortnite (Unreal Engine)
 - Helldivers 2 (Custom Autodesk Stingray Engine)
 - Overwatch 2 (Domino Engine)
@@ -36,9 +40,6 @@ While we’ve made every effort to include the most relevant titles, not all gam
 ## Online
 - Apex Legends (Source Engine)
 - Black Desert (Custom Pearl Abyss Engine)
-- Call of Duty MW3 (IW Engine)
-- Counter-Strike 1.6 (GoldScr)
-- Counter-Strike Source (Source Engine)
 - Grand Theft Auto Online (Rage Engine)
 - Minecraft (Bedrock Engine)
 - Rainbows Six Siege (AnvilNext 2.0)
@@ -52,7 +53,6 @@ While we’ve made every effort to include the most relevant titles, not all gam
 
 ## Online
 - Battlefield 2042 (Frostbite Engine)
-- Call of Duty: Warzone (IW Engine)
 - DayZ (Enfusion Engine)
 - Destiny 2 (Tiger Engine)
 - Forza Horizon Games (Forza Tech)
