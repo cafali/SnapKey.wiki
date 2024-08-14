@@ -38,7 +38,6 @@ While we’ve made every effort to include the most relevant titles, not all gam
 # **Incompatible Games ⛔** 
 
 ## Online
-- Apex Legends (Source Engine)
 - Black Desert (Custom Pearl Abyss Engine)
 - Grand Theft Auto Online (Rage Engine)
 - Minecraft (Bedrock Engine)
