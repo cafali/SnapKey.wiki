@@ -77,7 +77,7 @@ key4=87
 
 - **Note**: The ASCII codes you need can be found in the list provided below in the `cfg` file.
 
-![image](https://github.com/user-attachments/assets/af2c530b-fc9d-4edf-add6-3a192e7a2300)
+![image](https://github.com/user-attachments/assets/c43ab69b-dc40-4055-bacd-5aefcd73af65)
 
 
 ### 4. Change the Numbers
