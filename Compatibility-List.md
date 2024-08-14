@@ -4,7 +4,7 @@ While we’ve made every effort to include the most relevant titles, not all gam
 # **Compatible Games ✅**
 ## Online
 - Apex Legends (Source Engine)
-- Call of Duty (IW Engine)
+- Call of Duty MW3 (IW Engine)
 - Counter-Strike 1.6 (GoldScr)
 - Counter-Strike 2 (Source 2 Engine)
 - Counter-Strike Source (Source Engine)
