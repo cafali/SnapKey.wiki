@@ -16,6 +16,7 @@ While we’ve made every effort to include the most relevant titles, not all gam
 - Paladins (Unreal Engine)
 - Payday 3 (Unreal Engine)
 - PUBG: BATTLEGROUNDS (Unreal Engine)
+- Rainbows Six Siege (AnvilNext 2.0)
 - Rocket League (Unreal Engine)
 - THE FINALS (Unreal Engine)
 - Valorant (Unreal Engine)
@@ -42,7 +43,6 @@ While we’ve made every effort to include the most relevant titles, not all gam
 ## Online ⛔
 - Black Desert (Custom Pearl Abyss Engine)
 - Grand Theft Auto Online (Rage Engine)
-- Rainbows Six Siege (AnvilNext 2.0)
 - Roblox (Orge Engine) 
 - XDefiant (Snowdrop Engine)
 
