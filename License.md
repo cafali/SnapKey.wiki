@@ -38,6 +38,6 @@ SOFTWARE.
 
 ### Why the MIT License?
 
-The MIT License is chosen for its simplicity and permissiveness. It allows others to freely use, modify, and distribute Snapkey, while ensuring that the original authors are credited.
+The MIT License is chosen for its simplicity and permissiveness. It allows others to freely use, modify, and distribute SnapKey, while ensuring that the original authors are credited.
 
 For more information about the MIT License, please visit the [Open Source Initiative](https://opensource.org/licenses/MIT) website.
