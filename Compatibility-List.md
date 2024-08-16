@@ -56,6 +56,7 @@ While we’ve made every effort to include the most relevant titles, not all gam
 - Battlefield 2042 (Frostbite Engine)
 - DayZ (Enfusion Engine)
 - Destiny 2 (Tiger Engine)
+- Escape from Tarkov (Unity Engine)
 - Forza Horizon Games (Forza Tech)
 - Payday 2 (Diesel Engine)
 - Rust (Unity Engine)
