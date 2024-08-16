@@ -5,6 +5,47 @@ SnapKey Update Log - github.com/cafali/SnapKey
 
 ------------------------
 
+SnapKey 1.2.1 - 15/08/2024
+
+Bugfixes:
+
+- ALT Key: Fixed an Issue with the ALT key - when you hold ALT and then Press any key with the SnapKey function, the key will remain pressed. 
+- Shift Key: Fixed an issue where the Shift key was not being detected correctly.
+
+Others:
+- Updated versioninfo file
+- Updated version file
+- Updated README.pdf
+- Updated package.txt
+
+------------------------
+
+SnapKey 1.2.0 - 14/08/2024
+
+SnapKey:
+
+- Added support for Scancode handling
+- Improved compatibility with a wider range of games and engines that use a custom input system, including popular ones like Source Engine (S1), IW Engine, and more.
+- Added support for multi-groups
+- You can now add an unlimited number of keys to the config file—you're no longer limited to just 4 keys. (default WASD)
+
+Config:
+- You can now create own groups in the config.cfg file.
+- The new config system lets you create unlimited key groups if you need to manage more than 4 keys with SnapKey.
+
+[Group]
+key1=...
+key2=...
+...
+
+Others:
+- Updated backup.snapkey file
+- Updated versioninfo file
+- Updated version file
+- Updated README.pdf
+
+------------------------
+
 SnapKey 1.1.9 - 07/08/2024
 
 Context Menu:
