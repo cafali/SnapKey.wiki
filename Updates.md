@@ -177,7 +177,9 @@ Others:
 
 ------------------------
 
-### SnapKey 1.1.2 - 20/07/2024 (GitHub Release)
+### SnapKey 1.1.2 - 20/07/2024 
+
+(GitHub Release)
 
 SnapKey:
 - Implemented single instance restriction: Now only one instance of SnapKey can run at a time.
