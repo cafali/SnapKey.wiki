@@ -5,7 +5,7 @@ SnapKey Update Log - github.com/cafali/SnapKey
 
 ------------------------
 
-SnapKey 1.2.1 - 15/08/2024
+### SnapKey 1.2.1 - 15/08/2024
 
 Bugfixes:
 
@@ -20,7 +20,7 @@ Others:
 
 ------------------------
 
-SnapKey 1.2.0 - 14/08/2024
+### SnapKey 1.2.0 - 14/08/2024
 
 SnapKey:
 
