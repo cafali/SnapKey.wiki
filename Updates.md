@@ -46,7 +46,7 @@ Others:
 
 ------------------------
 
-SnapKey 1.1.9 - 07/08/2024
+### SnapKey 1.1.9 - 07/08/2024
 
 Context Menu:
 
@@ -74,7 +74,7 @@ Others:
 
 ------------------------
 
-SnapKey 1.1.8 - 03/08/2024
+### SnapKey 1.1.8 - 03/08/2024
 
 SnapKey:
 - Multi-Key Support: SnapKey now supports simultaneous use of up to 4 keys. 
@@ -99,7 +99,7 @@ Others:
 
 ------------------------
 
-SnapKey 1.1.7 - 01/08/2024
+### SnapKey 1.1.7 - 01/08/2024
 
 SnapKey:
 - Renamed the **KeyA** and **KeyD** functions to **Key1** and **Key2** to reduce confusion when rebinding keys. 
@@ -118,7 +118,7 @@ Others:
 
 ------------------------
 
-SnapKey 1.1.6 - 28/07/2024
+### SnapKey 1.1.6 - 28/07/2024
 
 Config:
 
@@ -139,7 +139,7 @@ Others:
 
 ------------------------
 
-SnapKey 1.1.5 - 26/07/2024
+### SnapKey 1.1.5 - 26/07/2024
 
 Message Boxes:
 - Adjusted the error message box when config.cfg is missing.
@@ -153,7 +153,7 @@ Others:
 
 ------------------------
 
-1.1.4 - 25/07/2024
+### 1.1.4 - 25/07/2024
 
 Sticky Keys:
 - Introducing Sticky Keys, a feature that remembers the pressed state of the initially held button even after pressing another button.
@@ -167,7 +167,7 @@ Config:
 
 ------------------------
 
-1.1.3 - 24/07/2024 
+### 1.1.3 - 24/07/2024 
 
 Key Bindings:
 - Introducing customizable key bindings to accommodate various keyboard layouts such as AZERTY (where A=Q, D=D). You can now modify the keys managed by SnapKey by editing the config.cfg file using the ASCII Code List.
@@ -177,7 +177,7 @@ Others:
 
 ------------------------
 
-1.1.2 - 20/07/2024 (GitHub Release)
+### 1.1.2 - 20/07/2024 (GitHub Release)
 
 SnapKey:
 - Implemented single instance restriction: Now only one instance of SnapKey can run at a time.
@@ -192,16 +192,16 @@ Others:
 
 ------------------------
 
-1.1.1 - 07/2024
+### 1.1.1 - 07/2024
 - Added Icons 
 
 ------------------------
 
-1.1.0 - 07/2024
+### 1.1.0 - 07/2024
 - Added exe version info
 
 ------------------------
 
-1.0.0 - 07/2024
+### 1.0.0 - 07/2024
 - SnapKey Release
 ------------------------
