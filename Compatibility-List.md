@@ -26,7 +26,7 @@ While we’ve made every effort to include the most relevant titles, not all gam
 ## Single Player/Co-op ✅
 - CyberPunk 2077 (REDengine)
 - Door Kickers Action Squad (Custom Game Engine)
-- Forza Horizon 4 (Forza Tech)
+- Forza Horizon Games (Forza Tech)
 - High on Life (Unreal Engine)
 - Hogwarts Legacy (Unreal Engine)
 - Palworld (Unreal Engine)
