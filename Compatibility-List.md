@@ -17,6 +17,7 @@ While we’ve made every effort to include the most relevant titles, not all gam
 - Paladins (Unreal Engine)
 - Payday 3 (Unreal Engine)
 - PUBG: BATTLEGROUNDS (Unreal Engine)
+- Quake Champions (id Tech Saber3D Engine)
 - Rainbows Six Siege (AnvilNext 2.0)
 - Rocket League (Unreal Engine)
 - THE FINALS (Unreal Engine)
@@ -62,6 +63,5 @@ While we’ve made every effort to include the most relevant titles, not all gam
 - Rust (Unity Engine)
 - Spectre Divide (Unreal Engine)
 - Team Fortress 2 (Source Engine)
-- Quake Champions (id Tech Saber3D Engine)
 
 
