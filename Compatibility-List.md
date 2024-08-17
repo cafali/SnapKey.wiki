@@ -10,6 +10,7 @@ While we’ve made every effort to include the most relevant titles, not all gam
 - Counter-Strike 2 (Source 2 Engine)
 - Counter-Strike: Global Offensive (LEGACY)(Source Engine)
 - Counter-Strike: Source (Source Engine)
+- Destiny 2 (Tiger Engine)
 - Fortnite (Unreal Engine)
 - Helldivers 2 (Custom Autodesk Stingray Engine)
 - Minecraft (Bedrock Engine)
@@ -58,7 +59,6 @@ While we’ve made every effort to include the most relevant titles, not all gam
 
 ## Online ⚠️
 - DayZ (Enfusion Engine)
-- Destiny 2 (Tiger Engine)
 - Escape from Tarkov (Unity Engine)
 - Rust (Unity Engine)
 - Spectre Divide (Unreal Engine)
