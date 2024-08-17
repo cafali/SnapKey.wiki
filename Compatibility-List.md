@@ -20,6 +20,7 @@ While we’ve made every effort to include the most relevant titles, not all gam
 - Payday 3 (Unreal Engine)
 - PUBG: BATTLEGROUNDS (Unreal Engine)
 - Quake Champions (id Tech Saber3D Engine)
+- Quake Live (id Tech 3)
 - Rainbows Six Siege (AnvilNext 2.0)
 - Rocket League (Unreal Engine)
 - THE FINALS (Unreal Engine)
