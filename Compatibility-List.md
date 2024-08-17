@@ -27,6 +27,7 @@ While we’ve made every effort to include the most relevant titles, not all gam
 - Rainbows Six Siege (AnvilNext 2.0)
 - Rocket League (Unreal Engine)
 - THE FINALS (Unreal Engine)
+- Unreal Tournament: GOTY (Unreal Engine)
 - Valorant (Unreal Engine)
 - XDefiant (Snowdrop Engine)
 
