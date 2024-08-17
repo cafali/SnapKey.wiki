@@ -26,6 +26,7 @@ While we’ve made every effort to include the most relevant titles, not all gam
 - Quake Live (id Tech 3)
 - Rainbows Six Siege (AnvilNext 2.0)
 - Rocket League (Unreal Engine)
+- Team Fortress 2 (Source Engine)
 - THE FINALS (Unreal Engine)
 - Unreal Tournament: GOTY (Unreal Engine)
 - Valorant (Unreal Engine)
