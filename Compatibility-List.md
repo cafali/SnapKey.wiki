@@ -29,6 +29,7 @@ While we’ve made every effort to include the most relevant titles, not all gam
 - THE FINALS (Unreal Engine)
 - Unreal Tournament: GOTY (Unreal Engine)
 - Valorant (Unreal Engine)
+- World of Tanks (Despair Engine)
 - XDefiant (Snowdrop Engine)
 
 
