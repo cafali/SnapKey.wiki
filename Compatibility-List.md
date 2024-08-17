@@ -53,7 +53,7 @@ While we’ve made every effort to include the most relevant titles, not all gam
 
 ## Online ⛔
 - Black Desert (Custom Pearl Abyss Engine)
-- Counter-Strike 2 PERFECT WORLD LAUNCHER (Source 2 Engine)
+- Counter-Strike 2 CHINA PERFECT WORLD LAUNCHER (Source 2 Engine)
 - Grand Theft Auto Online (Rage Engine)
 
 
