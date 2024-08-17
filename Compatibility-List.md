@@ -48,6 +48,7 @@ While we’ve made every effort to include the most relevant titles, not all gam
 ## Online ⛔
 - Black Desert (Custom Pearl Abyss Engine)
 - Grand Theft Auto Online (Rage Engine)
+- PERFECT WORLD LAUNCHER Counter-Strike 2 (Source 2 Engine)
 
 **Why are some games [not compatible](https://github.com/cafali/SnapKey/wiki/Troubleshoot#p1-snapkey-not-working-in-specific-games)?**
 
