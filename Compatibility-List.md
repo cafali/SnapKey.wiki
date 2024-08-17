@@ -60,6 +60,7 @@ While we’ve made every effort to include the most relevant titles, not all gam
 - Escape from Tarkov (Unity Engine)
 - Payday 2 (Diesel Engine)
 - Rust (Unity Engine)
+- Spectre Divide
 - Team Fortress 2 (Source Engine)
 - Quake Champions (id Tech Saber3D Engine)
 
