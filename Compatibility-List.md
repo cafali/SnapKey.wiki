@@ -4,6 +4,7 @@ While we’ve made every effort to include the most relevant titles, not all gam
 # **Compatible Games ✅**
 ## Online ✅
 - Apex Legends (Source Engine)
+- Battlefield 2042 (Frostbite Engine)
 - Call of Duty MW3 (IW Engine)
 - Counter-Strike 1.6 (GoldScr)
 - Counter-Strike 2 (Source 2 Engine)
@@ -54,7 +55,6 @@ While we’ve made every effort to include the most relevant titles, not all gam
 # **Unknown/Not Tested ⚠️**
 
 ## Online ⚠️
-- Battlefield 2042 (Frostbite Engine)
 - DayZ (Enfusion Engine)
 - Destiny 2 (Tiger Engine)
 - Escape from Tarkov (Unity Engine)
