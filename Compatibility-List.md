@@ -22,6 +22,7 @@ While we’ve made every effort to include the most relevant titles, not all gam
 - Rocket League (Unreal Engine)
 - THE FINALS (Unreal Engine)
 - Valorant (Unreal Engine)
+- XDefiant (Snowdrop Engine)
 
 
 
@@ -47,8 +48,6 @@ While we’ve made every effort to include the most relevant titles, not all gam
 - Black Desert (Custom Pearl Abyss Engine)
 - Grand Theft Auto Online (Rage Engine)
 - Roblox (Orge Engine) 
-- XDefiant (Snowdrop Engine)
-
 
 **Why are some games [not compatible](https://github.com/cafali/SnapKey/wiki/Troubleshoot#p1-snapkey-not-working-in-specific-games)?**
 
