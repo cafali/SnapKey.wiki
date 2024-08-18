@@ -2,7 +2,7 @@
 
 Setting up SnapKey is straightforward. Follow these steps to get started:
 
-#### 1. **Download and Install SnapKey**
+#### 1. **Download and Extract SnapKey**
 
 1. **Download SnapKey:**
    - Visit the [SnapKey GitHub Releases Page](https://github.com/cafali/SnapKey/releases) and download the latest version of SnapKey.
