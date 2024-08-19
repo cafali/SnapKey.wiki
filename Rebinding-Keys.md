@@ -120,7 +120,7 @@ key4=87
 
 ### Multi-Group Setup 
 
-```plaintext
+```
 [Group]
 Key1=70
 Key2=71
