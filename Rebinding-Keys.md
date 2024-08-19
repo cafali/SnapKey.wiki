@@ -142,7 +142,7 @@ Key7=...
 Key9=...
 ```
 
-### ASCII Code List
+# ASCII Code List
 
 **Alphabetic Characters:**
 - `A` - 65
@@ -176,7 +176,7 @@ Key9=...
 - `Up` - 38
 - `Down` - 40
 - `Left` - 37
-- `Righ` - 39
+- `Right` - 39
 
 
 **Special Keys:**
