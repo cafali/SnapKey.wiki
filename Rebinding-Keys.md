@@ -5,52 +5,6 @@ If you need to rebind your keys in SnapKey, follow the steps below to adjust you
 ![Groups](https://github.com/user-attachments/assets/4cbd96e4-37b5-46ce-bcdf-1fc9f2400fe6)
 
 ## Steps to Rebind Keys
-### Different Keyboard Layouts
-
-
-- for AZERTY (QD / SZ)
-```
-[Group]
-Key1=81 
-Key2=68
-
-[Group]
-Key3=83 
-Key4=90
-```
-
-
-- for QWERTZ (AD / SW)  
-```
-[Group]
-Key1=65 
-Key2=68
-
-[Group]
-Key3=83 
-Key4=87
-```
-- for QWERTY (AD / SW)
-```
-[Group]
-Key1=65 
-Key2=68
-
-[Group]
-Key3=83 
-Key4=87
-```
-- for COLEMAK (AS / RW) 
-```
-[Group]
-Key1=65 
-Key2=83
-
-[Group]
-Key3=82 
-Key4=87
-```
-
 
 ### 1. Open the Config File
 
@@ -99,6 +53,53 @@ key4=87
 ### 6. Restart Required
 
 - **Action**: After making these changes, restart SnapKey for the new key bindings to take effect.
+
+# Different Keyboard Layouts
+
+
+- for AZERTY (QD / SZ)
+```
+[Group]
+Key1=81 
+Key2=68
+
+[Group]
+Key3=83 
+Key4=90
+```
+
+
+- for QWERTZ (AD / SW)  
+```
+[Group]
+Key1=65 
+Key2=68
+
+[Group]
+Key3=83 
+Key4=87
+```
+- for QWERTY (AD / SW)
+```
+[Group]
+Key1=65 
+Key2=68
+
+[Group]
+Key3=83 
+Key4=87
+```
+- for COLEMAK (AS / RW) 
+```
+[Group]
+Key1=65 
+Key2=83
+
+[Group]
+Key3=82 
+Key4=87
+```
+
 
 # Managing Key Groups
 
