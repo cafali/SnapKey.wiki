@@ -120,23 +120,23 @@ key4=87
 
 ### Multi-Group Setup 
 
-   ```plaintext
-   [Group]
-   Key1=70
-   Key2=71
+```plaintext
+[Group]
+Key1=70
+Key2=71
   
-   [Group]
-   Key3=83
-   Key4=87
+[Group]
+Key3=83
+Key4=87
 
-   [Group]
-   Key5=...
-   Key6=...
+[Group]
+Key5=...
+Key6=...
   
-   [Group]
-   Key7=...
-   Key9=...
-   ```
+[Group]
+Key7=...
+Key9=...
+```
 
 ### ASCII Code List
 
