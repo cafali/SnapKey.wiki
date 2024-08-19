@@ -12,6 +12,9 @@ Bugfixes:
 - ALT Key: Fixed an Issue with the ALT key - when you hold ALT and then Press any key with the SnapKey function, the key will remain pressed. 
 - Shift Key: Fixed an issue where the Shift key was not being detected correctly.
 
+Config:
+- Corrected a typo in the configuration file.
+
 Others:
 - Updated versioninfo file
 - Updated version file
