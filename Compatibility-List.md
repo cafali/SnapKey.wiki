@@ -10,7 +10,7 @@ While we’ve made every effort to include the most relevant titles, not all gam
 - Battlefield 4 & 2042 (Frostbite Engine)
 - Call of Duty MW3 (IW Engine)
 - Counter-Strike 1.6 (GoldScr)
-- Counter-Strike 2 (Source 2 Engine) [CS2 Snap Tap Update 20.08.2024](https://www.counter-strike.net/newsentry/6500469346429600836)
+- Counter-Strike 2 (Source 2 Engine) [CS2 Snap Tap & Null-Binds Update 20.08.2024](https://www.counter-strike.net/newsentry/6500469346429600836)
 - Counter-Strike: Global Offensive (LEGACY)(Source Engine)
 - Counter-Strike: Source (Source Engine)
 - Destiny 2 (Tiger Engine)
