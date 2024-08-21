@@ -5,6 +5,23 @@ SnapKey Update Log - github.com/cafali/SnapKey
 
 ------------------------
 
+### SnapKey 1.2.2 - 21/08/2024
+
+Context Menu:
+
+- Added an option to disable configured keys "Disable SnapKey" in the context menu. 
+This option disables the entire SnapKey functionality of the keys that are set in the config file while keeping the SnapKey process and the software running in the tray.
+
+Others:
+
+- Updated the config file
+- Updated version file
+- Updated README.pdf
+- Removed the dev folder, including the versioninfo file, as it is no longer needed
+
+
+------------------------
+
 ### SnapKey 1.2.1 - 15/08/2024
 
 Bugfixes:
