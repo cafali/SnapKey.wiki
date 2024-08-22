@@ -1,5 +1,4 @@
 ### Download Latest Release:
-------------------------
 
 **[Github](https://github.com/cafali/SnapKey/releases)**
 
