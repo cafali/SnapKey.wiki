@@ -9,19 +9,19 @@ SnapKey is a lightweight, open-source tool that operates from the system tray an
 
 # SnapKey Features
 
-
-- **Free and Open Source:** SnapKey is available for free and its development is driven by the community, ensuring transparency and ongoing improvements.
-- **Universal Keyboard Compatibility:** Works with all types of keyboards.
-- **System Tray Integration:** Accessible directly from the system tray for convenience.
-- **Automatic Key Release:** Automatically releases a previously held key when a new key (AD/WS) is pressed.
-- **Improved Input Management:** Prevents input conflicts by managing the WASD key transitions.
-- **Supports unlimited amount of keys shared across groups ( default AD / WS)**
-- **Enhanced Game Precision:** Optimizes counter-strafing movements in games for better accuracy.
-- **Customizable Key Binding:** Allows key rebinding through ASCII codes specified in the configuration file.
-- **Sticky Keys Feature:** Tracks the state of a pressed key, temporarily overriding it when a new key is pressed.
-- **Simple Configuration:** Easy to modify key settings using a text editor and ASCII codes.
-- **Linux Support Guide:** Available guide for running SnapKey on Linux systems.
-- **AutoHotKey**: SnapKey does not use AutoHotkey or similar tools; its features rely solely on Windows API functions.
+- Easy to use 🧩
+- Detailed documentation 📖
+- Lightweight and open-source 🌟
+- Accessible via the system tray 🖥️
+- Compatible with all keyboards ✅
+- Does not interact with game files 🎮
+- Activate/Deactivate via context menu ⛔
+- Sticky Keys Feature: tracks the state of a pressed key ⌨️
+- Enhances the precision of counter-strafing movements in games 🎯
+- Allows key rebinding using ASCII codes specified in the configuration file 🛠️
+- Supports unlimited amount of keys shared across groups (default AD / WS) 🔄
+- Facilitates smoother transitions between left and right movements without input conflicts 🚀
+- Does not use AutoHotkey or similar tools; its features rely solely on Windows API functions 🛡️
 
 ### SnapKey prevents simultaneous movement key conflicts (AD / WS)
 
