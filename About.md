@@ -1,4 +1,4 @@
-# What is SnapKey?
+# About SnapKey?
 
 Snapkey was designed to make this feature accessible to everyone. When this function gained popularity, it was locked behind a paywall and only available by purchasing expensive hardware or using complex, non-user-friendly scripts.
 
