@@ -1,4 +1,4 @@
-### What is SnapKey?
+# What is SnapKey?
 
 Snapkey was designed to make this feature accessible to everyone. When this function gained popularity, it was locked behind a paywall and only available by purchasing expensive hardware or using complex, non-user-friendly scripts.
 
@@ -7,7 +7,7 @@ Our goal was to create a tool that is free, intuitive, and user-friendly, cateri
 
 SnapKey is a lightweight, open-source tool that operates from the system tray and is designed to track inputs from the WASD keys, without interfering with any game files. Its main role is to recognize when these keys are pressed and automatically release any previously engaged commands for them. This guarantees responsive and precise input handling. SnapKey handles the WASD keys by default and lets you rebind them to your liking via the config file.
 
-### SnapKey Features
+# SnapKey Features
 
 
 - **Free and Open Source:** SnapKey is available for free and its development is driven by the community, ensuring transparency and ongoing improvements.
