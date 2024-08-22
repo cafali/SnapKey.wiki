@@ -8,7 +8,7 @@ Setting up SnapKey is straightforward. Follow these steps to get started:
    - Visit the [SnapKey GitHub Releases Page](https://github.com/cafali/SnapKey/releases) and download the latest version of SnapKey.
 
 2. **Extract SnapKey:**
-   - Extract the downloaded ZIP files to a location of your choice.
+   - Extract the downloaded ZIP file to a location of your choice.
    
     ![image](https://github.com/user-attachments/assets/90ec1809-3313-4c5a-b675-74dd22c32bca)
 
