@@ -55,7 +55,7 @@ Enjoy 😊
 **game not launching?**
 - **Reinstall** or [**"verify integrity of game files"**](https://help.steampowered.com/en/faqs/view/0C48-FCBD-DA71-93EB)
 
-# **To add, this is a short rant!**
+# **@Dillacorn: To add, this is a short rant!**
 I spent at least 3 days troubleshooting and trying to get SnapKey to work on my Gamakay TK68 HE. I want to thank the developer for writing an awesome program that doesn't use AutoHotkey! 😊
 
 I did find an AutoHotkey solution that worked, but I'd suggest avoiding that solution if possible, especially for competitive games that use anti-cheat.
