@@ -2,13 +2,13 @@ Download Latest Version
 ---
 
 <p align="center">
-  <a href="https://github.com/cafali/SnapKey/releases">GitHub</a> |
-  <a href="https://sourceforge.net/projects/snapkey/">SourceForge</a> |
-  <a href="https://www.softpedia.com/get/Tweak/System-Tweak/SnapKey.shtml">Softpedia</a>
+  <a href="https://github.com/cafali/SnapKey/releases">Download from GitHub</a> |
+  <a href="https://sourceforge.net/projects/snapkey/">Download from SourceForge</a> |
+  <a href="https://www.softpedia.com/get/Tweak/System-Tweak/SnapKey.shtml">Download from Softpedia</a>
 </p>
 
 
-![latesver](https://github.com/user-attachments/assets/09694f7c-6eeb-4c80-9a02-1d777956d181)
+[![latesver](https://github.com/user-attachments/assets/09694f7c-6eeb-4c80-9a02-1d777956d181)](https://github.com/cafali/SnapKey/wiki/Updates)
 
 
 ------------------------
