@@ -1,7 +1,3 @@
-Got it! Here's a tailored version of the system requirements for your software, **SnapKey**, which needs a keyboard without ghosting:
-
----
-
 ### **System Requirements for SnapKey**
 
 To ensure a seamless experience with SnapKey, particularly when using complex key combinations, please make sure your keyboard meets the following specifications:
