@@ -5,9 +5,6 @@ While we’ve made every effort to include the most relevant titles, not all gam
 
 ![CompList](https://github.com/user-attachments/assets/32a275b5-482e-410c-8279-276946adda66)
 
-# Recently Added
-- Spectre Divide (Unreal Engine) ✅
-
 # **Compatible Games ✅**
 ## Online ✅
 - Apex Legends (Source Engine)
