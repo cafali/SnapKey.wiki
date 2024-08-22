@@ -1,6 +1,13 @@
 ## SnapKey FAQ
 
 
+### **What if game developers start banning this option in games? Will you try to bypass it?**
+
+**A:** No, SnapKey was not created to be a cheating software. 
+We respect the decisions of game developers and will not attempt to bypass any restrictions or risk players getting banned.
+
+---
+
 
 ### **How do I check SnapKey version?**
 
