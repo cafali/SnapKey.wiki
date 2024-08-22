@@ -1,3 +1,5 @@
+Breakdown for 1.1.9
+
 1. **Global Variables and Definitions**  
    - `key1_code`, `key2_code`, `key3_code`, and `key4_code` are initialized to 'A', 'D', 'S', and 'W' respectively, but can be customized via the configuration file.
    - `keyStates1` and `keyStates2` are `unordered_map` objects that manage the state (pressed or not) of keys for two distinct groups.
