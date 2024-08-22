@@ -1,8 +1,12 @@
 Please note that the following list has been compiled **based on the feedback we received and our own testing of the games**. 
 While we’ve made every effort to include the most relevant titles, not all games may be featured here. We appreciate your input and have taken it into account to ensure the information provided is as accurate and helpful as possible.
 
+
+
 ![CompList](https://github.com/user-attachments/assets/32a275b5-482e-410c-8279-276946adda66)
 
+# Recently Added
+- Spectre Divide (Unreal Engine) ✅
 
 # **Compatible Games ✅**
 ## Online ✅
