@@ -1,3 +1,6 @@
+Download Latest Version
+---
+
 <p align="center">
   <a href="https://github.com/cafali/SnapKey/releases">Github</a> |
   <a href="https://sourceforge.net/projects/snapkey/">SourceForge</a> |
