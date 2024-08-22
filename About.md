@@ -1,6 +1,6 @@
 # About SnapKey
 
-Snapkey was designed to make this feature accessible to everyone. When this function gained popularity, it was locked behind a paywall and only available by purchasing expensive hardware or using complex, non-user-friendly scripts.
+Snapkey was designed to make this feature accessible to everyone. When this function gained popularity, it was locked behind a paywall and available by purchasing expensive hardware or using complex, non-user-friendly scripts.
 
 Our goal was to create a tool that is free, intuitive, and user-friendly, catering to those who prefer simple, out-of-the-box solutions without the need to configure advanced scripts or navigate non-intuitive tools.
 
