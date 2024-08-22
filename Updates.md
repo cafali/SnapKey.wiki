@@ -8,7 +8,7 @@
 **[Softpedia](https://www.softpedia.com/get/Tweak/System-Tweak/SnapKey.shtml)**
 
 ------------------------
-### SnapKey Update Log - github.com/cafali/SnapKey
+SnapKey Update Log - github.com/cafali/SnapKey
 
 ------------------------
 
