@@ -1,5 +1,3 @@
-### **System Requirements for SnapKey**
-
 To ensure a seamless experience with SnapKey, particularly when using complex key combinations, please make sure your keyboard meets the following specifications:
 
 **1. Hardware Requirements:**
