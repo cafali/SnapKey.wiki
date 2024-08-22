@@ -8,10 +8,7 @@ The MIT License is a permissive free software license that is simple and easy to
 - **Conditions**: The above copyright notice and this permission notice must be included in all copies or substantial portions of the Software.
 - **Limitation**: The Software is provided "as is", without warranty of any kind. The authors are not liable for any claims, damages, or other liabilities arising from the use of the Software.
 
-### Full License Text
-
-Below is the full text of the MIT License:
-
+### SnapKey License
 ```
 MIT License
 
