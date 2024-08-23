@@ -8,18 +8,6 @@ We respect the decisions of game developers and will not attempt to bypass any r
 
 ---
 
-
-### **How do I check SnapKey version?**
-
-**A:** To check the version of SnapKey you are using:
-
-- Right-click on the SnapKey tray icon and select "Version Info."
-
-you can also:
-- locate the version file in the meta folder & open the file using a text editor to view the version information.
-
----
-
 ### **Is SnapKey engaging with any game files?**
 
 **A:** No, SnapKey does not engage with any game files. It works with the Windows API to manage keyboard inputs and does not interact directly with games.
@@ -35,6 +23,18 @@ you can also:
 ### **Does SnapKey collect any user data?**
 
 **A:** No, SnapKey does not collect any user data. It is designed solely to manage keyboard inputs without tracking or storing any personal information.
+
+---
+
+
+### **How do I check SnapKey version?**
+
+**A:** To check the version of SnapKey you are using:
+
+- Right-click on the SnapKey tray icon and select "Version Info."
+
+you can also:
+- locate the version file in the meta folder & open the file using a text editor to view the version information.
 
 ---
 
