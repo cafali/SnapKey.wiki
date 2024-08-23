@@ -1,3 +1,7 @@
+
+![sETUP WIKI](https://github.com/user-attachments/assets/a27b0e9e-5281-4200-b6b5-22e1a5e0204b)
+
+
 ### How to Set Up SnapKey
 
 Setting up SnapKey is straightforward. Follow these steps to get started:
