@@ -1,3 +1,7 @@
+
+![ABOUT](https://github.com/user-attachments/assets/a081cd36-4464-4133-ac0d-b50da511f592)
+
+
 Snapkey was designed to make this feature accessible to everyone.
 
 When this function gained popularity, it was locked behind a paywall and available by purchasing expensive hardware or using complex, non-user-friendly scripts.
