@@ -35,12 +35,17 @@ Setting up SnapKey is straightforward. Follow these steps to get started:
 2. **Check Sticky Keys Feature:**
    - Test Sticky Keys by holding one key (e.g., "A") and tapping the other key (e.g., "D"). Each press of "D" should temporarily override "A" while it's held down.
 
-#### 4. **Close SnapKey**
+#### 4. **Disable & Close SnapKey**
 
-1. **Exit SnapKey:**
-   - To close SnapKey, right-click the SnapKey icon in the system tray and select "Exit SnapKey."
+1. **Disable SnapKey**
+    - Right-click the SnapKey icon in the system tray and select "Disable SnapKey". This option disables the entire SnapKey functionality of the keys that are set in the config file while keeping the SnapKey process and the software running in the tray.
 
-   ![image](https://github.com/user-attachments/assets/b205d069-4d47-4e12-9ff9-651fd9e562a9)
+   ![image](https://github.com/user-attachments/assets/4f9d8d30-4674-4361-bc87-84ee70ce4116)
+
+2. **Exit SnapKey**
+   - Right-click the SnapKey icon in the system tray and select "Exit SnapKey"
+
+   ![image](https://github.com/user-attachments/assets/c3a9534e-ed8b-4258-be56-37b6117c1814)
 
 By following these steps, you can effectively set up and customize SnapKey to enhance your keyboard input experience.
 
@@ -71,11 +76,5 @@ By following these steps, you can effectively set up and customize SnapKey to en
 
     
      <img src="https://github.com/user-attachments/assets/b33c826e-ab46-46d6-bb1e-06715414329a" width="70%" />
-
-### Disable SnapKey
-    
-- This option disables the entire SnapKey functionality of the keys that are set in the config file while keeping the SnapKey process and the software running in the tray.
-<img width="520" alt="image" src="https://github.com/user-attachments/assets/a8a77580-d153-4093-a41e-650591e43c67">
-
 
 That’s it! SnapKey will now start automatically when you log in.
