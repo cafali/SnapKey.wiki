@@ -12,7 +12,7 @@ Download Latest Version
 
 
 ------------------------
-SnapKey Update Log - github.com/cafali/SnapKey (R=Realease)
+SnapKey Update Log - github.com/cafali/SnapKey (R=Release)
 
 ------------------------
 
