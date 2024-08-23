@@ -72,5 +72,9 @@ By following these steps, you can effectively set up and customize SnapKey to en
     
      <img src="https://github.com/user-attachments/assets/b33c826e-ab46-46d6-bb1e-06715414329a" width="70%" />
 
+### Disable SnapKey
+
+<img width="520" alt="image" src="https://github.com/user-attachments/assets/a8a77580-d153-4093-a41e-650591e43c67">
+
 
 That’s it! SnapKey will now start automatically when you log in.
