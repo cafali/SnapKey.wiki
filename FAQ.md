@@ -1,6 +1,6 @@
-## SnapKey FAQ
-
 ![FAQ](https://github.com/user-attachments/assets/9b51f153-8d21-4cc7-af2b-795ade02e37e)
+
+## SnapKey FAQ
 
 
 ### **What if game developers start banning this option in games? Will you try to bypass it?**
