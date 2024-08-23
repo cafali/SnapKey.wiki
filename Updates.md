@@ -16,7 +16,7 @@ SnapKey Update Log - github.com/cafali/SnapKey
 
 ------------------------
 
-### SnapKey 1.2.3 - 23/08/2024
+### SnapKey 1.2.3 - 23/08/2024  (R12)
 
 SnapKey Tray:
 
@@ -35,7 +35,7 @@ Others:
 
 ------------------------
 
-### SnapKey 1.2.2 - 21/08/2024
+### SnapKey 1.2.2 - 21/08/2024 (R11)
 
 Context Menu:
 
@@ -52,7 +52,7 @@ Others:
 
 ------------------------
 
-### SnapKey 1.2.1 - 15/08/2024
+### SnapKey 1.2.1 - 15/08/2024 (R10)
 
 Bugfixes:
 
@@ -70,7 +70,7 @@ Others:
 
 ------------------------
 
-### SnapKey 1.2.0 - 14/08/2024
+### SnapKey 1.2.0 - 14/08/2024 (R09)
 
 SnapKey:
 
@@ -96,7 +96,7 @@ Others:
 
 ------------------------
 
-### SnapKey 1.1.9 - 07/08/2024
+### SnapKey 1.1.9 - 07/08/2024 (R08)
 
 Context Menu:
 
@@ -124,7 +124,7 @@ Others:
 
 ------------------------
 
-### SnapKey 1.1.8 - 03/08/2024
+### SnapKey 1.1.8 - 03/08/2024 (R07)
 
 SnapKey:
 - Multi-Key Support: SnapKey now supports simultaneous use of up to 4 keys. 
@@ -149,7 +149,7 @@ Others:
 
 ------------------------
 
-### SnapKey 1.1.7 - 01/08/2024
+### SnapKey 1.1.7 - 01/08/2024  (R06)
 
 SnapKey:
 - Renamed the **KeyA** and **KeyD** functions to **Key1** and **Key2** to reduce confusion when rebinding keys. 
@@ -168,7 +168,7 @@ Others:
 
 ------------------------
 
-### SnapKey 1.1.6 - 28/07/2024
+### SnapKey 1.1.6 - 28/07/2024  (R05)
 
 Config:
 
@@ -189,7 +189,7 @@ Others:
 
 ------------------------
 
-### SnapKey 1.1.5 - 26/07/2024
+### SnapKey 1.1.5 - 26/07/2024 (R04)
 
 Message Boxes:
 - Adjusted the error message box when config.cfg is missing.
@@ -203,7 +203,7 @@ Others:
 
 ------------------------
 
-### SnapKey 1.1.4 - 25/07/2024
+### SnapKey 1.1.4 - 25/07/2024 (R03)
 
 Sticky Keys:
 - Introducing Sticky Keys, a feature that remembers the pressed state of the initially held button even after pressing another button.
@@ -217,7 +217,7 @@ Config:
 
 ------------------------
 
-### SnapKey 1.1.3 - 24/07/2024 
+### SnapKey 1.1.3 - 24/07/2024 (R02)
 
 Key Bindings:
 - Introducing customizable key bindings to accommodate various keyboard layouts such as AZERTY (where A=Q, D=D). You can now modify the keys managed by SnapKey by editing the config.cfg file using the ASCII Code List.
@@ -227,7 +227,7 @@ Others:
 
 ------------------------
 
-### SnapKey 1.1.2 - 20/07/2024 
+### SnapKey 1.1.2 - 20/07/2024 (R01)
 
 (GitHub Release)
 
