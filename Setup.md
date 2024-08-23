@@ -73,7 +73,8 @@ By following these steps, you can effectively set up and customize SnapKey to en
      <img src="https://github.com/user-attachments/assets/b33c826e-ab46-46d6-bb1e-06715414329a" width="70%" />
 
 ### Disable SnapKey
-
+    
+- This option disables the entire SnapKey functionality of the keys that are set in the config file while keeping the SnapKey process and the software running in the tray.
 <img width="520" alt="image" src="https://github.com/user-attachments/assets/a8a77580-d153-4093-a41e-650591e43c67">
 
 
