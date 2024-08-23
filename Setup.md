@@ -35,7 +35,7 @@ Setting up SnapKey is straightforward. Follow these steps to get started:
 2. **Check Sticky Keys Feature:**
    - Test Sticky Keys by holding one key (e.g., "A") and tapping the other key (e.g., "D"). Each press of "D" should temporarily override "A" while it's held down.
 
-#### 4. **Disable & Close SnapKey**
+#### 4. **Disable & Exit SnapKey**
 
 1. **Disable SnapKey**
     - Right-click the SnapKey icon in the system tray and select "Disable SnapKey". This option disables the entire SnapKey functionality of the keys that are set in the config file while keeping the SnapKey process and the software running in the tray.
