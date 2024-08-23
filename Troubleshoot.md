@@ -1,3 +1,7 @@
+
+![TROUB WIKI](https://github.com/user-attachments/assets/a970dda3-961f-4948-b4bd-56fe292ba9cd)
+
+
 ## P1: SnapKey not working in specific games?
 
 ### Game Compatibility & SnapKey
