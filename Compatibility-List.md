@@ -77,6 +77,7 @@ We appreciate your input and have taken it into account to ensure the informatio
 - Deadlock (Source 2 Engine)
 - Escape from Tarkov (Unity Engine)
 - Fallout 76 (Creation Engine)
+- Harry Potter: Quidditch Champions
 - Marvel Rivals (Unreal Engine)
 - Roblox (Orge Engine)
 - Rust (Unity Engine)
