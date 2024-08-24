@@ -70,9 +70,10 @@ We appreciate your input and have taken it into account to ensure the informatio
 **Why are some games [not compatible](https://github.com/cafali/SnapKey/wiki/Troubleshoot#p1-snapkey-not-working-in-specific-games)?**
 
 
-# **Unknown/Not Tested ⚠️**
+# **Unknown/Not Tested/Upcomming ⚠️**
 
 ## Online ⚠️
+- Deadlock (Source 2 Engine)
 - DayZ (Enfusion Engine)
 - Escape from Tarkov (Unity Engine)
 - Rust (Unity Engine)
@@ -80,4 +81,6 @@ We appreciate your input and have taken it into account to ensure the informatio
 - Team Fortress 2 (Source Engine)
 - Roblox (Orge Engine) 
 - Fallout 76 (Creation Engine)
+- Marvel Rivals (Unreal Engine)
+
 
