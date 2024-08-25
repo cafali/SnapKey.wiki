@@ -17,6 +17,7 @@ We appreciate your input and have taken it into account to ensure the informatio
 - Counter-Strike 2 (Source 2 Engine) [CS2 Snap Tap & Null-Binds Update 19.08.2024](https://www.counter-strike.net/newsentry/6500469346429600836)
 - Counter-Strike: Global Offensive (LEGACY)(Source Engine)
 - Counter-Strike: Source (Source Engine)
+- Deadlock (Source 2 Engine)
 - Destiny 2 (Tiger Engine)
 - Fortnite (Unreal Engine)
 - Helldivers 2 (Custom Autodesk Stingray Engine)
@@ -74,13 +75,11 @@ We appreciate your input and have taken it into account to ensure the informatio
 
 ## Online ⚠️
 - DayZ (Enfusion Engine)
-- Deadlock (Source 2 Engine)
 - Escape from Tarkov (Unity Engine)
 - Fallout 76 (Creation Engine)
 - Harry Potter: Quidditch Champions
 - Marvel Rivals (Unreal Engine)
 - Roblox (Orge Engine)
 - Rust (Unity Engine)
-- Spectre Divide (Unreal Engine)
 - Team Fortress 2 (Source Engine)
 
