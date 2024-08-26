@@ -9,8 +9,12 @@ We appreciate your input and have taken it into account to ensure the informatio
 
 # **Compatible Games ✅**
 
-Last Updated 24/08/2024
+Last Updated 26/08/2024
 
+Games Added:
+- Roblox ✅
+- Deadlock ✅
+- Spectre Divide ✅
 
 ## Online ✅
 - Apex Legends (Source Engine)
