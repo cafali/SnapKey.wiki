@@ -11,7 +11,9 @@ We appreciate your input and have taken it into account to ensure the informatio
 
 Last Updated 26/08/2024
 
-Games Added:
+**Submit an online game you have played with SnapKey if it's not on the list [here](https://github.com/cafali/SnapKey/discussions/new?category=general)**
+
+Recently Added Games:
 - Roblox ✅
 - Deadlock ✅
 - Spectre Divide ✅
