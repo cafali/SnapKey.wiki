@@ -21,21 +21,23 @@ SnapKey Update Log - github.com/cafali/SnapKey (R=Release)
 SnapKey Tray:
 
 - Now, when you disable the SnapKey functionality via the context menu by selecting "Disable SnapKey," the tray icon will change color based on whether SnapKey is ENABLED or DISABLED. 
-
 - This makes it easier for the user to determine if the StickyKeys function is ON or OFF by simply looking at the tray icon.
 
 ON/OFF State:
+
 - Green/Yellow: ON
 - Red/Pinkish-Red: OFF
 
 Config:
+
 - Removed unnecessary and duplicated keycodes.
-- Updated keycodes for Special Keys.
+- Updated keycodes for special keys.
 
 Others:
+
 - Added tray icon icon_off.ico
 - Updated version file
-- Updated package.txt file (included icon_off.ico)
+- Updated package.txt file
 
 ------------------------
 
