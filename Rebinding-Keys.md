@@ -181,6 +181,14 @@ Key9=...
 
 
 **Special Keys:**
+- `BACKSPACE` - 8
+- `SHIFT` - 16
+- `CONTROL` - 17
+- `ALT` - 18
+- `ESC` - 27
+- `SPACE` - 32
+- `DEL` - 46
+
 - `SPACE` - 32
 - `!` - 33
 - `"` - 34
