@@ -28,6 +28,9 @@ ON/OFF State:
 - Green/Yellow: ON
 - Red/Pinkish-Red: OFF
 
+Config:
+- Removed unnecessary and duplicated keycodes.
+
 Others:
 - Added tray icon icon_off.ico
 - Updated version file
