@@ -30,6 +30,7 @@ ON/OFF State:
 
 Config:
 - Removed unnecessary and duplicated keycodes.
+- Updated keycodes for Special Keys.
 
 Others:
 - Added tray icon icon_off.ico
