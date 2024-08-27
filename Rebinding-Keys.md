@@ -191,4 +191,4 @@ Key9=...
 - `SPACE` - 32
 - `DEL` - 46
 
-[More Keys](https://www.toptal.com/developers/keycode)
+[Full list](https://cherrytree.at/misc/vk.htm)
