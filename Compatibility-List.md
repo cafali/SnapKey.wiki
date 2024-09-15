@@ -87,7 +87,7 @@ Recently Added Games:
 - DayZ (Enfusion Engine)
 - Escape from Tarkov (Unity Engine)
 - Fallout 76 (Creation Engine)
-- Harry Potter: Quidditch Champions
+- Harry Potter: Quidditch Champions (Unreal Engine)
 - Marvel Rivals (Unreal Engine)
 - Rust (Unity Engine)
 
