@@ -29,6 +29,7 @@ Recently Added Games:
 - Deadlock (Source 2 Engine)
 - Destiny 2 (Tiger Engine)
 - Fortnite (Unreal Engine)
+- Grand Theft Auto Online (Rage Engine) (Run as Admin)
 - Helldivers 2 (Custom Autodesk Stingray Engine)
 - Minecraft (Bedrock Engine)
 - Overwatch 2 (Domino Engine)
@@ -75,7 +76,6 @@ Recently Added Games:
 ## Online ⛔
 - Black Desert (Custom Pearl Abyss Engine)
 - Counter-Strike 2 CHINA PERFECT WORLD LAUNCHER (Source 2 Engine)
-- Grand Theft Auto Online (Rage Engine)
 
 
 **Why are some games [not compatible](https://github.com/cafali/SnapKey/wiki/Troubleshoot#p1-snapkey-not-working-in-specific-games)?**
