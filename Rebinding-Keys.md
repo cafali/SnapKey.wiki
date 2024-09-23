@@ -196,4 +196,17 @@ Key9=...
 - `SPACE` - 32
 - `DEL` - 46
 
+**Numpad:**
+
+- `NUM0` - 96
+- `NUM1` - 97
+- `NUM2` - 98
+- `NUM3` - 99
+- `NUM4` - 100
+- `NUM5` - 101
+- `NUM6` - 102
+- `NUM7` - 103
+- `NUM8` - 104
+- `NUM9` - 105
+
 [Full list](https://cherrytree.at/misc/vk.htm)
