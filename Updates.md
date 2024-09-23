@@ -16,7 +16,7 @@ SnapKey Update Log - github.com/cafali/SnapKey (R=Release)
 
 ------------------------
 
-### SnapKey 1.2.4 (R13)
+### SnapKey 1.2.4 - 23/09/2024  (R13)
 
 This update focuses on enhancing clarity and accessibility throughout the software. It includes general file cleanup, typo corrections, and the addition of numpad keycodes to the configuration file.
 
