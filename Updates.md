@@ -12,7 +12,28 @@ Download Latest Version
 
 
 ------------------------
+
 SnapKey Update Log - github.com/cafali/SnapKey (R=Release)
+
+SnapKey 1.2.4
+
+This update focuses on enhancing clarity and accessibility throughout the software. It includes general file cleanup, typo corrections, and the addition of numpad keycodes to the configuration file.
+
+Files & Direcotries:
+
+- General file cleanup.
+- Fixed various typos across the software.
+- Added support.url that links to the SnapKey Wiki for easy access to documentation and troubleshooting resources.
+
+Config:
+
+- Added numpad keycodes to the config.cfg file.
+
+Others:
+
+- Updated backup.snapkey
+- Updated version file
+- Updated package.txt file
 
 ------------------------
 
