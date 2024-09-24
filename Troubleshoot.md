@@ -67,8 +67,8 @@ Verify these values match the ASCII table in your configuration file.
 - **QWERTZ and QWERTY Layouts:** Default values should work.
 - **AZERTY Layout:** Update `key1` and `key2` values as follows:
   
-  - AZERTY: `key1=81`, `key2=68`
-  - QWERTZ/QWERTY: `key1=65`, `key2=68`
+  - AZERTY: `key1=81`, `key2=68`, `key3=90`, `key4=83`
+  - QWERTZ/QWERTY: `key1=65`, `key2=68`, `key3=83`, `key4=87`
 
 ---
 
