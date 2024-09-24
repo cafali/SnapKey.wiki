@@ -11,7 +11,8 @@ SnapKey was not created to work with a "specific" game.
 Some game engines use custom or non-standard input handling, which can sometimes cause conflicts or unexpected behavior. For example, SnapKeys’ input handling via the Windows API might interfere with the game’s input methods, leading to issues where the game does not correctly recognize inputs.
 
 **Based on observation, these issues predominantly occur with older or custom in-house engines.**
-**Some games with a launcher, such as Valorant and GTA V, require SnapKey to be run as an administrator in order to function properly.**
+
+**Some games with a launcher, such as Valorant and GTA V, require SnapKey to be RUN AS ADMINISTRATOR in order to function properly.**
 
 For a list of known compatible and incompatible games, please refer to the **[Compatibility List](https://github.com/cafali/SnapKey/wiki/Compatibility-List)**.
 
