@@ -67,11 +67,13 @@ Verify these values match the ASCII table in your configuration file.
 
 **Adjust Based on Keyboard Layout:**
 - **QWERTZ and QWERTY Layouts:** Default values should work.
+
+  - QWERTZ: `key1=65`, `key2=68`, `key3=83`, `key4=87`
+  - QWERTY: `key1=65`, `key2=68`, `key3=83`, `key4=87`
+
 - **AZERTY Layout:** Update `key1-4` values as follows:
   
   - AZERTY: `key1=81`, `key2=68`, `key3=90`, `key4=83`
-  - QWERTZ: `key1=65`, `key2=68`, `key3=83`, `key4=87`
-  - QWERTY: `key1=65`, `key2=68`, `key3=83`, `key4=87`
 
 ---
 
