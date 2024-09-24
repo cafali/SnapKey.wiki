@@ -60,7 +60,8 @@ Ensure your keys are correctly set in the configuration file. By default:
 
 Verify these values match the ASCII table in your configuration file.
 
-![ASCII Table](https://github.com/user-attachments/assets/07998a31-a9f9-4c77-a7bf-0200f7c0bb61)
+<img width="273" alt="image" src="https://github.com/user-attachments/assets/6d901d14-35ec-417d-ac8a-3049721d5c6f">
+
 
 **Adjust Based on Keyboard Layout:**
 - **QWERTZ and QWERTY Layouts:** Default values should work.
