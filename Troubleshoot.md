@@ -57,6 +57,8 @@ If you're experiencing issues with key mappings in your SnapKey setup, follow th
 Ensure your keys are correctly set in the configuration file. By default:
 - `key1=65` (maps to ASCII value 'A')
 - `key2=68` (maps to ASCII value 'D')
+- `key3=83` (maps to ASCII value 'S')
+- `key4=87` (maps to ASCII value 'W')
 
 Verify these values match the ASCII table in your configuration file.
 
@@ -65,10 +67,11 @@ Verify these values match the ASCII table in your configuration file.
 
 **Adjust Based on Keyboard Layout:**
 - **QWERTZ and QWERTY Layouts:** Default values should work.
-- **AZERTY Layout:** Update `key1` and `key2` values as follows:
+- **AZERTY Layout:** Update `key1-4` values as follows:
   
   - AZERTY: `key1=81`, `key2=68`, `key3=90`, `key4=83`
-  - QWERTZ/QWERTY: `key1=65`, `key2=68`, `key3=83`, `key4=87`
+  - QWERTZ: `key1=65`, `key2=68`, `key3=83`, `key4=87`
+  - QWERTY: `key1=65`, `key2=68`, `key3=83`, `key4=87`
 
 ---
 
