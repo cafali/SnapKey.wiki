@@ -24,7 +24,7 @@ We respect the decisions of game developers and will not attempt to bypass any r
 
 ### **Does SnapKey collect any user data?**
 
-**A:** No, SnapKey does not collect any user data. It is designed solely to manage keyboard inputs without tracking or storing any personal information.
+**A:** No, SnapKey does not collect any user/device/usage data. It is designed solely to manage keyboard inputs without tracking or storing any personal information.
 
 ---
 
