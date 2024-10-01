@@ -6,7 +6,7 @@ SnapKey was created to make the core functions available NOT ONLY on expensive g
 ### 1. Bypassing Anti-Cheat
 If a game developer disallows specific functionalities, we will not attempt to bypass these restrictions. SnapKey does not support methods for bypassing input detection or circumventing anti-cheat systems (e.g., in games like Counter-Strike 2 (CS2), where this functionality is already disallowed). Techniques that alter input behavior to gain an unfair advantage in competitive environments are not part of SnapKey’s functionality.
 
-### 2. Exclusion of FPS Cheat Functions
+### 2. FPS Cheat Functions
 SnapKey intentionally excludes functionalities associated with known FPS cheats, such as:
 - **Neo Strafe**
 - **Tap Strafe**
