@@ -20,6 +20,9 @@
 - **[Compatibility List 🎮](https://github.com/cafali/SnapKey/wiki/Compatibility-List)**  
   Games that work with SnapKey and those that don't.
 
+- **[Ethical Standards ⚖️](https://github.com/cafali/SnapKey/wiki/Ethical-Standards)**  
+  SnapKey's dedication to player safety.
+
 - **[FAQ❓](https://github.com/cafali/SnapKey/wiki/FAQ)**  
   Find answers to common questions about Snapkey.
 
