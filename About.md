@@ -13,9 +13,7 @@ SnapKey is a lightweight, open-source tool that operates from the system tray an
 
 # ⚖️ Ethical Standards
 
-SnapKey is dedicated to prioritizing player safety. Our commitment to accessibility ensures that we do not support or implement features that could bypass anti-cheat systems, exploit game mechanics, or provide unfair advantages. 
-
-SnapKey aims to deliver the core functionality found in expensive gaming peripherals to everyone.
+SnapKey is dedicated to prioritizing player safety. Our commitment to accessibility ensures that we do not support or implement features that could bypass anti-cheat systems, exploit game mechanics, or provide unfair advantages. SnapKey aims to deliver the core functionality found in expensive gaming peripherals to everyone.
 
 **The following topics outline functionalities that SnapKey will not implement to maintain its integrity and align with its purpose:**
 
