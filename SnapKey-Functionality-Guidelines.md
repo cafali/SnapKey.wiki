@@ -6,6 +6,7 @@ SnapKey intentionally excludes functionalities associated with known FPS cheats,
 - **Neo Strafe**
 - **Tap Strafe**
 - **Super Glide**  
+
 These features manipulate game mechanics in ways that can provide unfair advantages, which contradicts SnapKey’s core mission.
 
 ### 2. Anti-Cheat Compliance
