@@ -53,7 +53,7 @@ Setting up SnapKey is straightforward. Follow these steps to get started:
 
 By following these steps, you can effectively set up and customize SnapKey to enhance your keyboard input experience.
 
-### AutoStart - Set SnapKey to Start Automatically
+### AutoStart - Set SnapKey to Start Automatically (Optional)
 
 1. **Create a Shortcut:**
    - Right-click `SnapKey.exe` in its folder.
