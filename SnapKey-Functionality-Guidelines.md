@@ -9,8 +9,8 @@ SnapKey intentionally excludes functionalities associated with known FPS cheats,
 
 These features manipulate game mechanics in ways that can provide unfair advantages, which contradicts SnapKey’s core mission.
 
-### 2. Anti-Cheat Compliance
-SnapKey does not support methods for bypassing input detection or circumventing anti-cheat systems in games like Counter-Strike 2 (CS2). Techniques that alter input behavior to gain an unfair edge in competitive environments are not part of SnapKey’s functionality.
+### 2. Bypassing Anti-Cheat
+SnapKey does not support methods for bypassing input detection or circumventing anti-cheat systems in games like Counter-Strike 2 (CS2). If a game developer disallows specific functionalities, SnapKey will not attempt to bypass these restrictions. Techniques that alter input behavior to gain an unfair edge in competitive environments are not part of SnapKey’s functionality.
 
 ### 3. No Custom Macros
 SnapKey won't provide the ability to create custom macros. This feature is often used to automate gameplay actions and is outside the intended scope of SnapKey’s design and core function.
