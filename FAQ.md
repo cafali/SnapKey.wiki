@@ -35,9 +35,6 @@ We respect the decisions of game developers and will not attempt to bypass any r
 
 - Right-click on the SnapKey tray icon and select "Version Info."
 
-you can also:
-- locate the version file in the meta folder & open the file using a text editor to view the version information.
-
 ---
 
 ### **How can I uninstall/remove SnapKey?**
