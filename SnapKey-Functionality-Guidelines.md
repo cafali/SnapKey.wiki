@@ -1,4 +1,4 @@
-SnapKey was created to make core functions available not only on expensive gaming hardware but accessible for EVERYONE.
+SnapKey was created to make the core functions available NOT ONLY on expensive gaming hardware but accessible for EVERYONE.
 The following topics outline functionalities that SnapKey will not implement to maintain its integrity and align with its purpose:
 
 ### 1. Exclusion of FPS Cheat Functions
