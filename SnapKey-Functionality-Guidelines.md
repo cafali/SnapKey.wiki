@@ -1,0 +1,15 @@
+SnapKey was created to make core functions available not only on expensive gaming hardware but accessible for EVERYONE.
+The following topics outline functionalities that SnapKey will not implement to maintain its integrity and align with its purpose:
+
+### 1. Exclusion of FPS Cheat Functions
+SnapKey intentionally excludes functionalities associated with known FPS cheats, such as:
+- **Neo Strafe**
+- **Tap Strafe**
+- **Super Glide**  
+These features manipulate game mechanics in ways that can provide unfair advantages, which contradicts SnapKey’s core mission.
+
+### 2. Anti-Cheat Compliance
+SnapKey does not support methods for bypassing input detection or circumventing anti-cheat systems in games like Counter-Strike 2 (CS2). Techniques that alter input behavior to gain an unfair edge in competitive environments are not part of SnapKey’s functionality.
+
+### 3. No Custom Macros
+SnapKey won't provide the ability to create custom macros. This feature is often used to automate gameplay actions and is outside the intended scope of SnapKey’s design and core function.
