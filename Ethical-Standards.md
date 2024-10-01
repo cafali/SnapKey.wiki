@@ -14,5 +14,5 @@ SnapKey intentionally excludes functionalities associated with known FPS cheats,
 
 These features manipulate game mechanics in ways that can provide unfair advantages, which contradicts SnapKey’s core mission.
 
-### 3. Custom Macros & Scriptinng
+### 3. Custom Macros & Scripting
 SnapKey won't provide the ability to create custom macros/scripts by taking advantage of the Sticky Keys function. This feature is used to automate gameplay actions and is outside the intended scope of SnapKey’s design and core function.
