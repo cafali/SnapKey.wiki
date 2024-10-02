@@ -16,6 +16,21 @@ SnapKey Update Log - github.com/cafali/SnapKey (R=Release)
 
 ------------------------
 
+### SnapKey 1.2.5 - 02/10/2024  (R14)
+
+This update adds the ability to restart SnapKey directly from the context menu by selecting "Restart SnapKey". Upon restarting, SnapKey automatically reloads the configuration file (.cfg), applying any new keybindings or changes instantly. This makes the key rebinding process faster and more efficient, without having to exit SnapKey via the context menu and relaunch it from the SnapKey folder.
+
+Context Menu:
+- Added an option to restart the software "Restart SnapKey" in the context menu.
+
+Error Handling:
+- Adjusted the error message when config.cfg contains dublicate keys.
+
+Others:
+- Updated version file
+
+------------------------
+
 ### SnapKey 1.2.4 - 23/09/2024  (R13)
 
 This update focuses on enhancing clarity and accessibility throughout the software. It includes general file cleanup, typo corrections, and the addition of numpad keycodes to the configuration file.
