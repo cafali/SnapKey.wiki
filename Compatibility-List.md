@@ -84,6 +84,8 @@ Recently Added Games:
 # **Unknown/Not Tested/Upcomming ⚠️**
 
 ## Online ⚠️
+
+- Dead by Daylight (Unreal Engine)
 - DayZ (Enfusion Engine)
 - Escape from Tarkov (Unity Engine)
 - Fallout 76 (Creation Engine)
