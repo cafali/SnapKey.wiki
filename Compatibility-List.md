@@ -109,7 +109,10 @@ Recently Added Games:
 - Marvel Rivals (Unreal Engine)
 - Rust (Unity Engine)
 
-🎮👉 **Submit an online game you have played with SnapKey [here](https://github.com/cafali/SnapKey/discussions/new?category=compatibility-list-submissions)**
+
+Submit a Game
+---
+🎮👉 **If you own any of the games listed above, you can test it and submit your experience [here](https://github.com/cafali/SnapKey/discussions/new?category=compatibility-list-submissions)**
 
 To submit a game, please provide the following information:
 
