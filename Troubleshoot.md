@@ -61,7 +61,9 @@ If you're experiencing issues with key mappings in your SnapKey setup, follow th
 ### 2. **Verify Key Assignments**
 
 **Check Key Assignments:**
-Ensure your keys are correctly set in the configuration file. By default:
+Ensure your keys are correctly set in the configuration file. 
+
+By default:
 - `key1=65` (maps to ASCII value 'A')
 - `key2=68` (maps to ASCII value 'D')
 - `key3=83` (maps to ASCII value 'S')
