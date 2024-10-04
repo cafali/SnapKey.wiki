@@ -110,7 +110,7 @@ Recently Added Games:
 - Rust (Unity Engine)
 
 
-Submit a Game
+Submit a Game 📨
 ---
 🎮👉 **If you own any of the games listed above, you can test it and submit your experience [here](https://github.com/cafali/SnapKey/discussions/new?category=compatibility-list-submissions)**
 
