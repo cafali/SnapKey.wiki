@@ -34,7 +34,7 @@ require SnapKey to be RUN AS ADMINISTRATOR in order to function properly.
 - Deadlock (Source 2 Engine)
 - Destiny 2 (Tiger Engine)
 - Fortnite (Unreal Engine)
-- Grand Theft Auto Online (Rage Engine) (Run as Admin)
+- Grand Theft Auto Online (Rage Engine)
 - Helldivers 2 (Custom Autodesk Stingray Engine)
 - Minecraft (Bedrock Engine)
 - Overwatch 2 (Domino Engine)
