@@ -19,7 +19,7 @@ If you need to rebind your keys in SnapKey, follow the steps below to adjust you
 - **Search for the Following Lines**:
 ```plaintext
 [Group]
-key1=81
+key1=65
 key2=68
 
 [Group]
