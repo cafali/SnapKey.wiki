@@ -19,6 +19,7 @@ Recently Added Games:
 - Roblox ✅
 - Deadlock ✅
 - Spectre Divide ✅
+- Dead by Daylight ✅
 
 # **Compatible Games ✅**
 
@@ -30,6 +31,7 @@ Recently Added Games:
 - Counter-Strike 2 (Source 2 Engine) [CS2 Snap Tap & Null-Binds Update 19.08.2024](https://www.counter-strike.net/newsentry/6500469346429600836)
 - Counter-Strike: Global Offensive (LEGACY)(Source Engine)
 - Counter-Strike: Source (Source Engine)
+- Dead by Daylight (Unreal Engine)
 - Deadlock (Source 2 Engine)
 - Destiny 2 (Tiger Engine)
 - Fortnite (Unreal Engine)
@@ -89,7 +91,6 @@ Recently Added Games:
 
 ## Online ⚠️
 
-- Dead by Daylight (Unreal Engine)
 - DayZ (Enfusion Engine)
 - Escape from Tarkov (Unity Engine)
 - Fallout 76 (Creation Engine)
