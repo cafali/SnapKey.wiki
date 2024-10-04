@@ -16,7 +16,8 @@ Recently Added Games:
 - Deadlock ✅
 - Spectre Divide ✅
 
-```NOTE: Some games with external launcher, such as Valorant (RIOT Client) and GTA V (Social Club), require SnapKey to be RUN AS ADMINISTRATOR in order to function properly.```
+```NOTE: Some games with external launchers, such as Valorant (RIOT Client) and GTA V (Rockstar Launcher), require SnapKey to be RUN AS ADMINISTRATOR 
+   in order to function properly.```
 
 # **Compatible Games ✅**
 
