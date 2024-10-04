@@ -92,7 +92,6 @@ For more insights, check:
 ### 3. **Verify Keyboard Layout**
 
 **Confirm Layout:**
-Ensure your keyboard layout matches:
 - **QWERTZ/QWERTY**: Generally, no additional configuration needed.
 - **AZERTY**: Requires specific adjustments in the configuration file.
 - **DVORAK**: Requires specific adjustments in the configuration file.
