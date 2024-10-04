@@ -25,8 +25,9 @@ NOTE: Some games with external launchers, such as Valorant (RIOT Client) and GTA
 require SnapKey to be RUN AS ADMINISTRATOR in order to function properly.
 ```
 
----
+
 Recently Added Games:
+
 - Roblox ✅
 - Deadlock ✅
 - Spectre Divide ✅
