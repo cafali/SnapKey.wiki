@@ -50,8 +50,15 @@ Replace the current `config.cfg` file in the SnapKey directory with the download
 If you're experiencing issues with key mappings in your SnapKey setup, follow this guide to identify and resolve the problem.
 
 ---
+### 1. **Verify Keyboard Layout**
 
-### 1. **Verify Key Assignments**
+**Confirm Layout:**
+- **QWERTZ/QWERTY**: Generally, no additional configuration needed.
+- **AZERTY**: Requires specific adjustments in the configuration file.
+- **DVORAK**: Requires specific adjustments in the configuration file.
+- **COLEMAK**: Requires specific adjustments in the configuration file.
+
+### 2. **Verify Key Assignments**
 
 **Check Key Assignments:**
 Ensure your keys are correctly set in the configuration file. By default:
@@ -77,7 +84,7 @@ Verify these values match the ASCII table in your configuration file.
 
 ---
 
-### 2. **Test Your Setup**
+### 3. **Test Your Setup**
 
 **Online Testing:**
 Verify your key configuration with:
@@ -86,17 +93,6 @@ Verify your key configuration with:
 **Explore Similar Issues:**
 For more insights, check:
 - [Issue #9](https://github.com/cafali/SnapKey/issues/9)
-
----
-
-### 3. **Verify Keyboard Layout**
-
-**Confirm Layout:**
-- **QWERTZ/QWERTY**: Generally, no additional configuration needed.
-- **AZERTY**: Requires specific adjustments in the configuration file.
-- **DVORAK**: Requires specific adjustments in the configuration file.
-- **COLEMAK**: Requires specific adjustments in the configuration file.
-
 ---
 
 By following this structured approach, you can troubleshoot key mapping issues and manage your configuration file effectively.
