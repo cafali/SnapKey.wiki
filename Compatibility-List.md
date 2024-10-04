@@ -26,7 +26,7 @@ require SnapKey to be RUN AS ADMINISTRATOR in order to function properly.
 ```
 
 
-Recently Added Games:
+**Recently Added Games:**
 
 - Roblox ✅
 - Deadlock ✅
