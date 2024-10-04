@@ -16,6 +16,8 @@ Recently Added Games:
 - Deadlock ✅
 - Spectre Divide ✅
 
+NOTE: Some games with a launcher, such as Valorant and GTA V, require SnapKey to be RUN AS ADMINISTRATOR in order to function properly.
+
 # **Compatible Games ✅**
 
 ## Online ✅
