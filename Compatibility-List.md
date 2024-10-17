@@ -93,7 +93,7 @@ To submit a game, please provide the following information:
 **Why are some games [not compatible](https://github.com/cafali/SnapKey/wiki/Troubleshoot#p1-snapkey-not-working-in-specific-games)?**
 
 
-# **Unknown/Not Tested/Upcomming ⚠️**
+# **Unknown/Not Tested ⚠️**
 
 ## Online ⚠️
 
