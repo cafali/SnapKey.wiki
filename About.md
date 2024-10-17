@@ -1,19 +1,18 @@
 
 ![ABOUT](https://github.com/user-attachments/assets/a081cd36-4464-4133-ac0d-b50da511f592)
 
-
-Snapkey was designed to make this feature accessible to everyone.
+# About SnapKey
+SnapKey is a lightweight, open-source tool that operates from the system tray and is designed to track inputs from the WASD keys, without interfering with any game files. Its main role is to recognize when these keys are pressed and automatically release any previously engaged commands for them. This guarantees responsive and precise input handling. SnapKey handles the WASD keys by default and lets you rebind them to your liking via the config file.
 
 When this function gained popularity, it was locked behind a paywall and available by purchasing expensive hardware or using complex, non-user-friendly scripts.
 
 Our goal was to create a tool that is free, intuitive, and user-friendly, catering to those who prefer simple, out-of-the-box solutions without the need to configure advanced scripts or navigate non-intuitive tools.
 
-# About SnapKey
-SnapKey is a lightweight, open-source tool that operates from the system tray and is designed to track inputs from the WASD keys, without interfering with any game files. Its main role is to recognize when these keys are pressed and automatically release any previously engaged commands for them. This guarantees responsive and precise input handling. SnapKey handles the WASD keys by default and lets you rebind them to your liking via the config file.
-
 # Ethical Standards ⚖️
 
-SnapKey is dedicated to prioritizing player safety. Our commitment to accessibility ensures that we do not support or implement features that could bypass anti-cheat systems, exploit game mechanics, or provide unfair advantages. SnapKey aims to deliver the core functionality found in expensive gaming peripherals to everyone.
+SnapKey is dedicated to prioritizing player safety. 
+
+Snapkey was designed to make this feature accessible to everyone, our commitment to accessibility ensures that we do not support or implement features that could bypass anti-cheat systems, exploit game mechanics, or provide unfair advantages. SnapKey aims to deliver the core functionality found in expensive gaming peripherals to everyone.
 
 **The following topics outline functionalities that SnapKey will not implement to maintain its integrity and align with its purpose:**
 
