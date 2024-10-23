@@ -57,7 +57,7 @@ key4=87
 # Different Keyboard Layouts
 
 
-- for AZERTY (QD / SZ) (81-68 | 83-90)
+- **AZERTY** (QD / SZ) (81-68 | 83-90)
 ```
 [Group]
 Key1=81 
@@ -69,7 +69,7 @@ Key4=90
 ```
 
 
-- for QWERTZ (AD / SW) (65-68 | 83-87)  
+- **QWERTZ** (AD / SW) (65-68 | 83-87)  
 ```
 [Group]
 Key1=65 
@@ -79,7 +79,7 @@ Key2=68
 Key3=83 
 Key4=87
 ```
-- for QWERTY (AD / SW) (65-68 | 83-87)
+- **QWERTY** (AD / SW) (65-68 | 83-87)
 ```
 [Group]
 Key1=65 
@@ -89,7 +89,7 @@ Key2=68
 Key3=83 
 Key4=87
 ```
-- for COLEMAK (AS / RW) (65-83 | 82-87) 
+- **COLEMAK** (AS / RW) (65-83 | 82-87) 
 ```
 [Group]
 Key1=65 
