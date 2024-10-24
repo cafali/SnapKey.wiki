@@ -112,7 +112,7 @@ By following this structured approach, you can troubleshoot key mapping issues a
 
 ## P5: Dublicate Keys in the Config File
 
-When you encounter the error **"The config file contains duplicate keys across various groups"**, it usually means that the configuration file you're working with has repeated or conflicting key-value pairs. To resolve this, you need to open the configuration (`.cfg`) file and check for the following:
+When you encounter the error **"The config file contains duplicate keys across various groups"**, it usually means that the configuration file you're working with has repeated or conflicting key-value pairs. To resolve this, you need to open the configuration (`config.cfg`) file and check for the following:
 
 - **Duplicate key codes** within the **same group**.
 - **Duplicate key codes across multiple groups** (e.g., the same key code being assigned to multiple keys within the same group).
