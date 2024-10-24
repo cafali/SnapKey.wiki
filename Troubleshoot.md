@@ -110,8 +110,39 @@ By following this structured approach, you can troubleshoot key mapping issues a
 
 ![image](https://github.com/user-attachments/assets/e31ae66b-d473-474b-9bbe-c1c34abf9d6b)
 
+## P5: Dublicate Keys in the Config File
 
-## P5: Keyboard Ghosting (Hardware Limitation)
+### Guide to Fix Duplicate Keys in Config File
+
+When you encounter the error **"The config file contains duplicate keys across various groups"**, it usually means that the configuration file you're working with has repeated or conflicting key-value pairs. To resolve this, you need to open the configuration (`.cfg`) file and check for the following:
+
+- **Duplicate key codes** within the **same group**.
+- **Duplicate key codes across multiple groups** (e.g., the same key code being assigned to multiple keys within the same group).
+
+#### Example Before Fix:
+```ini
+[Group]
+key1=65
+key2=65   ; Duplicate value - must change
+
+[Group]
+key3=83
+key4=87
+```
+
+#### Example After Fix:
+```ini
+[Group]
+key1=65
+key2=66   ; Fixed, unique value for key2
+
+[Group]
+key3=83
+key4=87
+```
+
+
+## P6: Keyboard Ghosting (Hardware Limitation)
 
 **Since SnapKey is designed to work with all keyboards, it's important to note that not every keyboard will support its full functionality. Some inexpensive keyboards have a limitation that only allows 2 or 3 keys to be pressed simultaneously.**
 
