@@ -1,3 +1,8 @@
+
+
+![License](https://github.com/user-attachments/assets/28401d62-fd87-47b8-9447-81e68fda1187)
+
+
 Snapkey is released under the [MIT License](https://opensource.org/licenses/MIT). By using this software, you agree to the terms of this license.
 
 ### Summary of the MIT License
