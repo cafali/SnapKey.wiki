@@ -30,3 +30,43 @@ These features manipulate game mechanics in ways that can provide unfair advanta
 - ### Custom Macros & Scripting
 SnapKey won't provide the ability to create custom macros/scripts by taking advantage of the Sticky Keys function. This feature is used to automate gameplay actions and is **outside the intended scope** of SnapKey’s design and core function.
 
+# SnapKey Development: Team Contributions
+
+## [@cafali](https://github.com/cafali)
+
+- Single-Instance Restriction
+- Key Rebinding Support
+- Error Message Dialogs
+- Configuration Handling:
+  - Configuration Management
+  - Configuration Recovery
+- Enhanced Key Support:
+  - Multi-Key Support (Groups 1 & 2) in Earlier Versions
+- System Tray Functionality:
+  - Check Version Info
+  - Rebind Keys
+  - Disable SnapKey
+  - Restart SnapKey
+
+**Others:**
+- GitHub Workflow Action for SnapKey
+- Graphic Assets: Icons, Banners, Screenshots
+- SnapKey Wiki and Documentation
+- Automated Project Build with MSYS2
+  
+## [@minteeaa](https://github.com/minteeaa)
+
+- Improved Many Functions in SnapKey
+- Implemented Sticky Keys Functionality
+- Added Scancode Handling to Enhance Compatibility with Various Games
+- Developed Multi-Group Support for Expanded Key Capabilities - removing the previous limitations of 2 groups and 4 keys
+- Fixed Multiple Bugs Within SnapKey
+
+## [@Yaw-Dev](https://github.com/Yaw-Dev)
+
+- Automated Project Build with CMake
+
+
+
+## Thanks a ton to everyone who contributed to SnapKey!
+
