@@ -1,5 +1,6 @@
 
-![TROUB WIKI](https://github.com/user-attachments/assets/a970dda3-961f-4948-b4bd-56fe292ba9cd)
+
+![hELP](https://github.com/user-attachments/assets/4f8aaf6f-d341-4afd-9e1c-998f6687eefc)
 
 
 ## P1: SnapKey not working in specific games?
