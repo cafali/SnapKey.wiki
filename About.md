@@ -1,5 +1,6 @@
 
-![ABOUT](https://github.com/user-attachments/assets/a081cd36-4464-4133-ac0d-b50da511f592)
+![AboutSnap](https://github.com/user-attachments/assets/5a1cc944-f3ea-44c3-98a5-131e6c37eb51)
+
 
 # About SnapKey
 SnapKey is a lightweight, open-source tool that operates from the system tray and is designed to track inputs from the WASD keys, without interfering with any game files. Its main role is to recognize when these keys are pressed and automatically release any previously engaged commands for them. This guarantees responsive and precise input handling. SnapKey handles the WASD keys by default and lets you rebind them to your liking via the config file.
