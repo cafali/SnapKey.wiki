@@ -1,4 +1,6 @@
-![FAQ](https://github.com/user-attachments/assets/9b51f153-8d21-4cc7-af2b-795ade02e37e)
+
+![FAQSnapKey](https://github.com/user-attachments/assets/4535d002-4e62-44a0-b07f-ab6d53b8b1c9)
+
 
 ## SnapKey FAQ
 
