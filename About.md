@@ -8,7 +8,7 @@ When this function gained popularity, it was locked behind a paywall and availab
 
 Our goal was to create a tool that is free, intuitive, and user-friendly, catering to those who prefer simple, out-of-the-box solutions without the need to configure advanced scripts or navigate non-intuitive tools.
 
-# Ethical Standards ⚖️
+# Ethical Standards
 
 SnapKey is dedicated to prioritizing player safety. 
 
