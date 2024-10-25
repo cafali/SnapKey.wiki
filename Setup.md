@@ -1,5 +1,7 @@
 
-![sETUP WIKI](https://github.com/user-attachments/assets/a27b0e9e-5281-4200-b6b5-22e1a5e0204b)
+![sETUP](https://github.com/user-attachments/assets/bde0e964-efdb-49eb-9d1c-7f71767b9540)
+
+
 
 
 ### How to Set Up SnapKey
