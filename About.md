@@ -32,6 +32,10 @@ SnapKey won't provide the ability to create custom macros/scripts by taking adva
 
 # SnapKey Development: Team Contributions
 
+![SnapKeyDEV](https://github.com/user-attachments/assets/a0458746-9261-4465-926f-db9b6888329a)
+
+
+
 ## [@cafali](https://github.com/cafali)
 
 - Single-Instance Restriction
