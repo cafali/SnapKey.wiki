@@ -1,5 +1,7 @@
 # Rebinding Keys in SnapKey
 
+![RebindKeys](https://github.com/user-attachments/assets/5dd91014-a636-440c-9c64-c7f135074b9b)
+
 If you need to rebind your keys in SnapKey, follow the steps below to adjust your `config.cfg` file accordingly.
 
 ![Groups](https://github.com/user-attachments/assets/4cbd96e4-37b5-46ce-bcdf-1fc9f2400fe6)
