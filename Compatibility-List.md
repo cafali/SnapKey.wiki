@@ -26,6 +26,7 @@ To submit a game, please provide the following information:
 - Deadlock ✅
 - Spectre Divide ✅
 - Dead by Daylight ✅
+- Dragon Age: The Veilguard ✅
 
 # **Compatible Games ✅**
 
@@ -66,6 +67,7 @@ To submit a game, please provide the following information:
 ## Single Player/Co-op ✅
 - CyberPunk 2077 (REDengine)
 - Door Kickers Action Squad (Custom Game Engine)
+- Dragon Age: The Veilguard (Frostbite Engine)
 - DUSK (Unity Engine)
 - Forza Horizon Games (Forza Tech)
 - High on Life (Unreal Engine)
