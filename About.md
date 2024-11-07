@@ -71,7 +71,6 @@ SnapKey won't provide the ability to create custom macros/scripts by taking adva
 
 - Automated Project Build with CMake
 
-
-
-## Thanks a ton to everyone who contributed to SnapKey!
-
+```
+Thanks a ton to everyone who contributed to SnapKey!
+```
