@@ -14,7 +14,25 @@ We respect the decisions of game developers and will not attempt to bypass any r
 
 ### **Is SnapKey engaging with any game files?**
 
-**A:** No, SnapKey does not engage with any game files. It works with the Windows API to manage keyboard inputs and does not interact directly with games.
+**A:** 
+No, SnapKey does not engage with game files. Here's a detailed breakdown of why this is the case:
+
+1. Keyboard Hooks and Input Handling:
+SnapKey uses a low-level keyboard hook (WH_KEYBOARD_LL) to intercept and modify keyboard input at the operating system level.
+These hooks monitor and potentially modify keyboard events (like key presses and releases) before they reach any application, including games.
+This means SnapKey operates at the level of the operating system's input system, not within the game's files or processes.
+
+2. Simulated Inputs:
+The SendKey function simulates key presses using the Windows SendInput API. This is again an OS-level feature that affects how input is delivered to applications, including games.
+This simulation does not involve accessing or modifying game files. It simply sends key events to the OS, which propagates them to the active application (like a game).
+
+3. Config File Management:
+SnapKey manages its own configuration files (config.cfg, backup.snapkey) to set up and restore key bindings.
+No game-related files are read, modified, or interacted with in this process.
+4. Anti-Cheat Implications:
+While SnapKey does not directly modify game files, its behavior (intercepting and simulating keyboard input) might still trigger scrutiny from anti-cheat systems used by games. These systems monitor for software that alters or automates input as part of their security protocols.
+
+SnapKey's keyboard hook functionality is purely focused on intercepting and modifying input at the operating system level. It does not engage with game files or processes. However, its interaction with input may indirectly affect games by altering the way they receive and process input events.
 
 ---
 
