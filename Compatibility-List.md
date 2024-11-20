@@ -22,11 +22,11 @@ To submit a game, please provide the following information:
 
 **Recently Added Games:**
 
-- Roblox ✅
 - Deadlock ✅
 - Spectre Divide ✅
 - Dead by Daylight ✅
 - Dragon Age: The Veilguard ✅
+- Warhammer: Vermintide 2 ✅
 
 # **Compatible Games ✅**
 
@@ -81,6 +81,7 @@ To submit a game, please provide the following information:
 - Sons Of The Forest (Unity Engine)
 - Suicide Squad: Kill the Justice League (Unreal Engine)
 - The Forest (Unity Engine)
+- Warhammer: Vermintide 2 (Autodesk Stingray)
 
 **and many more....**
 
