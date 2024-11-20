@@ -81,7 +81,7 @@ To submit a game, please provide the following information:
 - Sons Of The Forest (Unity Engine)
 - Suicide Squad: Kill the Justice League (Unreal Engine)
 - The Forest (Unity Engine)
-- Warhammer: Vermintide 2 (Autodesk Stingray)
+- Warhammer: Vermintide 2 (Autodesk Stingray Engine)
 
 **and many more....**
 
