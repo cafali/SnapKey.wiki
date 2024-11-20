@@ -11,7 +11,7 @@ NOTE: Some games with external launchers, such as Valorant (RIOT Client) and GTA
 require SnapKey to be RUN AS ADMINISTRATOR in order to function properly.
 ```
 
-Last Updated 04/11/2024
+Last Updated 20/11/2024
 ---
 🎮👉 **Submit an online game you have played with SnapKey if it's not on the list [here](https://github.com/cafali/SnapKey/discussions/new?category=compatibility-list-submissions)**
 
