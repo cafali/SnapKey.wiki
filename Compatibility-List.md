@@ -20,14 +20,6 @@ To submit a game, please provide the following information:
 - **Game Title** 
 - **Compatible**: Yes/No
 
-**Recently Added Games:**
-
-- Deadlock ✅
-- Spectre Divide ✅
-- Dead by Daylight ✅
-- Dragon Age: The Veilguard ✅
-- Warhammer: Vermintide 2 ✅
-
 # **Compatible Games ✅**
 
 ## Online ✅
@@ -57,6 +49,7 @@ To submit a game, please provide the following information:
 - Rocket League (Unreal Engine)
 - Spectre Divide (Unreal Engine)
 - Team Fortress 2 (Source Engine)
+- Titanfall 2 (Source Engine)
 - THE FINALS (Unreal Engine)
 - Unreal Tournament: GOTY (Unreal Engine)
 - Valorant (Unreal Engine)
