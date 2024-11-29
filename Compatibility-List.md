@@ -69,6 +69,7 @@ To submit a game, please provide the following information:
 - Postal 2 (Unreal Engine)
 - Postal 4: No Regerts (Unreal Engine)
 - Ready or Not (Unreal Engine)
+- Red Dead Redemption (Rage Engine)
 - RoboCop: Rogue City (Unreal Engine)
 - Serious Sam 4 (Serious Engine)
 - Sons Of The Forest (Unity Engine)
