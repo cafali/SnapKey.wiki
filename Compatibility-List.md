@@ -8,7 +8,7 @@ We appreciate your input and have taken it into account to ensure the informatio
 ![CompList](https://github.com/user-attachments/assets/32a275b5-482e-410c-8279-276946adda66)
 ```
 NOTE: Some games with external launchers, such as Valorant (RIOT Client) and GTA V (Rockstar Launcher), 
-require SnapKey to be RUN AS ADMINISTRATOR in order to function properly.
+require SnapKey to be RUN AS ADMINISTRATOR 🛡️ in order to function properly.
 ```
 
 Last Updated 29/11/2024
@@ -35,8 +35,9 @@ To submit a game, please provide the following information:
 - Deadlock (Source 2 Engine)
 - Destiny 2 (Tiger Engine)
 - Fortnite (Unreal Engine)
-- Grand Theft Auto Online (Rage Engine)
+- Grand Theft Auto Online (Rage Engine) 🛡️
 - Helldivers 2 (Custom Autodesk Stingray Engine)
+- Marvel Rivals (Unreal Engine) 🛡️
 - Minecraft (Bedrock Engine)
 - Overwatch 2 (Domino Engine)
 - Paladins (Unreal Engine)
@@ -53,7 +54,7 @@ To submit a game, please provide the following information:
 - Titanfall 2 (Source Engine)
 - THE FINALS (Unreal Engine)
 - Unreal Tournament: GOTY (Unreal Engine)
-- Valorant (Unreal Engine)
+- Valorant (Unreal Engine) 🛡️
 - World of Tanks (Despair Engine)
 - XDefiant (Snowdrop Engine)
 
@@ -114,6 +115,6 @@ To submit a game, please provide the following information:
 
 ```
 NOTE: Some games with external launchers, such as Valorant (RIOT Client) and GTA V (Rockstar Launcher), 
-require SnapKey to be RUN AS ADMINISTRATOR in order to function properly.
+require SnapKey to be RUN AS ADMINISTRATOR 🛡️ in order to function properly.
 ```
 
