@@ -11,7 +11,7 @@ NOTE: Some games with external launchers, such as Valorant (RIOT Client) and GTA
 require SnapKey to be RUN AS ADMINISTRATOR 🛡️ in order to function properly.
 ```
 
-Last Updated 29/11/2024
+Last Updated 18/12/2024
 ---
 🎮👉 **Submit an online game you have played with SnapKey if it's not on the list [here](https://github.com/cafali/SnapKey/discussions/new?category=compatibility-list-submissions)**
 
@@ -100,9 +100,7 @@ To submit a game, please provide the following information:
 - Escape from Tarkov (Unity Engine)
 - Fallout 76 (Creation Engine)
 - Harry Potter: Quidditch Champions (Unreal Engine)
-- Marvel Rivals (Unreal Engine)
 - Rust (Unity Engine)
-
 
 Submit a Game from the Unknown/Not Tested Section 📨
 ---
