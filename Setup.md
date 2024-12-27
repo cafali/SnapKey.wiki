@@ -1,11 +1,6 @@
 
 ![sETUP](https://github.com/user-attachments/assets/bde0e964-efdb-49eb-9d1c-7f71767b9540)
 
-
-
-
-### How to Set Up SnapKey
-
 ## Download and Extract
 
 Setting up SnapKey is straightforward. Follow these steps to get started:
