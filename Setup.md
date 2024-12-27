@@ -50,6 +50,20 @@ Setting up SnapKey is straightforward. Follow these steps to get started:
 
 By following these steps, you can effectively set up and customize SnapKey to enhance your keyboard input experience.
 
+## Start Menu Shortcut (Optional) - Add SnapKey to Start Menu
+
+1. **Create a Shortcut**:  
+   - Locate `SnapKey.exe` in its folder.  
+   - Right-click it and select **Create Shortcut**.  
+
+2. **Move the Shortcut**:  
+   - Copy the shortcut.  
+   - Paste it into `C:\ProgramData\Microsoft\Windows\Start Menu\Programs`.  
+
+3. **Test It**:  
+   - Open the Start Menu, search for **SnapKey**, and launch it to ensure it works.  
+
+
 ## AutoStart (Optional) - Set SnapKey to Start Automatically
 
 1. **Create a Shortcut:**
