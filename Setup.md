@@ -6,9 +6,9 @@
 
 ### How to Set Up SnapKey
 
-Setting up SnapKey is straightforward. Follow these steps to get started:
+## Download and Extract
 
-#### 1. **Download and Extract SnapKey**
+Setting up SnapKey is straightforward. Follow these steps to get started:
 
 1. **Download SnapKey:**
    - Visit the [SnapKey GitHub Releases Page](https://github.com/cafali/SnapKey/releases) and download the latest version of SnapKey.
@@ -18,7 +18,7 @@ Setting up SnapKey is straightforward. Follow these steps to get started:
    
     ![image](https://github.com/user-attachments/assets/90ec1809-3313-4c5a-b675-74dd22c32bca)
 
-#### 2. **Launch SnapKey**
+## **Launch SnapKey**
 
 1. **Open SnapKey:**
    - Double-click the SnapKey executable (`SnapKey.exe`) to start the application.
@@ -33,7 +33,7 @@ Setting up SnapKey is straightforward. Follow these steps to get started:
    ![image](https://github.com/user-attachments/assets/f10a83fd-0f1c-41f4-a290-dc2984e888c9)
 
 
-#### 3. **Using SnapKey**
+## **Using SnapKey**
 
 1. **Verify Key Management:**
    - Test the functionality by holding down one key (e.g., "A") and pressing the other (e.g., "D"). SnapKey should automatically release the first key and only keep the second key active.
@@ -55,7 +55,7 @@ Setting up SnapKey is straightforward. Follow these steps to get started:
 
 By following these steps, you can effectively set up and customize SnapKey to enhance your keyboard input experience.
 
-### AutoStart - Set SnapKey to Start Automatically (Optional)
+## AutoStart (Optional) - Set SnapKey to Start Automatically
 
 1. **Create a Shortcut:**
    - Right-click `SnapKey.exe` in its folder.
