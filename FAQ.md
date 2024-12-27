@@ -6,7 +6,7 @@
 
 ### **Is SnapKey compatible with my keyboard?**
 
-**A:** SnapKey operates at the software level, it work with any keyboard.
+**A:** SnapKey operates at the software level, it works with any keyboard.
 
 ---
 
