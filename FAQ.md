@@ -4,6 +4,17 @@
 
 ## SnapKey FAQ
 
+### **Is SnapKey compatible with my keyboard?**
+
+**A:** SnapKey operates at the software level, it work with any keyboard.
+
+---
+
+### **How do I install and configure SnapKey on my system?**
+
+**A:** The setup is easy and straightforward. Please refer to [SnapKey Setup Guide](https://github.com/cafali/SnapKey/wiki/Setup)
+
+---
 
 ### **What if game developers start banning this option in games? Will you try to bypass it?**
 
