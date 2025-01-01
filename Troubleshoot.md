@@ -109,6 +109,9 @@ By following this structured approach, you can troubleshoot key mapping issues a
   - Download the original `backup.snapkey` file from [this link](https://github.com/cafali/SnapKey/blob/main/meta/backup.snapkey).
   - Place the file in the `meta` folder. If the `meta` folder does not exist, create it in the main SnapKey directory.
 
+This error can also occur if the SnapKey.exe file has been moved to a different location or if the Start menu shortcut was created incorrectly.  
+You can fix this by following this [guide](https://github.com/cafali/SnapKey/discussions/102)  
+
 ![image](https://github.com/user-attachments/assets/e31ae66b-d473-474b-9bbe-c1c34abf9d6b)
 
 ## P5: Dublicate Keys in the Config File
