@@ -27,6 +27,7 @@ Config:
 - Reformatted the "Arrow Keys" category to maintain consistency with the overall layout.
 
 Others:
+- Updated backup.snapkey
 - Updated version file
 
 ------------------------
