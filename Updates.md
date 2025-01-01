@@ -16,6 +16,21 @@ SnapKey Update Log - github.com/cafali/SnapKey (R=Release)
 
 ------------------------
 
+### SnapKey 1.2.6 - 01/01/2025 (R15)
+
+This update introduces the ability to disable SnapKey functionality by double-clicking the system tray icon, eliminating the need to access the context menu.
+
+SnapKey Tray:
+- Added the ability to disable SnapKey by double clicking the tray icon.
+
+Config:
+- Reformatted the "Arrow Keys" category to maintain consistency with the overall layout.
+
+Others:
+- Updated version file
+
+------------------------
+
 ### SnapKey 1.2.5 - 02/10/2024  (R14)
 
 This update adds the ability to restart SnapKey directly from the context menu by selecting "Restart SnapKey". Upon restarting, SnapKey automatically reloads the configuration file (.cfg), applying any new keybindings or changes instantly. This makes the key rebinding process faster and more efficient, without having to exit SnapKey via the context menu and relaunch it from the SnapKey folder.
