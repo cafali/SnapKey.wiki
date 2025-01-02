@@ -117,6 +117,8 @@ You can fix this by following this [guide](https://github.com/cafali/SnapKey/dis
 
 ## P5: Dublicate Keys in the Config File
 
+![dub](https://github.com/user-attachments/assets/4d5677c5-7328-497d-b444-151e7b95ce4d)
+
 When you encounter the error **"The config file contains duplicate keys across various groups"**, it usually means that the configuration file you're working with has repeated or conflicting key-value pairs. To resolve this, you need to open the configuration (`config.cfg`) file and check for the following:
 
 - **Duplicate key codes** within the **same group**.
