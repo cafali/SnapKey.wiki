@@ -99,7 +99,6 @@ To submit a game, please provide the following information:
 - DayZ (Enfusion Engine)
 - Escape from Tarkov (Unity Engine)
 - Fallout 76 (Creation Engine)
-- Harry Potter: Quidditch Champions (Unreal Engine)
 - Rust (Unity Engine)
 
 Submit a Game from the Unknown/Not Tested Section 📨
