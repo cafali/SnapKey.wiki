@@ -7,6 +7,7 @@
 - **[Compatibility List 🎮](https://github.com/cafali/SnapKey/wiki/Compatibility-List)**  
 - **[Rebinding Keys ⌨️](https://github.com/cafali/SnapKey/wiki/Rebinding-Keys)**
 - **[Setup 🛠️](https://github.com/cafali/SnapKey/wiki/Setup)** 
+- **[Troubleshoot 🔧](https://github.com/cafali/SnapKey/wiki/Troubleshoot)**  
 
 
 ## 📄 Pages
