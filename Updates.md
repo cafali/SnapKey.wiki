@@ -264,6 +264,7 @@ meta folder:
 Others:
 
 - Updated README.pdf
+
 [Get this version](https://github.com/cafali/SnapKey/releases/tag/v1.1.6)
 
 ------------------------
