@@ -30,6 +30,8 @@ Others:
 - Updated backup.snapkey
 - Updated version file
 
+[Get this version](https://github.com/cafali/SnapKey/releases/tag/v1.2.6)
+
 ------------------------
 
 ### SnapKey 1.2.5 - 02/10/2024  (R14)
@@ -44,6 +46,8 @@ Error Handling:
 
 Others:
 - Updated version file
+
+[Get this version](https://github.com/cafali/SnapKey/releases/tag/v1.2.5)
 
 ------------------------
 
@@ -66,6 +70,8 @@ Others:
 - Updated backup.snapkey
 - Updated version file
 - Updated package.txt file
+
+[Get this version](https://github.com/cafali/SnapKey/releases/tag/v1.2.4)
 
 ------------------------
 
@@ -92,6 +98,8 @@ Others:
 - Updated version file
 - Updated package.txt file
 
+[Get this version](https://github.com/cafali/SnapKey/releases/tag/v1.2.3)
+
 ------------------------
 
 ### SnapKey 1.2.2 - 21/08/2024 (R11)
@@ -108,6 +116,7 @@ Others:
 - Updated README.pdf
 - Removed the dev folder, including the versioninfo file, as it is no longer needed
 
+[Get this version](https://github.com/cafali/SnapKey/releases/tag/v1.2.2)
 
 ------------------------
 
@@ -126,6 +135,8 @@ Others:
 - Updated version file
 - Updated README.pdf
 - Updated package.txt
+
+[Get this version](https://github.com/cafali/SnapKey/releases/tag/v1.2.1)
 
 ------------------------
 
@@ -152,6 +163,8 @@ Others:
 - Updated versioninfo file
 - Updated version file
 - Updated README.pdf
+
+[Get this version](https://github.com/cafali/SnapKey/releases/tag/v1.2.0)
 
 ------------------------
 
@@ -181,6 +194,8 @@ Others:
 - Updated versioninfo file
 - Updated version file
 
+[Get this version](https://github.com/cafali/SnapKey/releases/tag/v1.1.9)
+
 ------------------------
 
 ### SnapKey 1.1.8 - 03/08/2024 (R07)
@@ -206,6 +221,8 @@ Others:
 - Updated README.pdf
 - Updated backup.snapkey
 
+[Get this version](https://github.com/cafali/SnapKey/releases/tag/v1.1.8)
+
 ------------------------
 
 ### SnapKey 1.1.7 - 01/08/2024  (R06)
@@ -224,6 +241,8 @@ Config:
 Others:
 - Updated README.pdf
 - Updated backup.snapkey
+
+[Get this version](https://github.com/cafali/SnapKey/releases/tag/v1.1.7)
 
 ------------------------
 
@@ -245,6 +264,7 @@ meta folder:
 Others:
 
 - Updated README.pdf
+[Get this version](https://github.com/cafali/SnapKey/releases/tag/v1.1.6)
 
 ------------------------
 
@@ -260,6 +280,8 @@ Config:
 Others:
 - Updated README.pdf
 
+[Get this version](https://github.com/cafali/SnapKey/releases/tag/v1.1.5)
+
 ------------------------
 
 ### SnapKey 1.1.4 - 25/07/2024 (R03)
@@ -274,6 +296,8 @@ Config:
 - Added more characters to the ASCII Code List.
 - Slightly adjusted the CFG file to enhance readability.
 
+[Get this version](https://github.com/cafali/SnapKey/releases/tag/v1.1.4)
+
 ------------------------
 
 ### SnapKey 1.1.3 - 24/07/2024 (R02)
@@ -283,6 +307,8 @@ Key Bindings:
 
 Others:
 - Updated README.pdf
+
+[Get this version](https://github.com/cafali/SnapKey/releases/tag/v1.1.3)
 
 ------------------------
 
@@ -300,6 +326,8 @@ Icons:
 
 Others:
 - Added README.pdf
+
+[Get this version](https://github.com/cafali/SnapKey/releases/tag/v1.1.2)
 
 ------------------------
 
