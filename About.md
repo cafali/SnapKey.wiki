@@ -52,6 +52,7 @@ SnapKey won't provide the ability to create custom macros/scripts by taking adva
   - Rebind Keys
   - Disable SnapKey
   - Restart SnapKey
+  - Double-Click Tray Icon: Toggle Lock State
 
 **Others:**
 - GitHub Workflow Action for SnapKey
