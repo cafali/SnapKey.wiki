@@ -65,10 +65,16 @@ If you're experiencing issues with key mappings in your SnapKey setup, follow th
 Ensure your keys are correctly set in the configuration file. 
 
 By default:
-- `key1=65` (maps to ASCII value 'A')
-- `key2=68` (maps to ASCII value 'D')
-- `key3=83` (maps to ASCII value 'S')
-- `key4=87` (maps to ASCII value 'W')
+
+```ini
+[Group]
+key1=65
+key2=68
+
+[Group]
+key3=83
+key4=87
+```
 
 Verify these values match the ASCII table in your configuration file.
 
