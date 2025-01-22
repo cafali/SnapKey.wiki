@@ -6,10 +6,6 @@ We appreciate your input and have taken it into account to ensure the informatio
 
 
 ![CompList](https://github.com/user-attachments/assets/32a275b5-482e-410c-8279-276946adda66)
-```
-NOTE: Some games with external launchers, such as Valorant (RIOT Client) and GTA V (Rockstar Launcher), 
-require SnapKey to be RUN AS ADMINISTRATOR 🛡️ in order to function properly.
-```
 
 Last Updated 18/12/2024
 ---
@@ -22,7 +18,10 @@ To submit a game, please provide the following information:
 
 
 # **Compatible Games ✅**
-
+```
+NOTE: Some games with external launchers, such as Valorant (RIOT Client) and GTA V (Rockstar Launcher), 
+require SnapKey to be RUN AS ADMINISTRATOR 🛡️ in order to function properly.
+```
 ## Online ✅
 - Apex Legends (Source Engine)
 - Battlefield 4 & 2042 (Frostbite Engine)
