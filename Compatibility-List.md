@@ -115,5 +115,8 @@ To submit a game, please provide the following information:
 ```
 NOTE: Some games with external launchers, such as Valorant (RIOT Client) and GTA V (Rockstar Launcher), 
 require SnapKey to be RUN AS ADMINISTRATOR 🛡️ in order to function properly.
+
+IMPORTANT: Using SnapKey in unsupported or restricted scenarios 
+may result in BANS BEING RECORDED 📛 in certain games.
 ```
 
