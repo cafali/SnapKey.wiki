@@ -30,7 +30,7 @@ Others:
 - Updated backup.snapkey
 - Updated version file
 
-[Get this version](https://github.com/cafali/SnapKey/releases/tag/v1.2.6)
+[Get 1.2.6](https://github.com/cafali/SnapKey/releases/tag/v1.2.6)
 
 ------------------------
 
@@ -47,7 +47,7 @@ Error Handling:
 Others:
 - Updated version file
 
-[Get this version](https://github.com/cafali/SnapKey/releases/tag/v1.2.5)
+[Get 1.2.5](https://github.com/cafali/SnapKey/releases/tag/v1.2.5)
 
 ------------------------
 
@@ -71,7 +71,7 @@ Others:
 - Updated version file
 - Updated package.txt file
 
-[Get this version](https://github.com/cafali/SnapKey/releases/tag/v1.2.4)
+[Get 1.2.4](https://github.com/cafali/SnapKey/releases/tag/v1.2.4)
 
 ------------------------
 
@@ -98,7 +98,7 @@ Others:
 - Updated version file
 - Updated package.txt file
 
-[Get this version](https://github.com/cafali/SnapKey/releases/tag/v1.2.3)
+[Get 1.2.3](https://github.com/cafali/SnapKey/releases/tag/v1.2.3)
 
 ------------------------
 
@@ -116,7 +116,7 @@ Others:
 - Updated README.pdf
 - Removed the dev folder, including the versioninfo file, as it is no longer needed
 
-[Get this version](https://github.com/cafali/SnapKey/releases/tag/v1.2.2)
+[Get 1.2.2](https://github.com/cafali/SnapKey/releases/tag/v1.2.2)
 
 ------------------------
 
@@ -136,7 +136,7 @@ Others:
 - Updated README.pdf
 - Updated package.txt
 
-[Get this version](https://github.com/cafali/SnapKey/releases/tag/v1.2.1)
+[Get 1.2.1](https://github.com/cafali/SnapKey/releases/tag/v1.2.1)
 
 ------------------------
 
@@ -164,7 +164,7 @@ Others:
 - Updated version file
 - Updated README.pdf
 
-[Get this version](https://github.com/cafali/SnapKey/releases/tag/v1.2.0)
+[Get 1.2.0](https://github.com/cafali/SnapKey/releases/tag/v1.2.0)
 
 ------------------------
 
@@ -194,7 +194,7 @@ Others:
 - Updated versioninfo file
 - Updated version file
 
-[Get this version](https://github.com/cafali/SnapKey/releases/tag/v1.1.9)
+[Get 1.1.9](https://github.com/cafali/SnapKey/releases/tag/v1.1.9)
 
 ------------------------
 
@@ -221,7 +221,7 @@ Others:
 - Updated README.pdf
 - Updated backup.snapkey
 
-[Get this version](https://github.com/cafali/SnapKey/releases/tag/v1.1.8)
+[Get 1.1.8](https://github.com/cafali/SnapKey/releases/tag/v1.1.8)
 
 ------------------------
 
@@ -242,7 +242,7 @@ Others:
 - Updated README.pdf
 - Updated backup.snapkey
 
-[Get this version](https://github.com/cafali/SnapKey/releases/tag/v1.1.7)
+[Get 1.1.7](https://github.com/cafali/SnapKey/releases/tag/v1.1.7)
 
 ------------------------
 
@@ -265,7 +265,7 @@ Others:
 
 - Updated README.pdf
 
-[Get this version](https://github.com/cafali/SnapKey/releases/tag/v1.1.6)
+[Get 1.1.6](https://github.com/cafali/SnapKey/releases/tag/v1.1.6)
 
 ------------------------
 
@@ -281,7 +281,7 @@ Config:
 Others:
 - Updated README.pdf
 
-[Get this version](https://github.com/cafali/SnapKey/releases/tag/v1.1.5)
+[Get 1.1.5](https://github.com/cafali/SnapKey/releases/tag/v1.1.5)
 
 ------------------------
 
@@ -297,7 +297,7 @@ Config:
 - Added more characters to the ASCII Code List.
 - Slightly adjusted the CFG file to enhance readability.
 
-[Get this version](https://github.com/cafali/SnapKey/releases/tag/v1.1.4)
+[Get 1.1.4](https://github.com/cafali/SnapKey/releases/tag/v1.1.4)
 
 ------------------------
 
@@ -309,7 +309,7 @@ Key Bindings:
 Others:
 - Updated README.pdf
 
-[Get this version](https://github.com/cafali/SnapKey/releases/tag/v1.1.3)
+[Get 1.1.3](https://github.com/cafali/SnapKey/releases/tag/v1.1.3)
 
 ------------------------
 
@@ -328,7 +328,7 @@ Icons:
 Others:
 - Added README.pdf
 
-[Get this version](https://github.com/cafali/SnapKey/releases/tag/v1.1.2)
+[Get 1.1.2](https://github.com/cafali/SnapKey/releases/tag/v1.1.2)
 
 ------------------------
 
