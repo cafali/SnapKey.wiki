@@ -119,7 +119,7 @@ By following this structured approach, you can troubleshoot key mapping issues a
 This error can also occur if the SnapKey.exe file has been moved to 
 a different locationor if the Start menu shortcut was created incorrectly.
 ```
-You can fix this by following this [guide](https://github.com/cafali/SnapKey/discussions/102)  
+**You can fix this by following [this guide](https://github.com/cafali/SnapKey/discussions/102)**  
 
 
 ![image](https://github.com/user-attachments/assets/e31ae66b-d473-474b-9bbe-c1c34abf9d6b)
