@@ -28,6 +28,7 @@ may result in BANS BEING RECORDED 📛 in certain games.
 ## Online ✅
 - Apex Legends (Source Engine)
 - Battlefield 1/3/4/5 & 2042 (Frostbite Engine)
+- Black Desert (Custom Pearl Abyss Engine) 🛡️
 - Call of Duty Warzone & MW3 (IW Engine)
 - Counter-Strike 1.6 (GoldScr)
 - Counter-Strike 2 (Source 2 Engine) [CS2 Snap Tap & Null-Binds Update 19.08.2024](https://www.counter-strike.net/newsentry/6500469346429600836)
@@ -87,7 +88,6 @@ may result in BANS BEING RECORDED 📛 in certain games.
 # Incompatible Games ⛔
 
 ## Online ⛔
-- Black Desert (Custom Pearl Abyss Engine)
 - Counter-Strike 2 CHINA PERFECT WORLD LAUNCHER (Source 2 Engine)
 
 
