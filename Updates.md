@@ -2,7 +2,7 @@ Download Latest Version
 ---
 
 <p align="center">
-  <a href="https://github.com/cafali/SnapKey/releases">Download from GitHub</a> |
+  <a href="github.com/cafali/SnapKey/releases/latest">Download from GitHub</a> |
   <a href="https://sourceforge.net/projects/snapkey/">Download from SourceForge</a> |
   <a href="https://www.softpedia.com/get/Tweak/System-Tweak/SnapKey.shtml">Download from Softpedia</a>
 </p>
