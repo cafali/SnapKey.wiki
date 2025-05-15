@@ -64,6 +64,7 @@ may result in BANS BEING RECORDED 📛 in certain games.
 
 ## Single Player/Co-op ✅
 - CyberPunk 2077 (REDengine)
+- Doom: The Dark Ages (id Tech)
 - Door Kickers Action Squad (Custom Game Engine)
 - Dragon Age: The Veilguard (Frostbite Engine)
 - DUSK (Unity Engine)
