@@ -16,7 +16,7 @@ SnapKey Update Log - github.com/cafali/SnapKey (R=Release)
 
 ------------------------
 
-SnapKey 1.2.7 - 01/01/2025 (R16)
+### SnapKey 1.2.7 - 01/01/2025 (R16)
 
 To improve the onboarding experience and simplify installation for all users, SnapKey now includes a dedicated Windows installer. This update also ensures the application can be cleanly removed via an uninstaller accessible from the Control Panel, Windows Settings, or directly from the SnapKey directory.
 
