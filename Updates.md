@@ -28,7 +28,7 @@ SnapKey Setup:
 
 Uninstaller:
 
--You can now unintall SnapKey directly from the Control Panel or the Windows Settings App (Apps > Installed Apps)
+- You can now unintall SnapKey directly from the Control Panel or the Windows Settings App (Apps > Installed Apps)
 
 Others:
 
