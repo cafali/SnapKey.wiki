@@ -16,6 +16,28 @@ SnapKey Update Log - github.com/cafali/SnapKey (R=Release)
 
 ------------------------
 
+SnapKey 1.2.7 - 01/01/2025 (R16)
+
+To improve the onboarding experience and simplify installation for all users, SnapKey now includes a dedicated Windows installer. This update also ensures the application can be cleanly removed via an uninstaller accessible from the Control Panel, Windows Settings, or directly from the SnapKey directory.
+
+SnapKey Setup:
+
+- SnapKey now includes a Windows installer using Inno Setup
+- Installs to AppData\Local\SnapKey
+- Creates Desktop and Start Menu shortcuts for easy access
+
+Uninstaller:
+
+-You can now unintall SnapKey directly from the Control Panel or the Windows Settings App (Apps > Installed Apps)
+
+Others:
+
+- Updated version file
+
+[Get SnapKey 1.2.7](https://github.com/cafali/SnapKey/releases/tag/v1.2.7)
+
+------------------------
+
 ### SnapKey 1.2.6 - 01/01/2025 (R15)
 
 This update introduces the ability to disable SnapKey functionality by double-clicking the system tray icon, eliminating the need to access the context menu.
