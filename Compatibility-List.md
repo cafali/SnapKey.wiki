@@ -32,6 +32,7 @@ may result in BANS BEING RECORDED 📛 in certain games.
 - Call of Duty Warzone & MW3 (IW Engine)
 - Counter-Strike 1.6 (GoldScr)
 - Counter-Strike 2 (Source 2 Engine) [CS2 Snap Tap & Null-Binds Update 19.08.2024](https://www.counter-strike.net/newsentry/6500469346429600836)
+- Counter-Strike: Classic Offensive (Source Engine)
 - Counter-Strike: Global Offensive (LEGACY)(Source Engine)
 - Counter-Strike: Source (Source Engine)
 - Dead by Daylight (Unreal Engine)
