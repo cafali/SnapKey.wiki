@@ -1,7 +1,7 @@
 
 ![sETUP](https://github.com/user-attachments/assets/bde0e964-efdb-49eb-9d1c-7f71767b9540)
 
-## Download and Extract
+## Download and Extract (1.2.6 and below)
 
 Setting up SnapKey is straightforward. Follow these steps to get started:
 
