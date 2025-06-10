@@ -71,6 +71,11 @@ SnapKey's keyboard hook functionality is purely focused on intercepting and modi
 ### **How can I uninstall/remove SnapKey?**
 
 **A:** To uninstall SnapKey:
+
+**v1.2.7 and above:**
+1. **Uninstall SnapKey** via the Control Panel, the Windows Settings app, or by running the uninstaller located in the SnapKey folder.
+
+**1.2.6 and below:**
 1. **Locate SnapKey Folder**: Find the folder where SnapKey is installed.
 2. **Delete Files**: Delete the entire folder, including the `SnapKey.exe` file and any associated files.
 
