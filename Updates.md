@@ -22,7 +22,7 @@ To improve the onboarding experience and simplify installation for all users, Sn
 
 SnapKey Setup:
 
-- SnapKey now includes a Windows installer using Inno Setup
+- SnapKey now includes a Windows installer
 - Installs to AppData\Local\SnapKey
 - Creates Desktop and Start Menu shortcuts for easy access
 
