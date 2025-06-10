@@ -5,6 +5,9 @@
 
 Version 1.2.7 includes a setup file, making installation straightforward and more user-friendly. Simply run the setup and follow the installation wizard.
 
+![Screenshot 2025-06-10 090150](https://github.com/user-attachments/assets/61c3e31c-43d5-431f-9336-c93524822a7d)
+
+
 ## Download and Extract (1.2.6 and below)
 
 Setting up SnapKey is straightforward. Follow these steps to get started:
