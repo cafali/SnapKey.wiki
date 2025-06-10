@@ -7,6 +7,10 @@ Version 1.2.7 includes a setup file, making installation straightforward and mor
 
 ![Screenshot 2025-06-10 090150](https://github.com/user-attachments/assets/61c3e31c-43d5-431f-9336-c93524822a7d)
 
+After finishing the setup, a shortcut should appear on your desktop.
+
+![Screenshot 2025-06-10 091005](https://github.com/user-attachments/assets/a221ccd7-21a2-47b3-82ec-937c9aaa30ab)
+
 
 ## Download and Extract (1.2.6 and below)
 
