@@ -1,4 +1,4 @@
-Download Latest Version
+Download SnapKey
 ---
 
 <p align="center">
