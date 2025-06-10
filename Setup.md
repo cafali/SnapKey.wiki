@@ -1,6 +1,10 @@
 
 ![sETUP](https://github.com/user-attachments/assets/bde0e964-efdb-49eb-9d1c-7f71767b9540)
 
+## Install SnapKey (1.2.7 and above)
+
+Version 1.2.7 includes a setup file, making installation straightforward and more user-friendly. Simply run the setup and follow the installation wizard.
+
 ## Download and Extract (1.2.6 and below)
 
 Setting up SnapKey is straightforward. Follow these steps to get started:
