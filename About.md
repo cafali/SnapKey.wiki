@@ -55,6 +55,7 @@ SnapKey won't provide the ability to create custom macros/scripts by taking adva
   - Double-Click Tray Icon: Toggle Lock State
 
 **Others:**
+- SnapKey Setup Installer
 - GitHub Workflow Action for SnapKey
 - Graphic Assets: Icons, Banners, Screenshots
 - SnapKey Wiki and Documentation
