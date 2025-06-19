@@ -16,6 +16,37 @@ SnapKey Update Log - github.com/cafali/SnapKey (R=Release)
 
 ------------------------
 
+### SnapKey 1.2.8 - 19/06/2025 (R17)
+
+This update introduces improved version visibility and easier access to support and updates. The version number is now embedded directly into the SnapKey.exe and displayed in the context menu, eliminating the need for a separate version file. 
+
+Additionally, new context menu entries allow users to quickly access the README and check for updates via GitHub.
+
+SnapKey:
+- Integrated version info directly into SnapKey.exe
+- Version number is now visible in the context menu. Selecting "Version Info" will provide more information about the currently installed version. (**SnapKey -> Context Menu -> Version Info (X.X.X) -> More Info**)
+
+Context Menu:
+- Organized the context menu into different sections (Settings & Tweaks, Support & Info, Exit)
+
+- Updated context menu entry for the lock function to dynamically reflect the current state.
+Previously, the menu always displayed **"Disable SnapKey"** with a checkmark when the feature was active or disabled.
+Now, the menu label toggles between **"Enable SnapKey"** and **"Disable SnapKey"** depending on the `isLocked` state.
+
+- Added "Get Help," which opens the README.PDF file directly from the main SnapKey directory.
+
+- Added "Check Updates," which opens the SnapKey Release Page on GitHub.
+
+Others:
+- Removed version file from the meta folder
+- Removed support.url from the meta folder
+- Updated package.txt
+- Minor README.pdf adjustments
+
+[Get SnapKey 1.2.8](https://github.com/cafali/SnapKey/releases/tag/v1.2.8)
+
+------------------------
+
 ### SnapKey 1.2.7 - 09/06/2025 (R16)
 
 To improve the onboarding experience and simplify installation for all users, SnapKey now includes a dedicated Windows installer. This update also ensures the application can be cleanly removed via an uninstaller accessible from the Control Panel, Windows Settings, or directly from the SnapKey directory.
