@@ -104,3 +104,6 @@ By following these steps, you can effectively set up and customize SnapKey to en
    <img src="https://github.com/user-attachments/assets/b33c826e-ab46-46d6-bb1e-06715414329a" width="70%" />
 
 That’s it! SnapKey will now start automatically when you log in.
+
+---
+Similar: [How to REBIND KEYS](https://github.com/cafali/SnapKey/wiki/Rebinding-Keys)
