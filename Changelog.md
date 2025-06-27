@@ -33,9 +33,9 @@ Context Menu:
 Previously, the menu always displayed **"Disable SnapKey"** with a checkmark when the feature was active or disabled.
 Now, the menu label toggles between **"Enable SnapKey"** and **"Disable SnapKey"** depending on the `isLocked` state.
 
-- Added "Get Help," which opens the README.PDF file directly from the main SnapKey directory.
+- Added "Get Help" which opens the README.PDF file directly from the main SnapKey directory.
 
-- Added "Check Updates," which opens the SnapKey Release Page on GitHub.
+- Added "Check Updates" which opens the SnapKey Release Page on GitHub.
 
 Others:
 - Removed version file from the meta folder
