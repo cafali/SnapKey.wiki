@@ -25,7 +25,7 @@ require SnapKey to be RUN AS ADMINISTRATOR 🛡️ in order to function properly
 
 
 > [!CAUTION]
-IMPORTANT: Using SnapKey in unsupported or restricted scenarios 
+> Using SnapKey in unsupported or restricted scenarios 
 may result in BANS BEING RECORDED 📛 in certain games.
 
 ## Online ✅
@@ -123,6 +123,6 @@ require SnapKey to be RUN AS ADMINISTRATOR 🛡️ in order to function properly
 
 
 > [!CAUTION]
-IMPORTANT: Using SnapKey in unsupported or restricted scenarios 
+> Using SnapKey in unsupported or restricted scenarios 
 may result in BANS BEING RECORDED 📛 in certain games.
 
