@@ -17,7 +17,6 @@ To ensure a seamless experience with SnapKey, particularly when using complex ke
 - **Anti-Ghosting Technology:** The keyboard must be equipped with anti-ghosting to handle multiple simultaneous key presses without dropping any keys.
 - **Key Roll Over Support:** A minimum of 6-key rollover is recommended; however, full NKRO is preferred for the best performance.
 
-**3. Additional Notes:**
-
-- **Compatibility:** Most modern keyboards designed for gaming or professional use support anti-ghosting and NKRO. Verify that your keyboard model meets these specifications.
-- **Testing:** If you experience issues with key registration, test with a keyboard known to support anti-ghosting and NKRO to determine if the problem is related to your hardware.
+> [!NOTE]
+> - **Compatibility:** Most modern keyboards designed for gaming or professional use support anti-ghosting and NKRO. Verify that your keyboard model meets these specifications.
+> - **Testing:** If you experience issues with key registration, test with a keyboard known to support anti-ghosting and NKRO to determine if the problem is related to your hardware.
