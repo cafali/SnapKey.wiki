@@ -42,7 +42,7 @@
 - **[Troubleshoot 🔧](https://github.com/cafali/SnapKey/wiki/Troubleshoot)**  
   Solutions and tips for troubleshooting common issues with Snapkey.
 
-- **[Changelog 🔄](https://github.com/cafali/SnapKey/wiki/Changelog)**  
+- **[Changelog 🔄](https://github.com/cafali/SnapKey/wiki/Updates)**  
   SnapKey Version Updates.
 
 ---
