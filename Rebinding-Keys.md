@@ -12,7 +12,8 @@ If you need to rebind your keys in SnapKey, follow the steps below to adjust you
 
 - **Action**: Select "Rebind Keys" or use any text editor and open the `config.cfg` file.
 
-![image](https://github.com/user-attachments/assets/78b01ec9-a7d1-4feb-a3f8-4685a07de86f)
+![tray](https://github.com/user-attachments/assets/5e99402f-b742-43da-b29d-98671bb614f6)
+
 
 - **Location**: This file is located in the main SnapKey directory.
 
