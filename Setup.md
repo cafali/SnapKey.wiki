@@ -51,12 +51,14 @@ Setting up SnapKey is straightforward. Follow these steps to get started:
 1. **Disable SnapKey**
     - Right-click the SnapKey icon in the system tray and select "Disable SnapKey". This option disables the entire SnapKey functionality of the keys that are set in the config file while keeping the SnapKey process and the software running in the tray.
 
-   ![image](https://github.com/user-attachments/assets/4f9d8d30-4674-4361-bc87-84ee70ce4116)
+![dis](https://github.com/user-attachments/assets/9c50a1c4-f13f-4c93-8aa8-45ab1796e74e)
+
 
 2. **Exit SnapKey**
    - Right-click the SnapKey icon in the system tray and select "Exit SnapKey"
 
-   ![image](https://github.com/user-attachments/assets/c3a9534e-ed8b-4258-be56-37b6117c1814)
+![ex](https://github.com/user-attachments/assets/2c9c6827-4c44-48aa-9450-2e4a4f76ae2a)
+
 
 By following these steps, you can effectively set up and customize SnapKey to enhance your keyboard input experience.
 
