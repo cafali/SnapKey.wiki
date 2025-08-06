@@ -59,7 +59,19 @@ key4=87
 
 # Manage SnapKey Profiles
 
-TBA
+SnapKey offers the ability to load or create profiles using a .cfg file. Simply create a new .cfg file in the profiles folder, manage your groups, and assign the keys to your liking. 
+
+By default, SnapKey offers the following profiles:
+
+- ARROW Keys
+- AZERTY Layout
+- CUSTOM Profile (adjustable to your own preferences)
+- ESDF Keys
+- WASD Keys (default)
+
+When creating a new profile file, ensure that the new file meets the standards of config.cfg. Once the file is completed, it should appear and be selectable in the SnapKeys context menu.
+
+When selecting a profile, SnapKey will automatically restart to apply the new configuration.
 
 
 # Different Keyboard Layouts
