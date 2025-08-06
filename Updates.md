@@ -13,6 +13,7 @@ Download SnapKey
 ------------------------
 
 SnapKey Update Log - github.com/cafali/SnapKey (R=Release)
+
 ------------------------
 
 ### SnapKey 1.2.9 - XX/06/2025 (R18)
