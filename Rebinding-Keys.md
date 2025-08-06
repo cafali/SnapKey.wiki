@@ -57,6 +57,11 @@ key4=87
 
 - **Action**: After making these changes, restart SnapKey for the new key bindings to take effect.
 
+# Manage SnapKey Profiles
+
+TBA
+
+
 # Different Keyboard Layouts
 
 
