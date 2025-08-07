@@ -18,7 +18,30 @@ SnapKey Update Log - github.com/cafali/SnapKey (R=Release)
 
 ### SnapKey 1.2.9 - XX/06/2025 (R18)
 
-TBA
+SnapKey Profiles are here! 
+
+SnapKey 1.2.9 gives you the ability to quickly switch, create and manage key profiles without the need to rebind the keys via the main config file every time when you need to change something!
+
+You’ll find a new **Select Profile** submenu right in the tray context menu — just pick the profile you want to instantly load your preferred key bindings.
+
+You can also create your own profile files or edit existing ones easily in the `meta\profiles` folder.
+
+SnapKey:
+
+- Context menu now includes a **Select Profile** submenu listing all available profiles.
+- Added dynamic loading of profiles from the `meta\profiles` directory.
+	- ARROW Keys
+	- AZERTY Layout
+	- CUSTOM Profile (can be adjusted to your own liking)
+	- ESDF Keys
+	- WASD Keys (default)
+
+- Selecting a profile applies it by copying its contents to `config.cfg` and triggers an automatic SnapKey restart to apply changes immediately.
+
+Others:
+- Adjusted "Check Updates" message for cleaner appearance
+- Renamed updatelog.txt to versionhistory.txt
+- Updated package.txt
 
 ------------------------
 
