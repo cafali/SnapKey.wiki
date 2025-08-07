@@ -43,6 +43,7 @@ SnapKey won't provide the ability to create custom macros/scripts by taking adva
 - Key Rebinding Support
 - Error Message Dialogs
 - Configuration Handling:
+  - Key Profiles
   - Configuration Management
   - Configuration Recovery
 - Enhanced Key Support:
