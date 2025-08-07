@@ -16,7 +16,7 @@ SnapKey Update Log - github.com/cafali/SnapKey (R=Release)
 
 ------------------------
 
-### SnapKey 1.2.9 - XX/06/2025 (R18)
+### SnapKey 1.2.9 - 08/06/2025 (R18)
 
 SnapKey Profiles are here! 
 
