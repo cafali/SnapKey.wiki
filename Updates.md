@@ -43,6 +43,8 @@ Others:
 - Renamed updatelog.txt to versionhistory.txt
 - Updated package.txt
 
+[Get SnapKey 1.2.9](https://github.com/cafali/SnapKey/releases/tag/v1.2.9)
+
 ------------------------
 
 ### SnapKey 1.2.8 - 19/06/2025 (R17)
