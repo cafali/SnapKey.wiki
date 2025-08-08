@@ -30,7 +30,7 @@ may result in BANS BEING RECORDED 📛 in certain games.
 
 ## Online ✅
 - Apex Legends (Source Engine)
-- Battlefield 1/3/4/5 & 2042 (Frostbite Engine)
+- Battlefield 1/3/4/5/2042 & 6 (Frostbite Engine)
 - Black Desert (Custom Pearl Abyss Engine) 🛡️
 - Call of Duty Warzone & MW3 (IW Engine)
 - Counter-Strike 1.6 (GoldScr)
