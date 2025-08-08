@@ -7,7 +7,7 @@ We appreciate your input and have taken it into account to ensure the informatio
 
 ![CompList](https://github.com/user-attachments/assets/32a275b5-482e-410c-8279-276946adda66)
 
-Last Updated 09/06/2025
+Last Updated 08/08/2025
 ---
 🎮👉 **Submit an online game you have played with SnapKey if it's not on the list [here](https://github.com/cafali/SnapKey/discussions/new?category=compatibility-list-submissions)**
 
