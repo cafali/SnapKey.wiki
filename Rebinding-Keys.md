@@ -59,7 +59,7 @@ key4=87
 
 # Manage SnapKey Profiles
 
-SnapKey offers the ability to load or create profiles using a .cfg file. Simply create a new .cfg file in the profiles folder, manage your groups, and assign the keys to your liking. 
+SnapKey offers the ability to load or create profiles using a .cfg file. Simply edit the **CUSTOM Profile.cfg** or create a new .cfg file in the `SnapKey\meta\profiles` folder to manage your groups and assign the keys to your liking. 
 
 By default, SnapKey offers the following profiles:
 
