@@ -69,7 +69,8 @@ By default, SnapKey offers the following profiles:
 - ESDF Keys
 - WASD Keys (default)
 
-<img width="540" height="337" alt="image" src="https://github.com/user-attachments/assets/529ed3ff-5a94-4dd8-8166-81d376f5430b" />
+<img width="498" height="279" alt="image" src="https://github.com/user-attachments/assets/e7d99473-ef9d-4550-b5f3-1305d6be31e7" />
+
 
 
 
