@@ -69,6 +69,10 @@ By default, SnapKey offers the following profiles:
 - ESDF Keys
 - WASD Keys (default)
 
+<img width="540" height="337" alt="image" src="https://github.com/user-attachments/assets/529ed3ff-5a94-4dd8-8166-81d376f5430b" />
+
+
+
 When creating a new profile file, ensure that the new file meets the standards of config.cfg. Once the file is completed, it should appear and be selectable in the SnapKeys context menu.
 
 When selecting a profile, SnapKey will automatically restart to apply the new configuration.
