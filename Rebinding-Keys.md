@@ -71,7 +71,8 @@ By default, SnapKey offers the following profiles:
 
 <img width="498" height="279" alt="image" src="https://github.com/user-attachments/assets/e7d99473-ef9d-4550-b5f3-1305d6be31e7" />
 
-When creating a new profile file, ensure that the new file meets the standards of config.cfg. Once the file is completed, it should appear and be selectable in the SnapKeys context menu.
+
+When creating a new profile file, ensure that the new file meets the standards of config.cfg. Once the .cfg file is created, it should appear and be selectable in the SnapKeys context menu as a new profile.
 
 When selecting a profile, SnapKey will automatically restart to apply the new configuration.
 
