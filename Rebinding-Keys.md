@@ -79,6 +79,16 @@ Once the .cfg file is created, it should appear and be selectable in the SnapKey
 When selecting a profile, SnapKey will automatically restart to apply the new configuration.
 
 
+> [!WARNING]
+> ### Numpad and Arrow Keycode Behavior (ARROW Keys Profile)
+> The four numpad keys — Numpad 2, 4, 6, and 8 — produce numeric keycodes when Num Lock is on. When Num Lock is off, these keys send the corresponding arrow keycodes: Down, Left, Right, and Up, respectively.
+> Due to this overlap, software that reads only virtual keycodes cannot distinguish between the numeric keypad arrows and the dedicated arrow keys unless it processes raw hardware scan codes.
+> To ensure only arrow key functionality from the numpad keys, disable Num Lock. This causes the keys to send arrow keycodes instead of numeric values.
+
+<img width="365" height="445" alt="NUM" src="https://github.com/user-attachments/assets/893f709a-5ecf-4a9a-97d8-5b09445374d7" />
+
+
+
 # Different Keyboard Layouts
 
 
