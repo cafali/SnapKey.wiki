@@ -117,7 +117,7 @@ By following this structured approach, you can troubleshoot key mapping issues a
 
 
 > [!CAUTION]
-> This error can also occur if the SnapKey.exe file has been moved to a different location or if the Start menu shortcut was created incorrectly.
+> This error can also occur if the SnapKey.exe file has been moved to a different location or if the Start menu shortcut was created incorrectly. (v1.2.6 and below)
 
 **You can fix this by following [this guide](https://github.com/cafali/SnapKey/discussions/102)**  
 
