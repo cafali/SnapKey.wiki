@@ -1,4 +1,4 @@
-Breakdown for 1.1.9
+Breakdown for SnapKey 1.1.9
 
 1. **Global Variables and Definitions**  
    - `key1_code`, `key2_code`, `key3_code`, and `key4_code` are initialized to 'A', 'D', 'S', and 'W' respectively, but can be customized via the configuration file.
