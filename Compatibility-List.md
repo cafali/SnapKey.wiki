@@ -7,7 +7,7 @@ We appreciate your input and have taken it into account to ensure the informatio
 
 ![CompList](https://github.com/user-attachments/assets/32a275b5-482e-410c-8279-276946adda66)
 
-Last Updated 08/08/2025
+Last Updated 17/09/2025
 ---
 🎮👉 **Submit an online game you have played with SnapKey if it's not on the list [here](https://github.com/cafali/SnapKey/discussions/new?category=compatibility-list-submissions)**
 
@@ -38,6 +38,7 @@ may result in BANS BEING RECORDED 📛 in certain games.
 - Counter-Strike: Classic Offensive (Source Engine)
 - Counter-Strike: Global Offensive (LEGACY)(Source Engine)
 - Counter-Strike: Source (Source Engine)
+- DayZ (Enfusion Engine)
 - Dead by Daylight (Unreal Engine)
 - Deadlock (Source 2 Engine)
 - Destiny 2 (Tiger Engine)
@@ -103,7 +104,6 @@ may result in BANS BEING RECORDED 📛 in certain games.
 
 ## Online ⚠️
 
-- DayZ (Enfusion Engine)
 - Escape from Tarkov (Unity Engine)
 - Fallout 76 (Creation Engine)
 - Rust (Unity Engine)
